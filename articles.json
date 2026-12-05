@@ -1,5 +1,35 @@
 [
   {
+    "source_name": "9to5Mac",
+    "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+    "link": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
+    "content": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “Margo’s Got Money Troubles,” “Shrinking,” and “Widow’s Bay” accounting for 10 of its 15 nods. Here are the details.\nmore…",
+    "pub_date": "2026-12-05T01:29:02.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 14296
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+    "link": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
+    "content": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade. This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of impressions of the HomeView, compare our Apple Music Replay and Spotify Wrapped results, and look at Apple’s new Product RED lineup. Plus: the upcoming LG Apple Home collection, smart lock backup-power hacks, a first attempt at vibe coding an iPhone app with ChatGPT and Xcode, and why the M5 MacBook Air beats the MacBook Neo.\nSponsored by Memoket: Memoket Gem is an AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. Save 10% with code LL86MDO6 on Amazon and Memoket’s website.\nmore…",
+    "pub_date": "2026-12-05T01:26:27.000Z",
+    "creator": "Jeff Benjamin",
+    "tags": "Mac,iOS,Silicon,App Store,Services",
+    "id": 14297
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Apple's M5 iPad Pro 13-inch plunges to $1,084, better than Black Friday pricing",
+    "link": "https://appleinsider.com/articles/26/12/05/apples-m5-ipad-pro-13-inch-plunges-to-1084-better-than-black-friday-pricing?utm_source=rss",
+    "content": "Apple's 13-inch iPad Pro is $414.95 off while supplies last, but act fast as inventory is already slipping.\n\n\nSave $414.95 on Apple's M5 iPad Pro 13-inch.\nYou can pick up the 13-inch iPad Pro with an M5 chip for $1,084.05, which beats Black Friday pricing by $65.\nSave $414.95 on 13-inch iPad Pro\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-05T00:26:36.000Z",
+    "creator": "Christine McKee <christine@appleinsider.com>",
+    "tags": "iOS,Silicon",
+    "id": 14298
+  },
+  {
     "source_name": "MacRumors",
     "title": "15 More iPhone Duo Apps Worth Trying",
     "link": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/",
@@ -2968,35 +2998,5 @@
     "creator": "Macworld",
     "tags": "Services",
     "id": 13987
-  },
-  {
-    "source_name": "Macworld",
-    "title": "Vocal Remover for Mac: How to Remove or Isolate Vocals From a Song",
-    "link": "https://www.macworld.com/article/3286848/vocal-remover-for-mac-how-to-remove-or-isolate-vocals-from-a-song.html",
-    "content": "Macworld\n\n\n\n\n\n\t\t\nVocal remover offers pro-level quality for everyone\nFull audio processing suite for professional and casual use\nSee Plans\nTrying to learn a harmony that’s hard to hear over the band? Maybe you can follow the melody but can’t quite make out what the backing singers are doing in the chorus. Isolating the vocals lets you listen to the voices on their own. It’s also useful if you want to pull the vocal out of a video file so you can work with it separately in an edit. Here we show you how to remove or isolate vocals from a song on a Mac, and downloading the instrumental if you want a backing track.\nYou don’t need audio editing skills. An AI vocal remover can split a song into a vocal track and an instrumental track. This guide shows you how to use LALAL.AI on a Mac to save the vocal.\nWhat happens when you isolate a vocal?\nA vocal remover analyzes a track and separates the human voice from instruments such as drums, bass, guitar, and synths. Each separated part is called a stem. LALAL.AI uses an AI model trained on audio to identify voices and instruments in the mix and rebuild them as separate tracks.\nWhen you choose a vocal and instrumental split, the vocal stem can contain both the lead singer and the backing singers. That’s useful if you want to hear how the parts fit together. If you need just one vocal layer, you can split the lead and backing vocals separately.\nWhat do you need before you start?\nStart with the best-quality version of the recording you have. Results depend on the source file and how the song was mixed. In a dense chorus, for example, overlapping instruments and vocal effects can make it harder to get a clean vocal.\nThe Mac app accepts audio formats including MP3, WAV, FLAC, AIFF, AAC, and M4A. It also accepts video files such as MP4 and MOV. Download LALAL.AI for macOS, install it, and sign in.\n\n\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\n\t\t\t\nLALAL.AI\n\n\n\n\nHow to isolate vocals in the LALAL.AI Mac app\nAdd the recording. Open the Mac app to use the Vocal Remover. Click Split Files, select your audio or video file, and choose the vocal and instrumental split.\nListen to the vocal preview. Use the preview option to check the separation before processing the whole recording. Listen to the vocal stem and check that you can hear the part you need clearly. If you’re preparing it for an edit, listen for instruments that still come through or words that sound faint.\nProcess the full file. If the preview gives you what you need, run the full split. Downloads of the complete result are available on Lite and Pro.\nSave the vocal track. Use the folder icon to find the resulting files on your Mac. Keep the vocal stem and give it a filename you’ll recognize later. If you started with a video and want to work with the vocal in an audio editor, save it in an audio format your editor can import, such as WAV.\n\n\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\n\t\t\t\nLALAL.AI\n\n\n\n\nUse the isolated vocal to learn a part\nStart with a short phrase you want to get right. Listen to where the singer takes a breath, stretches a word, or comes in just ahead of the beat. Then go back to the original recording to hear how that line fits against the instruments.\nYou can also import the vocal into GarageBand and record your own part on a separate track. Turn the reference vocal down while you sing, then bring it back up to compare your timing. If the lead voice makes the harmony difficult to pick out, try the backing-vocal stem on its own.\n\n\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\t\n\t\t\t\nFoundry\n\n\n\n\nHow do I choose between Starter, Lite and Pro?\nStarter ($0) suits testing the service and checking output quality before you pay. It includes 10 minutes in the Relaxed Queue, free previews, and a 200MB upload limit per file.\nLite ($9.99/month; or $7.50/month when billed annually at $90) better suits regular use and adds result downloads, batch processing (several files at once), a 2GB upload limit, 90 Fast Queue minutes a month and unlimited Relaxed Queue minutes. \nPro ($19.99/month; or $15/month, when billed annually at $180) should be your choice if you need more Fast Queue minutes. It includes everything on Lite, and adds 250 Fast Queue minutes a month, the VST plugin (a plugin for music software), local processing with Lyra (see FAQ), API access and early access to new features.\nPrices are in US dollars. Paid plans can be paid on a monthly basis or billed annually for a saving.\nThe Fast Queue gives priority access for quicker results but has a monthly minute limit. The Relaxed Queue is unlimited and processes files as server capacity allows. Output quality is the same (see FAQ).\nWhat else can LALAL.AI do?\nVocal Remover is one of several tools in LALAL.AI. The Stem Splitter extracts drums, bass, guitar, synth, strings and wind instruments, and the Lead/Back Splitter separates lead vocals from backing vocals. Voice Cleaner removes background music, noise, plosives (the harsh “p” and “b” pops) and mic rumble, while the Echo & Reverb Remover cleans up room sound in voice recordings. The Voice Changer and Voice Cloner apply or create voices for covers, voiceovers and audiobooks.\nFAQ\nCan I isolate the lead vocal or backing vocals separately? Yes. Turn on lead/backing vocal separation in the desktop app’s cloud settings. Preview the lead and backing vocals separately, then process the full recording and save the part you need.\nWhat if I can still hear some instruments? Try a cleaner source file first. You can also choose a different AI model in the desktop app’s cloud settings and compare the previews before running the full split.\nCreate a free LALAL.AI account to hear how a vocal sounds on its own.",
-    "pub_date": "2026-12-01T08:00:00.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,App Store,Services",
-    "id": 13988
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Strava’s 2026 fitness report reveals the year’s biggest workout trends",
-    "link": "https://9to5mac.com/2026/12/01/stravas-2026-fitness-report-reveals-the-years-biggest-workout-trends/",
-    "content": "Strava today published its 13th Year in Sport Trend Report, offering an interesting look at the workout habits and fitness preferences of its global community of more than 250 million users. Here are the highlights.\nmore…",
-    "pub_date": "2026-12-01T08:00:00.000Z",
-    "creator": "Marcus Mendes",
-    "tags": "General",
-    "id": 14047
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "How to set up your own Hotline server for macOS in 2026",
-    "link": "https://appleinsider.com/inside/macos/tips/how-to-set-up-your-own-hotline-server-for-macos-in-2026?utm_source=rss",
-    "content": "Hotline is a familiar name to old-school Mac users, and it has been resurrected by a series of new projects. Here's how to set up a server on your Mac, and keep the service running safely.\n\n\nHotline was a community file-sharing ecosystem of yesteryear\nSocial media is an ever-evolving landscape, with services quickly coming to life and just as quickly disappearing once better options become available. However, before everyone got infatuated with Facebook and MySpace, there were much smaller communities and other technologies at play.\nBefore modern-day social media, chat services dominated, and predating those were things like bulletin board systems (BBS), forums, chat clients like Internet Relay Chat (IRC) and AOL Instant Messenger (AIM).\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-01T04:02:34.000Z",
-    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
-    "tags": "Mac",
-    "id": 13747
   }
 ]
