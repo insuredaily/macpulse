@@ -1,5 +1,15 @@
 [
   {
+    "source_name": "MacRumors",
+    "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+    "link": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+    "content": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg's Mark Gurman. In his Power On newsletter today, however, Gurman said Apple's software engineering chief Craig Federighi has \"pushed back internally on the idea of fundamentally rebuilding iOS.\"\r\n\r\nplanning to make Siri function \"more like an agent\" as early as next year. Just don't expect a major iOS overhaul, apparently.\nRelated Roundups: iOS 27, iPadOS 27\nTag: Mark Gurman\nRelated Forum: iOS 27\nThis article, \"Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-07T01:20:18.000Z",
+    "creator": "Joe Rossignol",
+    "tags": "iOS",
+    "id": 14347
+  },
+  {
     "source_name": "Macworld",
     "title": "The Apple device you want is already sold out",
     "link": "https://www.macworld.com/article/3305449/apple-devices-sold-out-homeview-tv-iphone-duo-macbook-pro.html",
@@ -13,7 +23,7 @@
     "source_name": "AppleInsider",
     "title": "Sunday Reboot: Encryption, AI, and the heat death of the universe",
     "link": "https://appleinsider.com/articles/26/12/06/sunday-reboot-encryption-ai-and-the-heat-death-of-the-universe?utm_source=rss",
-    "content": "In this week's Sunday Reboot, encryption is under threat in multiple ways. One is real and should be dealt with, while the other seems quite minimal.\n\n\nEncryption may be threatened by AI. Though \"threat\" could be a stretch in some cases. \nSunday Reboot is a weekly column covering some of the lighter stories within the Apple reality distortion field from the past seven days. All to get next week underway with a good first step.\nAfter a week off, taking advantage of Thanksgiving to have Sunday off to do more game development stuff, I expected to return to the AppleInsider keyboard and a more relaxed news feed. Presumably one trying to sleep off the turkey.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "content": "In this week's Sunday Reboot, encryption is under threat. One is real and should be dealt with, while the other is insignificant.\n\n\nEncryption may be threatened by AI. Though \"threat\" could be a stretch in some cases. \nSunday Reboot is a weekly column covering some of the lighter stories within the Apple reality distortion field from the past seven days. All to get next week underway with a good first step.\nAfter a week off, taking advantage of Thanksgiving to have Sunday off to do more game development stuff, I expected to return to the AppleInsider keyboard and a more relaxed news feed. Presumably one trying to sleep off the turkey.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
     "pub_date": "2026-12-06T20:36:12.000Z",
     "creator": "Malcolm Owen <malcolm@appleinsider.com>",
     "tags": "General",
@@ -2988,15 +2998,5 @@
     "creator": "Christine McKee <christine@appleinsider.com>",
     "tags": "Mac,Silicon,App Store",
     "id": 14058
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Meta’s latest iPhone app experiment wants to get you out of the house",
-    "link": "https://9to5mac.com/2026/12/01/metas-latest-iphone-app-experiment-wants-to-get-you-out-of-the-house/",
-    "content": "Meta is testing a new iPhone app called IRL that’s designed to help you find nearby events and make plans with friends.\nmore…",
-    "pub_date": "2026-12-01T15:54:04.000Z",
-    "creator": "Zac Hall",
-    "tags": "iOS,App Store",
-    "id": 14034
   }
 ]
