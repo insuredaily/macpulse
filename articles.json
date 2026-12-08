@@ -1,10 +1,140 @@
 [
   {
+    "source_name": "Cult of Mac",
+    "title": "ChatGPT and Claude could soon join Siri on HomeView",
+    "link": "https://www.cultofmac.com/news/chatgpt-claude-could-soon-join-siri-homeview",
+    "content": "Siri could soon get some much-needed help from rival AI chatbots on Apple’s smart display.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-08T05:07:12.000Z",
+    "creator": "Rajesh Pandey",
+    "tags": "Mac",
+    "id": 14427
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "WhatsApp testing new analytics tools for channel admins",
+    "link": "https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/",
+    "content": "WhatsApp is working on expanding its channel analytics tools to give admins more detailed insights into how individual posts are performing. Here are the details.\nmore…",
+    "pub_date": "2026-12-08T02:16:30.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 14416
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
+    "link": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
+    "content": "The New York Times reports (via Daring Fireball) that Lisa Jackson, Apple’s former vice president of Environment, Policy and Social Initiatives, will take over as CEO of the Waverley Street Foundation in April. Here are the details.\nmore…",
+    "pub_date": "2026-12-08T01:41:02.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 14417
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Xbox announces Apple Account support for new account sign-ups",
+    "link": "https://9to5mac.com/2026/12/07/xbox-announces-apple-account-support-for-new-account-sign-ups/",
+    "content": "Xbox confirmed today that it is rolling out support for Apple and Google accounts, giving new users two additional ways to create an Xbox profile. Here are the details.\nmore…",
+    "pub_date": "2026-12-08T00:55:57.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 14418
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Meta Brings Muse AI Agent to CarPlay",
+    "link": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+    "content": "Meta today added CarPlay integration to its Muse AI app, so Muse users can now talk to the AI agent using their in-car infotainment system.\r\n\r\n\r\nMuse conversations sync from the iPhone to the ‌CarPlay‌ interface, with support for starting a new conversation or continuing an existing one. Muse can answer questions hands-free, but it cannot control vehicle or iPhone functions.\r\n\r\nUsing Muse requires opening the Muse app from the ‌CarPlay‌ interface because there is no support for third-party wake words.\r\n\r\nApple added ‌CarPlay‌ support for third-party chatbots with iOS 26.4, and most major AI apps now work with it. Anthropic's Claude, OpenAI's ChatGPT, and Google's Gemini are among the apps available in ‌CarPlay‌.\r\n\r\ncoming to the HomeView, so Muse may soon be available through Apple's home hub.\nRelated Roundup: CarPlay\nTag: Meta\nRelated Forum: HomePod, HomeView, CarPlay – Home & Auto Tech\nThis article, \"Meta Brings Muse AI Agent to CarPlay\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-08T00:45:10.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS,App Store",
+    "id": 14413
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Google Photos 2026 Recap Now Available With More Editing Options",
+    "link": "https://www.macrumors.com/2026/12/07/google-photos-2026-recap/",
+    "content": "Google today announced that 2026 Google Photos recaps are now available, allowing Google users to relive their favorite moments of the year. \r\n\r\n\r\nRecaps are customized for each Google ‌Photos‌ user, complete with stats like total moments captured, selfie count, and the person featured in the most photos. Users who have Gemini features turned on will get personalized captions and curated stories with playful themes.\r\n\r\nThere are full editing controls available for recaps. Users can replace images, remove moments they want to skip, or prevent photos of certain people from showing up in a recap. There are also options for choosing a song to go with the recap and editing with CapCut. Finished recaps can be shared to social media. \r\n\r\nTags: Google, Google Photos, Photos\nThis article, \"Google Photos 2026 Recap Now Available With More Editing Options\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-07T23:35:33.000Z",
+    "creator": "Juli Clover",
+    "tags": "General",
+    "id": 14414
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
+    "link": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+    "content": "In an email to users over the weekend, Anything confirmed that it is shutting down its AI-powered app builder and will discontinue its hosting services in January, recommending that users migrate their projects to rival platform Replit. Here are the details.\nmore…",
+    "pub_date": "2026-12-07T23:18:10.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "App Store",
+    "id": 14419
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
+    "link": "https://9to5mac.com/2026/12/07/daily-december-7-2026/",
+    "content": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Backblaze: Backup you can rely on. Save 20% with code 9to5daily.\n\n\n\n\n more…",
+    "pub_date": "2026-12-07T23:03:59.000Z",
+    "creator": "Seth Kurkowski",
+    "tags": "iOS,App Store",
+    "id": 14420
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+    "link": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+    "content": "iOS 27.3 is full of new features for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience.\nFor iPhone Duo users specifically, the update adds even more. Here’s everything iOS 27.3 adds for the iPhone Duo.\n9to5Mac is supported by Sony: Save over $100 on the Sony WH-1000XM4C, which offer premium sound quality, a foldable design, 27 hours of battery life, and more. Shop now!\nmore…",
+    "pub_date": "2026-12-07T22:36:36.000Z",
+    "creator": "Chance Miller",
+    "tags": "iOS,App Store",
+    "id": 14421
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "The New York Times is buying Letterboxd for $330 million",
+    "link": "https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/",
+    "content": "The New York Times confirmed today that it has reached an agreement to acquire the popular film discovery and social networking platform Letterboxd. Here are the details.\nmore…",
+    "pub_date": "2026-12-07T22:32:16.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 14422
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence",
+    "link": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/",
+    "content": "The iPadOS 27.3 release candidate adds a new Apple Pencil feature that makes it easier to ask Siri about content on your screen.\r\n\r\n\r\nIn the ‌Apple Pencil‌ section of the Settings app under \"Double Tap,\" there's now a Visual Intelligence toggle. On by default after updating, the \"Enable Highlighting for ‌Visual Intelligence‌\" feature lets you use a double tap to highlight anything on the screen to search, ask ‌Siri‌, or take action.\r\n\r\nTo use it, tap twice on the ‌Apple Pencil‌ at the spot where you hold it. A \"Highlight to Ask ‌Siri‌\" pop-up appears at the top of the screen, and you can use the ‌Apple Pencil‌ to circle something. From there, you can do an image search or type a question to ‌Siri‌ to ask about the highlighted content. Using the ‌Apple Pencil‌ to highlight content was previously limited to the ‌Visual Intelligence‌ interface, but now there's no need to take a photo or a screenshot to use it.\r\n\r\nThe feature works across the operating system, including in third-party apps. It doesn't work in situations where double tap has another purpose, such as switching between drawing and erasing tools in a sketching app.\r\n\r\niPad that supports Apple Intelligence, which includes M-series iPads, the A17 Pro iPad mini, and the A20 Pro ‌iPad mini‌. You'll also need the ‌Apple Pencil‌ Pro or second-generation ‌Apple Pencil‌ (depending on which is compatible with your ‌iPad‌) to use double tap.\r\n\r\nTags: Apple Pencil, Visual Intelligence\nRelated Forum: iPad Accessories\nThis article, \"iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-07T22:26:06.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS,App Store",
+    "id": 14415
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "New Hampshire reviews Apple Watch AI features over recording consent concerns",
+    "link": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
+    "content": "404 Media reports that the New Hampshire Department of Justice is reviewing the Apple Watch’s new always-listening AI features and has contacted Apple about their potential implications under state law. Here are the details.\nmore…",
+    "pub_date": "2026-12-07T22:01:50.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "iOS",
+    "id": 14423
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "PROLED MacBook Pro display flicker serious enough for Apple to investigate",
+    "link": "https://appleinsider.com/articles/26/12/07/proled-macbook-pro-display-issue-serious-enough-for-apple-to-investigate?utm_source=rss",
+    "content": "Apple has allegedly been calling PROLED MacBook Pro users who claimed the laptop's display was making them dizzy, though a software fix seems unlikely.\n\n\nApple is reportedly looking into the PWM issue on the PROLED MacBook Pro.\nIn November 2026, owners of the recently announced PROLED MacBook Pro began reporting issues of increased eye strain, dizziness, and even headaches. Apple is now looking into the issue, which is seemingly the result of the PROLED display and its pulse width modulation frequency.\nWhile iOS already has an option to disable pulse width modulation, macOS does not. It's unclear if Apple will try to employ a software-based fix for the PWM-related issue on the PROLED MacBook Pro, but the company is already investigating the issue.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-07T21:52:30.000Z",
+    "creator": "Marko Zivkovic <marko@appleinsider.com>",
+    "tags": "Mac,iOS",
+    "id": 14425
+  },
+  {
     "source_name": "MacRumors",
     "title": "watchOS Can Now Run on the iPod Nano",
     "link": "https://www.macrumors.com/2026/12/07/watchos-ipod-nano/",
     "content": "Porting operating systems to the iPod nano is a popular developer activity right now, and watchOS is the latest OS to run on Apple's tiny touchscreen iPod.\r\n\r\n\r\nAaron Lau today shared his project bringing an early version of watchOS to the 7th-generation iPod nano.\r\n\r\nThe GitHub project is designed to support watchOS 1.0, 2.1, and 3.0 to the iPod nano. No iPhone or companion app is required. The project says the iPod nano can function as a standalone pocket wearable, but so far it's only been tested in the NanoEmu emulator.\r\n\r\n\nIn 2010, Apple shipped a square iPod nano, said \"it's so small we put a clip on it — it's instantly wearable,\" and watched people strap it to their wrists. A year later, they added 16 clock faces and asked the crowd, \"Why not?\"\r\n\r\nThen they killed that nano and spent three years building the Apple Watch instead.\r\n\r\nSo I ported watchOS 2.1 to the nano that replaced it.\r\n62 MB of RAM. 240×432 display. No iPhone, no Apple Watch, no pairing required.\r\n\r\nHuge thanks to @nfzeroxapps @nyan_satan for making this possible.\r\n\r\n— Epiphany42 (@incenselamps) December 7, 2026\n\r\n\n\r\nwatchOS on the iPod nano supports real-time watch faces, an 18-icon app grid, multi-app switching, five-button mapping, and touch input for apps like Settings, Stopwatch, Alarm, Calendar, and Music. Music can be synced from a Mac and listened to with wired headphones.\r\n\r\nwatchOS 2.1 is the most full-featured version of watchOS working right now, but watchOS 1.0 also works. watchOS 3.0 support is in progress.\r\n\r\nported to the iPod nano, and the watchOS project is a fork of the initial iOS on iPod nano project. Separately, another developer shared Android 7 running on the iPod nano today.\nRelated Roundups: watchOS 26, watchOS 27\nRelated Forum: Apple Watch\nThis article, \"watchOS Can Now Run on the iPod Nano\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-07T21:35:53.000Z",
+    "pub_date": "2026-12-07T21:35:48.000Z",
     "creator": "Juli Clover",
     "tags": "Mac,iOS,App Store",
     "id": 14348
@@ -48,6 +178,16 @@
     "creator": "Marcus Mendes",
     "tags": "Mac",
     "id": 14367
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "Here’s when Apple will launch iOS 27.3",
+    "link": "https://www.cultofmac.com/news/ios-27-3-release-date",
+    "content": "With the iOS 27.3 Release Candidate now being tested by developers, the final version is just days away. Mark your calendars!\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T20:35:03.000Z",
+    "creator": "Ed Hardy",
+    "tags": "Mac,iOS",
+    "id": 14428
   },
   {
     "source_name": "AppleInsider",
@@ -128,6 +268,26 @@
     "creator": "Marko Zivkovic <marko@appleinsider.com>",
     "tags": "Mac,iOS,Silicon,App Store",
     "id": 14389
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "You call that (RED)?!? [Cult of Mac podcast 44]",
+    "link": "https://www.cultofmac.com/news/apple-red-products-cult-of-mac-podcast-44",
+    "content": "On this episode: Apple's new (RED) products, iPhone 18e rumors, iPhone Duo availability, Claude for Apple Watch, and Siri AI.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T19:30:59.000Z",
+    "creator": "Lewis Wallace",
+    "tags": "Mac,iOS",
+    "id": 14429
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "New Apple Managed Financing option lets lenders restrict iPhones over missed payments",
+    "link": "https://www.cultofmac.com/news/apple-managed-restricted-mode",
+    "content": "Apple Managed Financing lets customers pay for an iPhone in installments, but miss a payment and the lender could block access to apps.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T19:09:38.000Z",
+    "creator": "Ed Hardy",
+    "tags": "Mac,iOS,Services",
+    "id": 14430
   },
   {
     "source_name": "MacRumors",
@@ -430,6 +590,16 @@
     "id": 14358
   },
   {
+    "source_name": "Cult of Mac",
+    "title": "Today in Apple history: Apple’s massive glass staircase wows Manhattan",
+    "link": "https://www.cultofmac.com/apple-history/apple-store-west-14th-street-new-york",
+    "content": "On December 7, 2007, Apple opened a magisterial store on West 14th Street in New York City featuring a stunning, three-story glass staircase.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T15:55:37.000Z",
+    "creator": "Luke Dormehl",
+    "tags": "Mac",
+    "id": 14431
+  },
+  {
     "source_name": "MacRumors",
     "title": "Apple Home Collection: Three More Accessories Now Available to Order",
     "link": "https://www.macrumors.com/2026/12/07/apple-home-collection-orders-expand/",
@@ -520,6 +690,16 @@
     "id": 14383
   },
   {
+    "source_name": "Cult of Mac",
+    "title": "Put a brilliant chess coach on your iPhone, just $39.99 for life",
+    "link": "https://www.cultofmac.com/deals/rookion-chess-coach",
+    "content": "Pay $39.99 just once for Rookion’s AI chess coach starter plan and use your own games to figure out what went wrong and what to practice next.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T14:30:55.000Z",
+    "creator": "Cult of Mac Deals",
+    "tags": "Mac,iOS,Services",
+    "id": 14432
+  },
+  {
     "source_name": "9to5Mac",
     "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
     "link": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
@@ -580,10 +760,20 @@
     "id": 14400
   },
   {
+    "source_name": "Cult of Mac",
+    "title": "Wow! AirPods Pro 3 drop to lowest price ever (just $149).",
+    "link": "https://www.cultofmac.com/deals/airpods-pro-deal",
+    "content": "Apple's high-end, noise-canceling earbuds already provide great value, and this AirPods Pro 3 deal makes them much, much more affordable.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T13:45:10.000Z",
+    "creator": "Rajesh Pandey",
+    "tags": "Mac",
+    "id": 14433
+  },
+  {
     "source_name": "9to5Mac",
     "title": "Apple has discussed creating an ‘App Store for AI agents,’ per new report",
     "link": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
-    "content": "Apple has explored a new App Store strategy in the world of AI, according to a new report. In the latest edition of his Power On newsletter, Mark Gurman says that Apple has discussed “building an App Store for AI agents.”\nmore…",
+    "content": "Apple has explored a new App Store strategy in the world of AI, according to a new report. In the latest edition of his Power On newsletter, Mark Gurman says that Apple has discussed “building an App Store for AI agents.”\n9to5Mac is supported by Sony: Save over $100 on the Sony WH-1000XM4C, which offer premium sound quality, a foldable design, 27 hours of battery life, and more. Shop now!\nmore…",
     "pub_date": "2026-12-07T13:28:40.000Z",
     "creator": "Chance Miller",
     "tags": "App Store",
@@ -660,6 +850,16 @@
     "id": 14411
   },
   {
+    "source_name": "Cult of Mac",
+    "title": "Apple experiments with mushroom-based leather for iPhone cases",
+    "link": "https://www.cultofmac.com/news/apple-experiments-mushroom-based-leather-iphone-cases",
+    "content": "Apple is experimenting with a mushroom-based material that could give iPhone cases the feel of leather without bringing back animal hides.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T08:17:28.000Z",
+    "creator": "Rajesh Pandey",
+    "tags": "Mac,iOS",
+    "id": 14434
+  },
+  {
     "source_name": "Macworld",
     "title": "Tired of Microsoft 365 bills? Office for Mac is $99.97 for life",
     "link": "https://www.macworld.com/article/3305183/tired-of-microsoft-365-bills-office-for-mac-is-99-97-for-life.html",
@@ -668,6 +868,16 @@
     "creator": "Macworld",
     "tags": "Mac,Services",
     "id": 14412
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "Apple’s next App Store could put AI agents on your iPhone",
+    "link": "https://www.cultofmac.com/news/apple-next-app-store-could-put-ai-agents-iphone",
+    "content": "Apple is reportedly exploring an App Store for AI agents as it looks to expand what AI can do on the iPhone.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-07T04:32:54.000Z",
+    "creator": "Rajesh Pandey",
+    "tags": "Mac,iOS,App Store",
+    "id": 14435
   },
   {
     "source_name": "MacRumors",
@@ -718,6 +928,26 @@
     "creator": "Joe Rossignol",
     "tags": "iOS",
     "id": 14342
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "Today in Apple history: Lousy quarter proves Steve Jobs isn’t invincible",
+    "link": "https://www.cultofmac.com/apple-history/apple-quarterly-loss-2000",
+    "content": "On December 6, 2000, Apple Computer's stock price fell dramatically after lousy quarterly results. However, the best was yet to come in 2001.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-06T17:18:03.000Z",
+    "creator": "Luke Dormehl",
+    "tags": "Mac",
+    "id": 14436
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "Price cut: Get 50-plus AI models for life for just $27.97, with no monthly fees",
+    "link": "https://www.cultofmac.com/deals/askanymodel-multi-ai-platform",
+    "content": "AskAnyModel is a multi-AI platform that gives you lifetime access to models like GPT and Claude, with monthly credits for flagship models.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-06T16:30:53.000Z",
+    "creator": "Cult of Mac Deals",
+    "tags": "Mac",
+    "id": 14437
   },
   {
     "source_name": "AppleInsider",
@@ -778,6 +1008,16 @@
     "creator": "Justin Kahn",
     "tags": "General",
     "id": 14321
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "Grab Apple’s latest AirPods for less than $90 [New low price!]",
+    "link": "https://www.cultofmac.com/deals/airpods-deal",
+    "content": "An AirPods 5 deal lets you save 23% on Apple's most affordable earbuds, now with Active Noise Cancellation.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-06T13:30:22.000Z",
+    "creator": "Ed Hardy",
+    "tags": "Mac",
+    "id": 14338
   },
   {
     "source_name": "AppleInsider",
@@ -1368,16 +1608,6 @@
     "creator": "Ryan Christoffel",
     "tags": "General",
     "id": 14239
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Grab Apple’s latest AirPods for less than $100 [Missed it!]",
-    "link": "https://www.cultofmac.com/deals/airpods-deal",
-    "content": "An AirPods 5 deal lets you save 23% on Apple's most affordable earbuds, now with Active Noise Cancellation.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-04T16:40:22.000Z",
-    "creator": "Ed Hardy",
-    "tags": "Mac",
-    "id": 14338
   },
   {
     "source_name": "9to5Mac",
@@ -2768,235 +2998,5 @@
     "creator": "Ed Hardy",
     "tags": "Mac,iOS,App Store",
     "id": 14164
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Spotify Wrapped 2026 Now Available",
-    "link": "https://www.macrumors.com/2026/12/02/spotify-wrapped-2026-now-available/",
-    "content": "Spotify today released Wrapped for 2026, adding anonymous musical matches, artist trading cards, and a look back at how users' listening tastes have changed over the years.\r\n\r\n\r\nThe company's annual listening recap brings together personal rankings for songs, artists, albums, genres, and podcasts, alongside listening totals and results users can share on social media.\r\n\r\nAudio Twin pairs eligible listeners with someone in another country based on similarities in their music tastes. The experience reveals details including the other listener's city and age, and recommends a song from their favorite tracks. Identifying information remains private, and users must be at least 18 to receive a match.\r\n\r\nSpotify has also introduced Time Machine, which uses previous years of listening activity to highlight changes in users' habits and preferences. Other additions include trading cards displaying statistics for users' favorite artists, a ranking of their most-played playlists, and Intro Track, which reveals the first song they streamed in 2026.\r\n\r\nSound Status gives listeners aged 18 and older one of six relationship-inspired labels based on their habits, such as \"Love Triangle\" for those who frequently return to two favorite artists. Listening Place associates their music with one of 25 filmed settings, ranging from a midnight subway platform to an isolated field.\r\n\r\nListening Receipts provide additional statistics and monthly breakdowns behind their rankings. The returning Listening Age feature also lets previous participants guess how their result has changed since 2025.\r\n\r\nWrapped Party returns after its debut last year, allowing users to compare results with up to nine friends. Invited participants now have 24 hours to join once a party begins, removing the need for everyone to take part simultaneously. The experience also adds a quiz about the group's listening and collectible charms awarded for different habits.\r\n\r\nUsers can access Wrapped by selecting the feed on the Home screen or searching for \"2026 Wrapped.\" A personalized recap requires at least 30 different tracks streamed for more than 30 seconds each outside Private Mode, plus listening to at least five different artists.\r\n\r\nApple Music Replay launched on Monday, with redesigned highlight reels and an All Time dashboard covering subscribers' listening history beyond the current year.\nTag: Spotify\nThis article, \"Spotify Wrapped 2026 Now Available\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-02T15:40:01.000Z",
-    "creator": "Hartley Charlton",
-    "tags": "Services",
-    "id": 14094
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Right-wing think tank again wrongly wants Apple News punished for bias",
-    "link": "https://appleinsider.com/articles/26/12/02/right-wing-think-tank-again-wrongly-wants-apple-news-punished-for-bias?utm_source=rss",
-    "content": "The FTC is again being pressured to investigate Apple News over a left-leaning bias, by a group who doesn't understand how the service works. Its own \"research\" methods are creating the issue they're complaining about.\n\n\nThat would be Apple News+ on an iPhone that is showing an article falsely accusing Apple News+ of bias.\nWhether or not you like Apple News+, you know this. You know that as with YouTube, Amazon, and just about everything online, what you see is curated by an algorithm.\nIf you spend your days searching for articles about chicken farming in Europe, you are going to be shown more news about French poultry farms than you can count. You'll probably also get travel vlogs about visiting Turkey, but that's a different problem.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-02T15:26:32.000Z",
-    "creator": "William Gallagher and Mike Wuerthele <news@appleinsider.com>",
-    "tags": "iOS",
-    "id": 14136
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Better than Black Friday - PROLED MacBook Pro & iMac deals reach $1,000 off",
-    "link": "https://appleinsider.com/articles/26/12/02/better-than-black-friday---proled-macbook-pro-imac-deals-reach-1000-off?utm_source=rss",
-    "content": "Amazon's post-Black Friday Mac deals have knocked $1,000 off Apple's redesigned 16-inch MacBook Pro with PROLED XDR Display and $150 off the M6 iMac.\n\niMac\nBoth Macs went on sale November 6, and they're already available at lower prices than during Black Friday week. Amazon sells and ships both configurations directly, although the discounts vary by color.\nAmazon has dropped the silver 16-inch MacBook Pro with M5 Max to $3,799, down from $4,799. That's another $710 off the price we covered on Black Friday.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-02T15:24:38.000Z",
-    "creator": "Appleinsider Staff <news@appleinsider.com>",
-    "tags": "Mac,Silicon",
-    "id": 14137
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "'All Day Long' ad highlights Apple accessibility features used by disabled parents",
-    "link": "https://appleinsider.com/articles/26/12/02/all-day-long-ad-highlights-apple-accessibility-features-used-by-disabled-parents?utm_source=rss",
-    "content": "The ad, showing the day-to-day of parents with disabilities assisted by Apple technologies, is out one day before International Day of Persons with Disabilities day. The in-house campaign will extend onto social media with \"Shot on iPhone\" images taken with assistive technologies. It's worth a watch for all, and I'm not just saying that because some of my family needs these technologies.\n\n\n\n\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-02T15:23:15.000Z",
-    "creator": "Mike Wuerthele <mike@appleinsider.com>",
-    "tags": "iOS",
-    "id": 14138
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Apple Shares New Video Highlighting Features for Parents With Disabilities",
-    "link": "https://www.macrumors.com/2026/12/02/apple-video-features-parents-disabilities/",
-    "content": "Apple today shared \"All Day Long,\" a new ad highlighting how Apple Intelligence accessibility features on the iPhone and Apple Watch help parents with disabilities in their everyday family life.\r\n\r\n\n\r\nThe approximately two-minute video follows different parents through a chaotic day with their kids, while set to a punk cover of \"The Wheels on the Bus\" by IDLES. \r\n\r\nIn the first scene, a person with vision loss uses the iPhone's Magnifier app to describe a pregnancy test and receive a positive result. Elsewhere, another parent in a wheelchair asks Siri to start a shower for their reluctant child, while a father uses VoiceOver to read a group chat about costume day at school. \r\n\r\nIn a separate scene, a parent with one arm goes grocery shopping with her child and uses the Double Tap function on her Apple Watch to respond to a message, while another parent with hearing loss receives a Sound Recognition notification identifying a sink overflowing with water. \r\n\r\nLater, after the store, and with her child asleep on her chest, the parent scrolls an article on her iPhone with a spoken \"swipe up\" command, as another parent uses their iPhone to get a better idea of what their two kids are doing in the bath (it turns out they're covered in spaghetti and sauce). The day ends with a pillow fight and the same father telling Siri \"Lights off\" by voice.\r\n\r\n\"Apple has built-in features with Apple Intelligence – like Magnifier, Voice Control, and VoiceOver – that can help parents with disabilities thrive all day long,\" Apple says in the video's description.\r\n\r\nTags: Accessibility, Apple Ads\nThis article, \"Apple Shares New Video Highlighting Features for Parents With Disabilities\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-02T15:10:34.000Z",
-    "creator": "Tim Hardwick",
-    "tags": "iOS,App Store",
-    "id": 14095
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.3 adds four new ways to customize your iPhone",
-    "link": "https://9to5mac.com/2026/12/02/ios-27-3-adds-four-new-ways-to-customize-your-iphone/",
-    "content": "iOS 27.3 is coming soon, and in addition to packing lots of new features, the update adds several new ways to customize your iPhone. Here’s what’s new.\nmore…",
-    "pub_date": "2026-12-02T15:05:40.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS",
-    "id": 14119
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
-    "link": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
-    "content": "OpenAI is bringing its proactive Dots assistant to more ChatGPT users today, expanding access worldwide through the $20/month Plus plan. Dots previously required the $100/month plan for most users. The announcement also includes usage promotions and updated mobile app rollout details. \nmore…",
-    "pub_date": "2026-12-02T14:55:45.000Z",
-    "creator": "Zac Hall",
-    "tags": "App Store",
-    "id": 14120
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Security Bite: November in review, from spyware on the App Store to Full Disk Access changes",
-    "link": "https://9to5mac.com/2026/12/02/security-bite-november-in-review-from-spyware-on-the-app-store-to-full-disk-access-changes/",
-    "content": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening & Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\nTypically, November is a quieter month heading into the holidays. However, this year it was anything but. We saw government spyware sitting on the App Store, the biggest crypto heist in history tracing back to a Mac, and Apple finally showing its hand on changes to Full Disk Access.\nHere’s a look back at the tumultuous month for Apple privacy and the Mac threat landscape.\nmore…",
-    "pub_date": "2026-12-02T14:52:55.000Z",
-    "creator": "Arin Waichulis",
-    "tags": "Mac,App Store",
-    "id": 14121
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Siri AI daily limits could plunge by up to 94% in iOS 27.3",
-    "link": "https://www.cultofmac.com/news/siri-ai-daily-limits-ios-27-3-leak",
-    "content": "Siri AI daily limits drop up to 94% in iOS 27.3, with free users reportedly falling from 320 requests to 20 per device.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-02T14:43:51.000Z",
-    "creator": "Anurag Chawake",
-    "tags": "Mac,iOS",
-    "id": 14165
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Oura rings can now measure your jet lag and fertility to offer personalized guidance",
-    "link": "https://9to5mac.com/2026/12/02/oura-rings-can-now-measure-your-jet-lag-and-fertility-to-offer-personalized-guidance/",
-    "content": "Oura rings have been updated with two new capabilities, giving the app the ability to measure your jet lag and – for women – improved guidance on your fertile days. The company says a peer-reviewed study showed that fertility measurement in the app was twice as accurate as the conventional calendar method … \nmore…",
-    "pub_date": "2026-12-02T14:41:59.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "App Store",
-    "id": 14122
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "PROLED MacBook Pro Receives Massive $1,000 Amazon Discount [Update: Gone]",
-    "link": "https://www.macrumors.com/2026/12/02/proled-macbook-pro-1000-discount/",
-    "content": "Apple's MacBook Pro with PROLED XDR is seeing a massive $1,000 discount right now on Amazon, undercutting the Black Friday price by over $700. \r\n\r\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running.\r\n\r\n$3,799.00 in Silver, down from $4,799.00. Amazon provides an estimated delivery date of December 7 for free delivery options.\r\n\r\n\n$1,000 OFF\n16-inch PROLED MacBook Pro (36GB/2TB) for $3,799.00\n\n\r\n\r\n$3,099.00 for the 24GB/1TB model, a $300 discount.\r\n\r\n16-inch 24GB RAM/1TB - $3,099.00, down from $3,399.00\n\r\n16-inch 48GB RAM/1TB - $3,763.00, down from $3,999.00\n\r\n16-inch 36GB RAM/2TB - $3,799.00, down from $4,799.00\n\r\n16-inch 48GB RAM/2TB - $5,072.00, down from $5,399.00\n\r\n\r\nApple Deals roundup where we recap the best Apple-related bargains of the past week.\r\n\r\nUpdate: The $1,000 discount has expired, but other PROLED deals remain live.\r\n\r\n\r\n\r\nDeals Newsletter\n\r\nInterested in hearing more about the best deals you can find this holiday season? Sign up for our Deals Newsletter and we'll keep you updated so you don't miss the biggest deals of the season!\r\n\r\n\r\n\r\n\n\n\n\n\n\r\n\nRelated Roundup: Apple Deals\nThis article, \"PROLED MacBook Pro Receives Massive $1,000 Amazon Discount [Update: Gone]\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-02T14:14:11.000Z",
-    "creator": "Mitchel Broussard",
-    "tags": "Mac",
-    "id": 14096
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "OLED screen production for iPad Air underway for spring 2027 launch",
-    "link": "https://appleinsider.com/articles/26/12/02/oled-screen-production-for-ipad-air-underway-for-spring-2027-launch?utm_source=rss",
-    "content": "Production has started for the OLED display of an inbound iPad Air update, right on schedule for a forecasted launch in early 2027.\n\n\nCurrent-gen iPad Air without OLED\nThe iPad Air has long been rumored to follow in the footsteps of the iPad Pro line and now the iPad mini in getting an upgrade to an OLED display. With speculation putting a launch of the model with the new display tech in early 2027, the supply chain is working to make that a reality.\nAccording to The Elec, Samsung Display will be the only supplier of OLED panels for the 13-inch iPad Air. Samsung Display will also provide 11-inch panels for the smaller model, but it may not be the only supplier.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-02T14:08:41.000Z",
-    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
-    "tags": "iOS",
-    "id": 14139
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "iPhone 18 could lose some of its appeal over cheaper iPhone 18e",
-    "link": "https://www.cultofmac.com/news/iphone-18-rumors-iphone-18e",
-    "content": "Leaks indicate the iPhone 18 and the more-affordable iPhone 18e might be quite similar. Maybe too similar. Here's what to expect.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-02T14:00:01.000Z",
-    "creator": "Anurag Chawake",
-    "tags": "Mac,iOS",
-    "id": 14166
-  },
-  {
-    "source_name": "Macworld",
-    "title": "Apple wants to turn your iPad doodles into ornaments on its 350-foot Christmas ‘trees’",
-    "link": "https://www.macworld.com/article/3303975/apple-wants-to-turn-your-ipad-doodles-into-ornaments-on-its-350-foot-christmas-trees.html",
-    "content": "Macworld\n\n\n\n\n\nThe monumental chimneys of Apple’s London HQ make the perfect canvas for Christmas light shows, and in recent years the company has commissioned such displays from Aardman Animations and the late artist David Hockney. In 2025, however, it turned to the British public for inspiration, and that tradition continues this year with an event called Baubles on Battersea.\nU.K. iPad owners are invited to design a bauble (ornament) and submit it for inclusion as part of what the company describes as “magical, ever-growing Christmas trees” projected onto the 350-foot (109-meter) river-facing chimneys and wash towers. The design doesn’t need to take the form of a conventional Christmas decoration, either. Apple insists that your ornament “can be as wild and wonderful as you like,” and the samples include butterflies, octopuses, and sharks as well as more traditional festive fare.\nGiven Apple’s famously family-friendly sensibilities, it’s probably wise not to make your design too wild, mind you. “We can’t accept baubles that include brand names, logos or trademarks,” Apple says, “or baubles that contain any content that is political, offensive, harmful or objectionable. We also can’t accept baubles that include personal information, social media handles or the likeness of any real individual, or any words other than short festive greetings.”\nSubmissions opened Tuesday and will remain open until 11:59 pm on December 17. To take part, grab a template from the dedicated page on Apple’s website, open your favorite drawing app and design your bauble, then submit it on the same page. The use of AI is explicitly forbidden.\nThe images will be projected on the chimneys from 5 pm to 10:30 pm every night from December 10-21. If your bauble is accepted, you’ll get an email notification within 48 hours of submitting it. It will then become part of the rotating cycle projected on the chimneys. But you can jumpstart this process by checking in (using a link in that email) when you’re nearby “to see it light up the towers.”\nThe event is called Baubles on Battersea because Apple’s London HQ is located at Battersea Power Station, a decommissioned coal station and Grade II listed building on the south bank of the Thames. It’s featured on the cover of Pink Floyd’s 1977 album Animals.",
-    "pub_date": "2026-12-02T13:51:56.000Z",
-    "creator": "Macworld",
-    "tags": "iOS,App Store",
-    "id": 14153
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "This AI image generator actually remembers your brand, and it costs just $59 for life",
-    "link": "https://www.cultofmac.com/deals/drawthis-ai-image-tool-for-brands",
-    "content": "You can make on-brand ads, product shots, book covers and more with DrawThis. A lifetime subscription to the AI image tool is on sale now.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-02T13:45:50.000Z",
-    "creator": "Cult of Mac Deals",
-    "tags": "Mac,Services",
-    "id": 14167
-  },
-  {
-    "source_name": "Macworld",
-    "title": "iPhone 18 and iPhone 18e: Release date, rumored specs, price, cameras, and latest news",
-    "link": "https://www.macworld.com/article/3188152/iphone-18e-18-2027-release-date-specs-price-cameras.html",
-    "content": "Macworld\n\n\n\n\n\nFor years, Apple has followed a predictable iPhone launch schedule, introducing new iPhones in September – the standard model and the Pro model. In the spring, Apple often releases a less expensive phone – previously the “SE” iPhones and, more recently, the “e” series.\nApple has now split the iPhone 18 launch. It unveiled the iPhone 18 Pro, iPhone 18 Pro Max and foldable iPhone Duo in September 2026, without announcing a standard iPhone 18 or iPhone 18e. Reports point to a spring 2027 launch for the less expensive models, but Apple has not confirmed either phone or a release date.\nSo, what can we expect from the iPhone 18 and 18e? Both phones are expected to feature Apple’s A20 chip, while recent leaks point to possible camera upgrades for the iPhone 18 and the long-awaited arrival of Dynamic Island on the iPhone 18e. \nBelow is a log of what we’ve heard so far about the standard iPhone 18 and iPhone 18e, based on the most recent and reliable rumors, analyst reports, and leaks, along with historical precedent.\niPhone 18 vs 18e rumors at a glance\n\n\niPhone 18iPhone 18e\n\nExpected releaseFebruary or March 2027 (rumored)February or March 2027 (rumored)\nExpected price$899$699\nDisplay size6.3 inches6.1 inches\nRefresh rateUp to 120Hz ProMotion60Hz\nDisplay cutoutDynamic Island, likely unchanged Dynamic Island rumored, but disputed\nProcessorA20, expected 2nmA20, expected 2nm\nRAM9GB or 12GB9GB most likely\nRear camerasTwo 48MP cameras expected; thicker camera module rumoredSingle 48MP Main expected\nFront cameraRumored 24MPRumored 12MP\nCamera ControlYes, possibly simplifiedNot expected\nCellular modemApple C2 expectedApple C2 expected\nWi-Fi/BluetoothLikely N1Likely N1\nDesignSimilar to iPhone 17, according to leaked dummy models and CAD imagesSimilar to iPhone 17e; conflicting reports about camera housing\nBiggest uncertaintyCamera and RAM upgradesDynamic Island and rear camera design\n\n \n\n\n\n\n\n\nDid Apple launch the iPhone 18 in September?\nNo. Apple’s September 9 event came and went without an iPhone 18 or 18e. The company announced the iPhone 18 Pro, Pro Max and iPhone Duo instead. The standard and lower-cost models are rumored for spring 2027, although Apple has not confirmed that timetable.\nThe new split-release strategy may make Apple’s increasingly large iPhone lineup easier to manufacture, while giving its premium models the spotlight during the crucial fall launch period.\nIt would also create a second major iPhone launch window in spring, when the iPhone 18 is expected to arrive alongside the iPhone 18e and Air 2. There is a separate rumor that the Air 2 could effectively become the iPhone 18, but that claim remains fairly speculative at this stage.\n\n\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\n\nWhen will the iPhone 18 and 18e release?\niPhone 18: Expected in February or March 2027 with an A20 chip, more RAM, and possible camera upgrades.\niPhone 18e: Expected in February or March 2027 with an A20 chip, 9GB of RAM, and Apple’s C2 modem, while retaining a single 48MP rear camera.\nApple has launched its standard and high-end iPhone models together every fall since the first Pro models arrived in 2019, but that changed in 2026. Apple launched the iPhone 18 Pro models in September without a standard iPhone 18, which isn’t expected to arrive until early 2027. This would leave the iPhone 17 on sale for approximately 18 months before its replacement arrives.\nIn his November 22, 2026, Power On newsletter, Bloomberg’s Mark Gurman narrowed down the expected launch window for the iPhone 18 and iPhone 18e to February or March 2027. However, the second-generation iPhone Air is reportedly further behind in Apple’s manufacturing schedule and could arrive later. Gurman also suggests that Apple may stagger its product announcements rather than hold a single spring launch event.\nHow many new iPhones will Apple launch?\nThere has been some speculation that the iPhone 18 and iPhone Air 2 could be the same device. Leaker “Early Apple” claimed on X that Apple is “exploring the idea” of calling what is essentially the iPhone Air 2 the iPhone 18 rather than launching a third model. In July 2026, Jon Prosser made a similar suggestion in a FTP video, claiming that Apple could eventually streamline its lineup around the iPhone, iPhone Pro, and iPhone Duo, with the Air serving as a stepping stone toward that strategy.\nHowever, photos of alleged iPhone 18 and iPhone Air 2 dummy units shared by Sonny Dickson on November 20, 2026, suggest that Apple is developing two separate devices. The standard iPhone 18 appears to retain a design similar to that of the iPhone 17, with two vertically arranged rear cameras, while the second-generation iPhone Air looks set to gain a second camera housed in its distinctive horizontal camera plateau. The latest reports therefore suggest that Apple is planning to launch three distinct iPhone models in the first half of 2027.\n\n\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\n\nWhat the iPhone 18 Pro launch revealed about the iPhone 18\nThe iPhone 18 Pro’s A20 Pro chip gives us our first look at this generation of Apple silicon. \nIt does not confirm the standard A20’s specifications though. We still don’t know how much RAM the iPhone 18 or 18e will have, or which Pro features will be available with the cheaper phones. \n\n\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\n\n\n\n\n\n\nWhat specs will the iPhone 18 and iPhone 18e have?\nApple has introduced the A20 Pro chip in the iPhone 18 Pro and Pro Max. The iPhone 18 and 18e are expected to use a standard A20, although Apple has not announced that chip. Like A20 Pro, the standard chip could use a 2-nanometer manufacturing process, but its specifications remain unknown.\nThe A20 may retain the A19’s six-core CPU while improving performance and efficiency. A five-core GPU is possible for the iPhone 18, with a reduced configuration potentially reserved for the 18e. Those are predictions based on Apple’s existing chip lineup, rather than confirmed details. We also expect improvements to on-device AI processing, although the standard A20 may differ substantially from A20 Pro, which has a Dual 16-core Neural Engine.\nThe standard iPhone 18 is rumored to have more RAM than the iPhone 17’s 8GB. Analyst Jeff Pu has predicted 12GB, while Ming-Chi Kuo has suggested an unusual 9GB configuration for both the iPhone 18 and 18e. Given rising memory costs, we consider 9GB plausible, but there is no agreement yet on how much memory either phone will have.\nThe amount of RAM could affect more than multitasking. Apple already reserves some iOS 27 features – including customizable Siri voice expressivity and pace, and more accurate on-device dictation – for iPhone Air and iPhone 17 Pro models and later. That makes feature support an important question for the iPhone 18 and 18e. Apple has not said whether 9GB or 12GB of RAM determines eligibility for those features, so we cannot assume that either phone will include or miss out on them.\nApple has also introduced its C2 cellular modem in the iPhone 18 Pro. Apple says it supports mmWave in the U.S., delivers faster uploads than C1X and uses 15 percent less energy. The iPhone 18 and 18e may adopt C2, but Apple has not confirmed their modems. Both could also use Apple’s N1 wireless chip, which supports Wi-Fi 7, Bluetooth 6 and Thread, though that remains a prediction for the unannounced phones.\n\n\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\n\nWill the iPhone 18 and 18e’s cameras be improved?\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\tiPhone 17e camera. \nDavid Price / Foundry\n\n\n\n\n\n24MP selfie camera on iPhone 18\niPhone 18e may retain a 12MP selfie camera\n48MP Main cameras expected\nRevised Camera Control button on iPhone 18\nThe iPhone 18 could get another front-camera upgrade. Apple introduced an 18MP Center Stage camera with the iPhone 17 generation, but reports now suggest the standard iPhone 18 will move to a 24MP selfie camera. That should potentially deliver more detail and give Apple more resolution to work with for cropping and computational photography.\nThe rumor that the iPhone 18 and iPhone Air 2 could be one and the same may mean that the iPhone Air gets a second rear camera. \nThe situation with the iPhone 18e is less clear. While some rumors have suggested that 24MP cameras could spread across the wider iPhone 18 family, a November 2025 J.P. Morgan report said the lower-cost iPhone 18e will retain a 12MP front camera. For now, we wouldn’t assume that the 18e will get the same selfie-camera upgrade as the iPhone 18.\nThe current iPhone 17 has 48MP Main and 48MP Ultra Wide cameras, while the iPhone 17e has a single 48MP Main camera. We expect the iPhone 18 and 18e to retain these respective camera configurations, although there may be some changes to the camera hardware.\nAccording to a November 23, 2026, report by Engadget, leaked CAD images suggest that the iPhone 18’s rear camera module will increase in thickness from 3.45mm to 3.8mm. This could indicate an upgraded camera sensor. \nThe same report suggested that Apple could make the iPhone 18e’s camera bump much bigger, with a roughly square 28 x 35mm module housing the single rear camera, flash and microphone, similar to the arrangement on the iPad Pro.\nHowever, on December 1, 2026, leaker Sonny Dickson shared photos of an alleged iPhone 18e dummy unit that show a single protruding camera lens without the larger surrounding module, much like the iPhone 17e. \nApple may also simplify Camera Control. According to Weibo leaker Instant Digital, the iPhone 18’s button will retain pressure sensitivity but drop the capacitive sensing used by current models, potentially reducing complexity and cost. The iPhone 18e isn’t expected to gain Camera Control.\n\n\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\n\nWill the iPhone 18e get a display upgrade?\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\tiPhone 17e display.\nDavid Price / Foundry\n\n\n\n\nThe iPhone 18 is likely to use a display similar to the iPhone 17, with up to 1,000 nits of typical SDR brightness, 1,600 nits peak HDR brightness, and up to 3,000 nits outdoors. According to CAD images seen by Engadget in November 2026, the standard iPhone 18 is expected to retain the same size Dynamic Island as the iPhone 17, rather than adopting the smaller cutout introduced with the iPhone 18 Pro.\nThe iPhone 18e could get a more noticeable upgrade, although reports are inconsistent. The current iPhone 17e uses an older display with relatively modest brightness and a notch rather than Dynamic Island. Some reports suggest the iPhone 18e will finally move to a newer panel with Dynamic Island, potentially bringing it closer to the iPhone 15, which offered up to 2,000 nits of outdoor brightness.\nOn December 1, 2026, leaker Sonny Dickson shared photos of an alleged iPhone 18e dummy unit with markings that appear to indicate a pill-shaped display cutout rather than a notch. If accurate, the iPhone 18e could mark the end of the notch on new iPhones, almost a decade after Apple introduced it with the iPhone X in 2017.\nHowever, similar rumors circulated ahead of the launches of both the iPhone 16e and 17e, and neither phone gained Dynamic Island.\nWhat does appear more likely is that Apple will continue to limit the 18e to a 60Hz display. According to Digital Chat Station, the phone will retain a 60Hz LTPS OLED panel rather than adopting the LTPO technology used for ProMotion. That would mean no 120Hz ProMotion refresh rate or Always-On display, even as those features become more widespread elsewhere in the iPhone lineup.\n\n\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\n\nHow much will the iPhone 18 and 18e cost?\nFollowing the iPhone 18 Pro launch in September, Apple increased the price of the iPhone 17 from $799 to $899 and the iPhone 17e from $599 to $699 in the U.S. \nThe iPhone 18 Pro and Pro Max launched at $1,199 and $1,299 respectively, also reflecting a $100 increase over their predecessors. \nRising DRAM and NAND costs may help explain the increases, although Apple has not attributed these specific iPhone price changes to a single cause. \nThere may be further pressure on 2027 prices. DigiTimes reports that Apple has accepted higher prices from Samsung for memory supplied in early 2027. That could make it harder for Apple to hold the iPhone 18 and 18e at the current models’ starting prices.\nWill Apple increase prices further when the new models launch? Rising component costs could also affect the iPhone 18 and 18e, but it is too early to say whether Apple will raise their prices, or by how much.\n\n\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\n\nShould you wait for iPhone 18?\nIf you want a Pro iPhone, the iPhone 18 Pro and Pro Max are available now. If you prefer a standard or lower-cost model and your current phone is serving you well, you could wait: the iPhone 18 and 18e are rumored to arrive in spring 2027, although Apple has not confirmed either launch.\nThere’s no need to wait if you need a phone now. We still recommend the iPhone 17 and 17e, which start at $899 and $699 respectively. \nIf price is your main concern, look for discounts during Amazon’s October sale and Black Friday. You may also find a worthwhile deal sooner, particularly from a retailer or through a carrier offer. Read: When is the best time to buy a new iPhone?",
-    "pub_date": "2026-12-02T13:44:26.000Z",
-    "creator": "Macworld",
-    "tags": "iOS,Rumors,Silicon",
-    "id": 14154
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Apple can't make the 20th anniversary iPhone completely bezel-free, but it's trying",
-    "link": "https://appleinsider.com/articles/26/12/02/apple-cant-make-the-20th-anniversary-iphone-completely-bezel-free-but-its-trying?utm_source=rss",
-    "content": "A new leak claims that Apple is trying to minimize the bezels on the iPhone 20 Pro, but cost and sheer production complexity mean that it cannot be made entirely full-screen.\n\n\nThe iPhone 20 Pro will have smaller bezels than the current iPhone 18 Pro, but won't lose them completely.\nMost rumors about the 20th anniversary iPhone 20 Pro have centered on how it will have an all-glass design, but now leaker with a mixed track record has said there is a limit. Saying that they are 60% sure of this report, leaker Lanzk on yeux1122's Naver blog claims that Apple can't produce a fully bezel-free design.\nSpecifically, the leaker says, in translation, that the \"unit price/cost yield issue\" is the substantial problem. Citing unspecified suppliers, the leak claims that Apple's manufacturers just cannot make the all-glass design in sufficient quantities.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-02T13:42:11.000Z",
-    "creator": "William Gallagher <wg@williamgallagher.com>",
-    "tags": "iOS,Rumors",
-    "id": 14140
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Apple Escapes $502 Million Payout in UK Optis Patent Dispute",
-    "link": "https://www.macrumors.com/2026/12/02/apple-502-million-payout-optis-patent-dispute/",
-    "content": "Apple today managed to overturn a British legal order that it must pay U.S. company Optis Wireless $502 million for infringing on its patents related to 4G technology.\r\n\r\n\r\nThe current UK fight isn't about whether Apple infringed the patents, but rather what Apple should reasonably owe for using them. Patents deemed essential to a wireless standard must be licensed on fair, reasonable, and non-discriminatory (FRAND) terms, and today's ruling in England was about how to interpret the FRAND terms of a patent license on a global basis.\r\n\r\nReuters (via Yahoo! Finance), the United Kingdom's Supreme Court has ruled that the lower Court of Appeal wrongly relied on a similar licence agreed between Optis and Google when it sought to decide what a FRAND rate would be for Apple.\r\n\r\nSpecifically, the Supreme Court said the Court of Appeal was wrong to conclude that if there was a range of FRAND rates, patent holders were entitled to the top of the range. The Court of Appeal was also said to be wrong to rule that the limitation period for bringing lawsuits (typically six years) should be disregarded when setting the FRAND terms.\r\n\r\n2020 ruling in a separate case, Unwired Planet vs Huawei, the UK Supreme Court held that British courts can set worldwide patent licensing rates, even though they can only rule on the infringement of UK patents. That decision opened the door for Optis to pursue global damages.\r\n\r\nAfter a 2021 High Court finding that Apple had infringed two of its patents, with the potential bill reported to run as high as $7 billion, an Apple lawyer told the court the company could withdraw from the UK rather than accept terms it considered \"commercially unacceptable.\" Apple later backed away from that position.\r\n\r\nMacRumors, Optis said the following:\n\"Optis is gratified that the UK Supreme Court has endorsed findings that Apple has engaged in non-FRAND conduct and hold-out practices which have negatively influenced licence rates to the detriment of SEP holders. Although a limited further review will be required, Optis looks forward to establishing a true FRAND rate in the near term for its patent portfolio that Apple must pay to Optis.\"\nApple said Optis doesn't develop technologies or make products, and that it bought the cellular standard essential patents in the case in order to extract payments from other companies. According to Apple, since Optis sued it in the U.S. and the UK it has made ever-increasing demands for a license to its portfolio.\r\n\"At Apple we work tirelessly to create the best products in the world, and we're always willing to pay a fair price for the technology we use,\" Apple told MacRumors. \"We thank the Supreme Court for its consideration and for its decision allowing the High Court to revisit a fair and reasonable rate for global cellular essential patents. This is important for UK innovation, especially for smaller businesses that can't meet the unreasonable licensing demands of entities like Optis.\"\nIn May 2023, a UK trial court set a FRAND license at $56 million plus roughly $7 million in interest. Optis appealed the verdict. In May 2025, the Court of Appeal raised the award to $502 million in royalties plus about $250 million in interest. Apple said that figure came from a flawed and internally inconsistent methodology that contradicted the court's own recent decision in a similar case.\r\n\r\nApple said the Supreme Court has now vacated that award and sent the case back to the High Court to recalculate a fair and reasonable rate. It also said the court adopted its position on limitation periods, overturning a 2024 InterDigital vs Lenovo decision that required licensees to pay royalties on all past sales regardless of age.\r\n\r\nArticle updated 11/2 with statements from Apple and Optis.\nTags: Patent Lawsuits, United Kingdom\nThis article, \"Apple Escapes $502 Million Payout in UK Optis Patent Dispute\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-02T13:36:41.000Z",
-    "creator": "Tim Hardwick",
-    "tags": "Services",
-    "id": 14097
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
-    "link": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
-    "content": "Following the launch of Apple Music Replay on Monday, Spotify today officially launched Spotify Wrapped 2026. As always, Spotify Wrapped allows you to view your top songs, artists, albums, and more for the year in an easily shareable format.\nThis year, Spotify has also debuted a bunch of new features for Wrapped, including Sound Status, Listening Place, Audio Twin, Time Machine, and more.\nmore…",
-    "pub_date": "2026-12-02T13:33:58.000Z",
-    "creator": "Chance Miller",
-    "tags": "Services",
-    "id": 14123
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "HomeView's split audio architecture also uses an accelerometer",
-    "link": "https://appleinsider.com/articles/26/12/02/homeviews-split-audio-architecture-also-uses-an-accelerometer?utm_source=rss",
-    "content": "The split audio architecture in HomeView was a first for Apple, with an interview about the smart home device revealing more details about the design considerations behind the new product line.\n\n\nA HomeView mid-setup\nIn November, Apple executives discussed the journey to design and produce HomeView. In its continued post-launch promotion, Apple has talked a bit more about the smart home device.\nSpeaking to Brian Tong, Katie McDonald from the HomeView Product Marketing Team started by discussing how the HomeView came into being.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-02T13:23:39.000Z",
-    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
-    "tags": "General",
-    "id": 14141
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "iPhone 20 Pro's Redesign May Be Less Radical Than Expected",
-    "link": "https://www.macrumors.com/2026/12/02/iphone-20-pro-redesign-less-radical-than-expected/",
-    "content": "Apple's 20th-anniversary iPhone is unlikely to achieve a completely bezel-free design due to manufacturing costs and production challenges, according to a new rumor from South Korea.\r\n\r\n\r\nIn a new post on Naver, the leaker and news aggregator known as \"yeux1122\" shared information attributed to sources at companies in South Korea. The account characterized the display plans as a \"compromise with reality.\"\r\n\r\nAccording to the post, high unit costs and production-yield issues make it increasingly unlikely that Apple will implement a truly bezel-free design for the 20th anniversary iPhone. Nevertheless, Apple is reportedly retaining a design intended to deliver a substantial, noticeable improvement for users, even if it falls short of the most ambitious bezel-free appearance. The display is still said to curve along all four sides.\r\n\r\nDynamic Island, rather than adopting an under-display camera, is becoming increasingly likely. Manufacturing costs and production yields were again cited as significant obstacles.\r\n\r\nsaid in January that a smaller ‌Dynamic Island‌ would remain through 2027, while the leaker \"Fixed Focus Digital\" claimed in March that difficulties developing under-display Face ID have led Apple to prioritize gradually shrinking the cutouts over time.\r\n\r\nBloomberg's Mark Gurman reported in August that Apple had abandoned a more ambitious design that replaced more of the metal enclosure with glass, after encountering difficulties joining the glass panels and manufacturing the device at scale. The design still planned for 2027 reportedly features curved front and rear glass separated by a thin metal band.\r\n\r\nclaimed in November that Apple had reduced the curvature of the glass over several prototype revisions. The device reportedly retains bezels measuring around 1mm, but use the surrounding glass to make the borders appear almost invisible when viewed head-on. The latest Naver claims similarly suggest that Apple could deliver a noticeably different appearance while stopping short of a completely bezel-free, uninterrupted display.\r\n\r\nTags: 20th-Anniversary iPhone, Naver\nThis article, \"iPhone 20 Pro's Redesign May Be Less Radical Than Expected\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-02T13:05:40.000Z",
-    "creator": "Hartley Charlton",
-    "tags": "iOS,Rumors",
-    "id": 14098
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Newton MessagePad is back as a great iPhone & iPad app",
-    "link": "https://appleinsider.com/articles/26/12/02/newton-messagepad-is-back-as-a-great-iphone-ipad-app?utm_source=rss",
-    "content": "A developer that released third-party apps for the Apple Newton in the 1990s has released a version of the famous MessagePad software for the iPhone, complete with both the fun and the annoyances.\n\n\nThat's an original and long-dead Apple Newton MessagePad in the background, but now PDA Notes brings the full 1990s experience to the iPhone.\nThree decades ago, Apple predicted the future of technology, even if it couldn't quite deliver on its vision. Today there is a clear line from the Apple Newton to the iPhone and the iPad, and now there is also a route right back there.\nTokyo-based developer Enfour has released what it calls PDA Notes, an app that brings the Newton experience to both iPhone and iPad. It even supports the iPhone Duo for a wide-screen app a thousand miles away from Apple's original.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-02T13:04:24.000Z",
-    "creator": "William Gallagher <wg@williamgallagher.com>",
-    "tags": "iOS,App Store",
-    "id": 14142
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "China’s BOE starts making OLED iPad Air displays without waiting for Apple’s approval",
-    "link": "https://9to5mac.com/2026/12/02/chinas-boe-starts-making-oled-ipad-air-displays-without-waiting-for-apples-approval/",
-    "content": "Samsung has long been Apple’s primary display partner, making screens for the company’s most advanced devices like the iPhone Duo and OLED MacBook. China’s BOE is only able to make lower-end OLED panels for Apple’s cheaper products like the iPad Air.\nA new supply-chain report says that BOE has already started production of displays for the upcoming 11-inch iPad Air without waiting for Apple’s approval … \nmore…",
-    "pub_date": "2026-12-02T12:52:33.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "Mac,iOS",
-    "id": 14124
   }
 ]
