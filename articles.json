@@ -1,5 +1,135 @@
 [
   {
+    "source_name": "MacRumors",
+    "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+    "link": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+    "content": "Anthropic today updated Claude with new voice-based features, including quick write and live translation. The new options are available in beta across the desktop and mobile apps.\r\n\r\n\r\nWith quick write, users can talk to Claude on almost any website or app and have Claude transcribe and edit. Shortcuts activate the feature, with one for direct dictation and another for help with wording or tone.\r\nOnce you turn on quick write in the Claude desktop app on Mac, Windows, or Linux, you can use it in your other apps. You need to click where you want to write, for example an email or a message to a coworker, then hold down a keyboard shortcut and start talking. The text appears right there, so you don't have to copy it over from Claude. Claude can also tidy up what you said, so \"Let's meet at 3, actually, make it 4\" becomes \"Let's meet at 4.\"\n\r\nQuick write listens while the shortcut is held, and audio isn't stored. Anthropic says requests and cleaned-up dictations are saved as text, but what's dictated isn't used for model training unless it's flagged for safety review. It doesn't work in terminals or password fields.\r\n\r\nLive translation can translate out loud between two people who speak different languages. Both people can share a phone, and Claude will translate each side of the conversation.\r\n\r\nAnthropic is also adding more languages to voice mode and dictation. Claude supports dictating in 60 languages, and voice mode in 50 languages.\r\n\r\nAlong with the language updates, Anthropic announced voice mode tasks, allowing users to ask Claude to do things like make slides, write documents, or update spreadsheets while the model continues to listen.\r\n\r\nTag: Anthropic\nThis article, \"Anthropic's Claude Gains Quick Write Dictation and Live Translation\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-18T01:10:44.000Z",
+    "creator": "Juli Clover",
+    "tags": "Mac,App Store",
+    "id": 15115
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
+    "link": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/",
+    "content": "The iPhone 18e will have a larger display and a Dynamic Island that replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the iPhone 18 and the iPhone 18e, based on the leaked dummies.\r\n\r\n\r\nIt looks like the iPhone 18e will adopt the same 6.3-inch display expected for the ‌iPhone 18‌ rather than the 6.1-inch panel Apple used for the iPhone 17e. A ‌Dynamic Island‌ instead of a notch will narrow the differences between the two iPhones. The iPhone 18e dummy model also has a Camera Control button, which the ‌iPhone 17e‌ lacks.\r\n\r\nFace ID system, which largely matches prior information. The display claim raises questions, because the current iPhone 17 and ‌iPhone 17e‌ use different display technology. The ‌iPhone 17‌'s 6.3-inch display supports a 120Hz ProMotion refresh rate, while the ‌iPhone 17e‌ is limited to 60Hz. With a shared display, Apple's most affordable iPhone could get a 120Hz upgrade, or the ‌iPhone 18‌ could lose ProMotion.\r\n\r\n\nBREAKING: Apple's iPhone 18 and 18e are literally the SAME phone, with only 2 changes:\r\n1 - 2nd camera\r\n2 - Relocated microphone &amp; flash\r\n\r\nOther than that, Apple is using the SAME:\r\n1 - Chassis\r\n2 - 6.3\" Display\r\n3 - Back Glass panel\r\n4 - Logic Board/Chip\r\n5 - Battery\r\n— Vadim Yuryev (@VadimYuryev) December 17, 2026\n\r\n\n\r\nRumors from earlier this year suggested the ‌iPhone 18‌ and iPhone 18e would share multiple components, and Apple is said to be \"downgrading\" the ‌iPhone 18‌ to cut costs, with changes that could affect display quality. If the rumors and Yuryev's dummy models are accurate, the ‌iPhone 18‌ could be little more than an iPhone 18e with a second camera. A leaked ‌iPhone 18‌ dummy model eliminates the camera bump in favor of just two vertical camera lenses, which closely mirrors the iPhone 18e's single camera with no camera bump.\r\n\r\ntwo separate iPhone 18 dummy models circulating, and one has to be wrong.\r\n\r\niPhone Air 2 dummy featuring a thicker camera bump, a slightly thicker chassis, and a dual-lens camera setup. The ‌iPhone Air‌ 2 dummy model is similar to the dummy model that leaked in November, and it is in line with rumors suggesting Apple will add a second camera to the device.\r\n\r\n\nBREAKING: Apple's upcoming iPhone Air 2 is confirmed to come with dual cameras.\r\n\r\nCamera bump is MUCH thicker.\r\n\r\nPhone itself is also THICKER, not thinner like recent leaks.\r\n\r\nDoes NOT get smaller Dynamic Island.\r\n\r\n— Vadim Yuryev (@VadimYuryev) December 18, 2026\n\r\n\n\r\nThe ‌iPhone 18‌, iPhone 18e, and ‌iPhone Air‌ 2 are all expected in spring 2027.\nRelated Roundup: iPhone 17e\nTag: Dynamic Island\nBuyer's Guide: iPhone 17e (Caution)\nThis article, \"iPhone 18e Could Get 6.3-Inch Display and Dynamic Island\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-18T00:46:09.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS",
+    "id": 15116
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+    "link": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
+    "content": "Apple's upcoming iPhone 18 could feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged ‌iPhone 18‌ dummy model shared by Max Tech's Vadim Yuryev.\r\n\r\n\r\nThe dummy model has the same two vertical camera lenses as the iPhone 17, but with no raised area below them for an overall thinner profile. The flash also has a slightly different design.\r\n\r\n\nBREAKING: Apple is redesigning the camera bump on the base iPhone 18, completely removing the pill-shaped 3D Glass design and moving to a flat glass panel.\r\n\r\nFor the first time in years, the camera bump is less thick vs 17.\r\n\r\n— Vadim Yuryev (@VadimYuryev) December 17, 2026\n\r\n\n\r\nDummy models are used by case makers to prepare cases for new iPhones before they launch. The non-functional iPhone replicas use leaked dimensions and design information sourced from Apple's supply chain. Leaked dummy models tend to be accurate representations of what we can expect from new iPhone models.\r\n\r\nshared in November by leaker Sonny Dickson. The prior alleged ‌iPhone 18‌ dummy units featured the same camera design as the ‌iPhone 17‌, complete with a camera bump. With two sets of dummy models circulating, we don't know which, if either, is accurate.\r\n\r\nThere were earlier rumors suggesting the ‌iPhone 18‌ could have a camera bar like the Pro models, but we haven't heard a rumor about no camera bump at all.\r\n\r\nDynamic Island is also a possibility.\r\n\r\niPhone Air.\nRelated Roundup: iPhone 18\nRelated Forum: iPhone\nThis article, \"Alleged iPhone 18 Dummy Ditches the Camera Bump\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-18T00:09:50.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS,Rumors",
+    "id": 15117
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
+    "link": "https://9to5mac.com/2026/12/17/daily-december-17-2026/",
+    "content": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Lexar: Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go.\n\n\n\n\n more…",
+    "pub_date": "2026-12-17T23:25:09.000Z",
+    "creator": "Seth Kurkowski",
+    "tags": "iOS,Vision,App Store",
+    "id": 15120
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "iPad mini 8 teardown reveals smaller battery, iPhone Duo-level repairability",
+    "link": "https://appleinsider.com/articles/26/12/17/ipad-mini-8-teardown-reveals-smaller-battery-iphone-duo-level-repairability?utm_source=rss",
+    "content": "A new teardown reveals Apple's eighth-generation iPad mini offers a few repair-friendly improvements, but it's not a massive departure from prior models.\n\n\nApple's iPad mini 8 is easier to repair than preceding models.\nBack in October 2026, Apple finally gave its tiniest tablet an OLED screen. Alongside the new, slightly larger 8.5-inch display improved Apple Pencil support, a Center Stage front camera, Wi-Fi 7 compatibility, and more.\nAmong other things, the iPad mini 8 also has a water and dust resistance rating of IP67. However, while this might take some pressure off use near bodies of water, the eighth-generation iPad mini isn't all that different on the inside.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-17T23:08:12.000Z",
+    "creator": "Marko Zivkovic <marko@appleinsider.com>",
+    "tags": "iOS",
+    "id": 15126
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
+    "link": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/",
+    "content": "Apple today released a new update for Safari Technology Preview, the experimental browser that was first introduced in March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test features that are planned for future release versions of the Safari browser.\r\n\r\n\r\n‌Safari Technology Preview‌ 259 includes fixes and updates for Accessibility, Animations, CSS, Canvas, Editing, Forms, HTML, JavaScript, MathML, Media, Networking, Performance, Rendering, SVG, Security, Web API, Web Extensions, Web Inspector, WebAssembly, WebDriver, WebGPU, WebKit API, and WebRTC.\r\n\r\nmacOS Tahoe and macOS Golden Gate, the newest version of macOS.\r\n\r\ndownloaded the browser from Apple's website. Complete release notes for the update are available on the Safari Technology Preview website.\r\n\r\nTag: Safari Technology Preview\nThis article, \"Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-17T22:44:08.000Z",
+    "creator": "Juli Clover",
+    "tags": "Mac",
+    "id": 15118
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+    "link": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
+    "content": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year.\nmore…",
+    "pub_date": "2026-12-17T22:38:11.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 15121
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
+    "link": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
+    "content": "Apple is expanding the AirPods Pro 2 and AirPods Pro 3 Hearing Test and Hearing Aid functionality to Mexico.\r\n\r\n\r\nHearing tests can be taken by connecting the AirPods Pro 2 or ‌AirPods Pro 3‌ to an iPhone running iOS 26 or later. The AirPods Pro hearing test mirrors the hearing tests one might encounter at a doctor's office or when visiting an audiologist.\r\n\r\nTones at different frequencies and sound levels play in each ear, with users instructed to tap the iPhone's display whenever a sound is heard. Apple tests frequencies ranging from 250 Hz to 8 kHz. Results up to 25 dBHL indicate little to no hearing loss. 26 to 40 dBHL is a sign of mild hearing loss, while results of 41 to 60 dBHL suggest moderate hearing loss. 61 to 80 dBHL is severe hearing loss, and a result above 80 dBHL is considered profound hearing loss.\r\n\r\nTests that indicate mild to moderate hearing loss will give iPhone users the option to turn on the Hearing Aid feature of the AirPods Pro in countries where it is available.\r\n\r\nWhen Hearing Aid functionality is turned on, the AirPods Pro can use the data from a person's hearing test to boost the frequencies that are lacking. The Hearing Aid feature is meant to make it easier for users to hear voices and other sounds, with Apple also offering a Media Assist option that adjusts music, videos, and calls in response to a hearing test.\r\n\r\navailable on Apple's website.\nRelated Roundup: AirPods Pro 3\nTag: Mexico\nBuyer's Guide: AirPods Pro (Neutral)\nRelated Forum: AirPods\nThis article, \"AirPods Pro Hearing Aid Feature Launches in Mexico\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-17T22:35:28.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS",
+    "id": 15119
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
+    "link": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/",
+    "content": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties. Here are the details.\nmore…",
+    "pub_date": "2026-12-17T22:14:07.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "iOS,App Store",
+    "id": 15122
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
+    "link": "https://9to5mac.com/2026/12/17/happy-hour-621/",
+    "content": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset. Also, Chance gets his hands on the first smart home items in the Apple Home Collection.\nAnd in Happy Hour Plus, Benjamin discusses the state of Apple’s voice dictation quality. Subscribe at 9to5mac.com/join, and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1.\nSponsored by Helix: Helix custom builds your mattress based on your sleep needs. Go to helixsleep.com/MACHAPPYHOUR for 20% off sitewide.\nSponsored by Shopify: This is the year you start your business. Get a free trial at shopify.com/happyhour.\nSponsored by Quince: Give the gift of quality this holiday season. Visit quince.com/happyhour for free shipping on your order and 365-day returns.\nSponsored by Cash App: Download Cash App today. Click here to get started: https://click.cash.app/ui6m/i4d1b1x2 #CashAppPartner\n\n\n\n\n more…",
+    "pub_date": "2026-12-17T22:01:11.000Z",
+    "creator": "Chance Miller",
+    "tags": "iOS,Vision,App Store",
+    "id": 15123
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
+    "link": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+    "content": "Following its teardowns of the iPhone Duo, the touchscreen MacBook Pro, and the Apple HomeView, today it was the new iPad mini (A20 Pro)’s turn to go under iFixit’s knife. Here are the details.\nmore…",
+    "pub_date": "2026-12-17T21:51:33.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "Mac,iOS",
+    "id": 15124
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Faster, more efficient local AI models for Mac built by Apple & Google collaboration",
+    "link": "https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration?utm_source=rss",
+    "content": "Google's Gemma AI models can now use the Apple Neural Engine thanks to a collaboration between the companies, enabling faster long-context summarization while using less energy in the process.\n\n\nGoogle and Apple collaborated on a better local AI for Apple Silicon\nAlthough Siri AI and Apple Intelligence already offer an impressive suite of AI features, Mac users now have more options than ever to choose from. After OpenAI revealed Skylight, a feature that lets ChatGPT control your Mac, Google responded by making Gemini's computer-use features free for all.\nNow, Google has taken yet another step to improve its AI offerings on the Mac, this time with the help of Apple. According to an announcement on the Google Developers blog, LiteRT, which is Google's cross-platform on-device inference runtime, has received a new NPU backend built with the help of Apple.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-17T21:23:12.000Z",
+    "creator": "Marko Zivkovic <marko@appleinsider.com>",
+    "tags": "Mac,Silicon",
+    "id": 15127
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Save $180 on Apple's 11-inch M4 iPad Air with an exclusive $569 deal",
+    "link": "https://appleinsider.com/articles/26/12/17/save-180-on-apples-11-inch-m4-ipad-air-with-an-exclusive-569-deal?utm_source=rss",
+    "content": "B&H just knocked the 11-inch M4 iPad Air down to $569, undercutting Amazon by $30.\n\nM4 iPad Air\nThe exclusive $180 discount applies to the 128GB Wi-Fi model in Space Gray, which Apple sells for $749. It's also $30 cheaper than the lowest price Amazon currently offers on the same configuration in Blue or Purple.\nBuy M4 iPad Air for $569\nTo activate the discount, visit our 11-inch M4 iPad Air Price Guide on a desktop computer and click on the $569 price under B&H Photo for the 128GB Space Gray model.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-17T21:10:11.000Z",
+    "creator": "Appleinsider Staff <news@appleinsider.com>",
+    "tags": "iOS,Silicon",
+    "id": 15128
+  },
+  {
     "source_name": "9to5Mac",
     "title": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award",
     "link": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/",
@@ -2868,135 +2998,5 @@
     "creator": "9to5Google",
     "tags": "App Store",
     "id": 14842
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "HomeView one-month review, 27.3 updates & more on Smart Home Insider",
-    "link": "https://appleinsider.com/articles/26/12/14/homeview-one-month-review-273-updates-more-on-smart-home-insider?utm_source=rss",
-    "content": "On this week's episode of the Smart Home Insider podcast, we revisit the Apple HomeView after a month of use and summarize Apple's latest system updates.\n\n\nSmart Home Insider Podcast\nUsually, the time leading up to CES is quiet, but this year appears to be an anomaly. We had a number of new announcements and releases this past week going into the holidays.\nKicking things off, Signify has announced that it has delivered on its promise of bringing Apple Home support to its Philips Hue Secure video cameras. It's not HomeKit Secure Video, but Hue's cameras and doorbells will now show within the Apple Home app and on Apple TV.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-14T16:38:10.000Z",
-    "creator": "Andrew O'Hara <andrew@appleinsider.com>",
-    "tags": "App Store",
-    "id": 14875
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "US Supreme Court declines to hear Apple Watch blood oxygen challenge",
-    "link": "https://appleinsider.com/articles/26/12/14/us-supreme-court-declines-to-hear-apple-watch-blood-oxygen-challenge?utm_source=rss",
-    "content": "The United States Supreme Court will not hear Apple's argument about blood oxygen monitoring tech that led to the temporary import ban of the Apple Watch, so the current workaround stays.\n\n\nA sensor on an Apple Watch Series 11\nApple has been in a long-running lawsuit with Masimo over a pair of blood oxygen monitoring patents. A 2023 ruling by the ITC resulted in a sales ban in the United States for Apple Watch models that infringed on the technology, which Apple has sought to overturn.\nOn December 14, the Supreme Court declined to hear Apple's challenge over the ruling. The decision now means the existing ruling stays put, and Apple must continue to abide by it.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-14T16:36:51.000Z",
-    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
-    "tags": "iOS",
-    "id": 14876
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.4 will expand this Siri AI feature to more users, per leak",
-    "link": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
-    "content": "Apple is expected to launch the first iOS 27.4 beta this week, and per a new leak spotted by pdfu, it seems the update will bring Siri AI’s expressive voices feature to more users.\nmore…",
-    "pub_date": "2026-12-14T16:34:59.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS,Rumors",
-    "id": 14843
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "OpenAI teases mysterious Skydive announcement today: ‘Dive in’",
-    "link": "https://9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in/",
-    "content": "OpenAI is teasing a mysterious livestream announcement for today at 11 am PT. It’s currently not known what the company plans to reveal.\nmore…",
-    "pub_date": "2026-12-14T16:34:58.000Z",
-    "creator": "Zac Hall",
-    "tags": "General",
-    "id": 14844
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Deals: AirPods 5 $89, Pro 3 $100 off, MacBook Neo $80 off, Apple Watch SE 3 $179, more",
-    "link": "https://9to5mac.com/2026/12/14/deals-airpods-5-pro-3-macbook-neo-apple-watch/",
-    "content": "We are now 10 days out from Christmas and many of the best AirPods deals have returned – AirPods Pro 3 back down at the wild $100 off, the Silver (RED) AirPods Max 2 at $130 off, and the return of AirPods 5 at the $89 all-time low. Those offers join the latest Beats 360 headphones at $100 off to match the best deal ever, the return off Black Friday all-time lows on Apple Watch SE 3 starting at $179 shipped, and up to $80 off MacBook Neo models. Just be sure to scope out the Twelve South 2026 holiday deals that went live over the weekend with the super popular new AirFly Drive Wireless CarPlay Adapter now back down at the $32 Black Friday all-time low. Everything awaits below. \nmore…",
-    "pub_date": "2026-12-14T16:31:37.000Z",
-    "creator": "Justin Kahn",
-    "tags": "Mac,iOS",
-    "id": 14845
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Today in Apple history: iMac Pro packs potent all-in-one punch",
-    "link": "https://www.cultofmac.com/apple-history/imac-pro-launch",
-    "content": "On December 14, 2017, Apple released the iMac Pro. Despite great specs and a beautiful space gray design, it was merely a placeholder.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-14T16:31:04.000Z",
-    "creator": "Ed Hardy",
-    "tags": "Mac",
-    "id": 15040
-  },
-  {
-    "source_name": "Macworld",
-    "title": "Apple is planning a 2027 iPhone bonanza with at least 6 new models",
-    "link": "https://www.macworld.com/article/3312897/apple-is-planning-a-2027-iphone-bonanza-with-at-least-6-new-models.html",
-    "content": "Macworld\n\n\n\n\n\nNext year will mark 20 years of the iPhone, and it’s shaping up to be a massive year-long celebration. No less than six new models are planned–the most iPhone models ever released–as Apple marks its two-decade milestone with a year-long celebration.\nFirst up are the spring releases. For the first time ever, two iPhone models didn’t get an update in 2026: the entry-level iPhone 17 and mid-range iPhone Air. Those two models are expected to get their iPhone 18 update in early 2027, as Apple shifts the schedule for its non-Pro models to the spring. \nAccording to Mark Gurman’s latest prediction, there could be two separate launches in the first half of 2027, with the iPhone 18 and 18e coming early in the year and the iPhone Air 2 following later in the spring. The iPhone Air 2 is expected to get a second camera and a larger battery, while the 18e gets the Dynamic Island and A20 chip. The iPhone 18 is largely expected to be a spec bump with few new features.\nThe fall will still bring two Pro models and an updated Duo, but as has been rumored, Gurman reports Apple has big plans for Apple’s 20-year milestone:\nThe iPhone 20 Pro and Pro Max will represent major overhauls of the iPhone 18 Pro and Pro Max, introducing nearly invisible bezels and glass that curves around all four edges of the devices. The idea is to celebrate the product’s anniversary with a blockbuster new industrial design. \nLike the iPhone X, Apple is expected to skip 19 and jump straight to 20 with a design that will carry the line for another 10 years. It’s not clear what other changes are in store, but we can expect an A21 chip, camera improvements, and better battery life at the very least.\nThere will also be a new iPhone Duo in 2027 with “more modest changes given that Apple is only now beginning to bring supply and demand into balance,” Gurman reports.",
-    "pub_date": "2026-12-14T16:14:48.000Z",
-    "creator": "Macworld",
-    "tags": "iOS,Rumors",
-    "id": 14890
-  },
-  {
-    "source_name": "Macworld",
-    "title": "The M7 MacBook Pro probably won’t have a touchscreen",
-    "link": "https://www.macworld.com/article/3312845/the-m7-macbook-pro-probably-wont-have-a-touchscreen.html",
-    "content": "Macworld\n\n\n\n\n\n2026 was a big year for the Mac, and 2027 will be a pretty good one too, according to the latest report by Bloomberg’s Mark Gurman. The MacBook Pro, in particular, will undergo important changes that will reshape the lineup.\nLast June, Gurman reported that Apple decided to skip developing higher-end M6 chips to focus on M7. In his new report, Gurman said that the plan for the 2027 MacBook Pro features upgrades to the M7 series of chips, which will have “new on-device AI features” in addition to improved performance. \nThe touchscreen PROLED XDR laptops made their debut last November, but Apple kept the non-touchscreen mini-LED backlit M5 Pro and M5 Max models in the lineup. That’s going to change with the M-series Pro and Max laptops next year, with the touchscreen PROLED XDR laptops replacing the mini-LED models. Essentially, the MacBook Pro will have the M7 MacBook Pro with a non-touchscreen mini-LED backlit display, and then there will be M7 Pro and M7 Max MacBook Pro with PROLED XDR Display models.\nApple also plans to redesign the M7 MacBook Pro, so it has the smaller and lighter chassis that was introduced with the MacBook Pro with PROLED XDR Display.\nGurman said that the M7 MacBook Pro lineup will be available in the “second half of next year.” Apple has established the MacBook Pro release cycle in the November timeframe, and November 2027 would be a year after the current MacBook Pro lineup was released.\nGurman’s report did not mention anything about the MacBook Pro prices, however. The current M6 MacBook Pro starts at $1,999, while the 14-inch MacBook Pro with PROLED XDR Display jumps to $2,899. By eliminating the non-touchscreen models, there would no longer be any bridge models that fit between those two prices. And while the supply chain issues that cause price increases haven’t been in the news lately, they’re still a problem. There are no indications that Apple would have the opportunity to lower prices–even if so, there are no indications that Apple would even want to lower prices.\nGurman also reiterated a previous report that Apple will update the MacBook Neo and MacBook Air “early next year,” probably in March. Also, Apple has plans for an M7 Ultra chip, but it may not be released until 2028, when the Mac Studio is scheduled for its update.",
-    "pub_date": "2026-12-14T16:14:03.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,Silicon",
-    "id": 14891
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Two new MacBooks will launch early next year, here’s what’s coming",
-    "link": "https://9to5mac.com/2026/12/14/two-new-macbooks-will-launch-early-next-year-heres-whats-coming/",
-    "content": "Apple has new updates for its popular MacBook Neo and MacBook Air set to launch early next year, here’s what’s coming.\nmore…",
-    "pub_date": "2026-12-14T16:13:01.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "Mac",
-    "id": 14846
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.3 upgrades Apple Music in two ways, here’s what’s new",
-    "link": "https://9to5mac.com/2026/12/14/ios-27-3-upgrades-apple-music-in-two-ways-heres-whats-new/",
-    "content": "Apple Music gets two upgrades in iOS 27.3, here’s what’s new and improved in the latest iPhone update.\nmore…",
-    "pub_date": "2026-12-14T16:02:49.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS,Services",
-    "id": 14847
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "This $21 Mac app cleans up storage, speeds up workflows and unlocks hidden tools",
-    "link": "https://www.cultofmac.com/deals/macmagic-mac-utility-sale",
-    "content": "Mac utility sale: MacMagic is an easy way to unlock hidden Mac features without memorizing Terminal commands.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-14T15:42:33.000Z",
-    "creator": "Cult of Mac Deals",
-    "tags": "Mac,App Store",
-    "id": 15041
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Apple Watch blood oxygen workaround will remain after Supreme Court decision",
-    "link": "https://9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision/",
-    "content": "The US Supreme Court has today declined to hear Apple’s challenge against a ruling by the International Trade Commission (ITC) that led to a dramatic turn of events for the Apple Watch.\nTwo Watch models were initially banned from sale in the US after Apple was found to have infringed two patents held by health tech company Masimo. The company was later forced to reintroduce them without a blood oxygen feature – before introducing a workaround that continues to this day …\nmore…",
-    "pub_date": "2026-12-14T15:27:49.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "iOS",
-    "id": 14848
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "A Lenovo Hackintosh hits about M2 Pro multicore performance",
-    "link": "https://appleinsider.com/articles/26/12/14/a-lenovo-hackintosh-hits-about-m2-pro-multicore-performance?utm_source=rss",
-    "content": "The Hackintosh may outlive the Intel Mac, with developers having some success getting macOS 27 mostly up and running on one particular Lenovo laptop.\n\nMac mini\nDevelopers behind the Snapdragon Hackintosh project published Geekbench 7.1 results on December 12, reporting a single-core score of 2,219 and a multicore score of 16,025. The tests reportedly ran on a Lenovo Yoga Slim 7x equipped with a 12-core Snapdragon X Elite processor and 32GB of RAM, with a retail cost of about $1600.\nIf the results hold up, Qualcomm-powered Hackintoshes could give the community a path forward now that macOS 27 has dropped compatibility with Intel Macs.\nEarly efforts to run macOS on Qualcomm hardware gained traction in October with the emergence of the Snapintosh project. Developers initially targeted an Asus Zenbook A16 equipped with a Snapdragon X2 Elite processor, though hardware support was limited.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-14T14:58:57.000Z",
-    "creator": "Andrew Orr <andreworr@appleinsider.com>",
-    "tags": "Mac,Silicon",
-    "id": 14877
   }
 ]
