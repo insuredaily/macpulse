@@ -1,6 +1,36 @@
 [
   {
     "source_name": "9to5Mac",
+    "title": "This free Mac app lets you fling snow off your Dock and windows",
+    "link": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
+    "content": "Snowy for Mac, the free app I wrote about last Christmas, now lets you fling snow around your desktop.\nmore…",
+    "pub_date": "2026-12-23T03:34:27.000Z",
+    "creator": "Zac Hall",
+    "tags": "Mac,App Store",
+    "id": 15415
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "OLED iPad Air could be just a few months away, here’s what to expect",
+    "link": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+    "content": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes. Both the 11-inch and 13-inch models are expected to make the switch from LCD to OLED.\nmore…",
+    "pub_date": "2026-12-23T02:08:58.000Z",
+    "creator": "Zac Hall",
+    "tags": "iOS",
+    "id": 15416
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "ChatGPT Skydive has a Christmas lights Easter egg",
+    "link": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+    "content": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on.\nmore…",
+    "pub_date": "2026-12-23T00:53:40.000Z",
+    "creator": "Zac Hall",
+    "tags": "Mac",
+    "id": 15417
+  },
+  {
+    "source_name": "9to5Mac",
     "title": "Anyone can buy your home address right now – here’s how to fix that",
     "link": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
     "content": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even health data.\nThere are over 4,000 companies involved in a $200 billion industry building and selling user profiles without consent, and fighting back isn’t easy without professional help.\nmore…",
@@ -2968,35 +2998,5 @@
     "creator": "Macworld",
     "tags": "Mac,iOS,Services",
     "id": 15110
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas",
-    "link": "https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/",
-    "content": "Amazon and Best Buy today introduced a round of discounts on the high-end Apple Watch Series 12 models, with as much as $114 off Titanium and Ceramic devices. Across the board these are now the best prices we've ever seen on these Series 12 watches, beating Black Friday prices by a few dollars.\r\n\r\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running.\r\n\r\n$597.00, down from $699.00. Both have delivery before Christmas as of writing, and you'll find matching prices and a few more size options over at Best Buy.\r\n\r\n\n$102 OFF\nApple Watch Series 12 (42mm Natural Titanium) for $597.00\n\n\r\n\n$102 OFF\nApple Watch Series 12 (42mm Gold Titanium) for $597.00\n\n\r\n\r\n$645.00 in Natural and Radiant Gold Titanium, down from $749.00. Similar to the smaller models, Best Buy is matching these deals.\r\n\r\n\n$104 OFF\nApple Watch Series 12 (46mm Natural Titanium) for $645.00\n\n\r\n\n$104 OFF\nApple Watch Series 12 (46mm Gold Titanium) for $645.00\n\n\r\n\r\n$787.00 in 42mm ($112 off) and $835.00 in 46mm ($114 off), both of which are new all-time low prices and available at both Amazon and Best Buy. You can find these all-time low prices in both Pearl White and Night Blue Ceramic color options.\r\n\r\n\n$112 OFF\nApple Watch Series 12 (42mm Ceramic) for $787.00\n\n\r\n\n$114 OFF\nApple Watch Series 12 (46mm Ceramic) for $835.00\n\n\r\n\r\n$645.00 for the 42mm model and rise to $692.00 for the 46mm model, and both Natural and Radiant Gold colors are available on sale.\r\n\r\n\n$104 OFF\nApple Watch Series 12 (42mm Gold Titanium + Milanese Loop) for $645.00\n\n\r\n\n$107 OFF\nApple Watch Series 12 (46mm Natural Titanium + Milanese Loop) for $692.00\n\n\r\n\r\nApple Deals roundup where we recap the best Apple-related bargains of the past week.\r\n\r\n\r\n\r\nDeals Newsletter\n\r\nInterested in hearing more about the best deals you can find this holiday season? Sign up for our Deals Newsletter and we'll keep you updated so you don't miss the biggest deals of the season!\r\n\r\n\r\n\r\n\n\n\n\n\n\r\n\nRelated Roundup: Apple Deals\nThis article, \"Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-17T14:58:34.000Z",
-    "creator": "Mitchel Broussard",
-    "tags": "iOS",
-    "id": 15063
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "If MacBook Pro's PROLED screen makes you dizzy, this app might help",
-    "link": "https://appleinsider.com/articles/26/12/17/if-macbook-pros-proled-screen-makes-you-dizzy-this-app-might-help?utm_source=rss",
-    "content": "A new app can help with eyestrain and headaches affecting some PROLED MacBook Pro users, although it won't solve everybody's problem.\n\n\nA new Mac app can reduce the headaches caused by the new MacBook Pro's display, at least for some users\nThe new MacBook Pro with PROLED XDR Display's backlight is constantly strobing users. For the giant majority of users, it's completely unnoticeable, but that strobing can induce health issues in some people and can badly affect certain health conditions, like epilepsy.\nA developer has released SteadyDim, a free Mac app, via Github.  Cautioning that it is an experiment, the developer says that it works by keeping the display panel \"at 100% hardware brightness... and dims the picture in software instead.\"\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-17T14:12:36.000Z",
-    "creator": "William Gallagher and Mike Wuerthele <news@appleinsider.com>",
-    "tags": "Mac,App Store",
-    "id": 15099
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "‘Accidental hacker’ took over Govee devices, could have controlled 37M of them",
-    "link": "https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/",
-    "content": "The man who describes himself as an “accidental hacker” after he took control of 7,000 robocleaners while attempting to control his own vacuum cleaner with a PS5 gamepad has now found an even more alarming vulnerability in Govee smart products.\nSammy Azdoufal proved the crazy security flaw in the Govee app by demonstrating control over outdoor lights, a smart kettle, a water hose, and more. He said that he could have taken control over all 37 million Govee devices worldwide …\nmore…",
-    "pub_date": "2026-12-17T14:07:34.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "App Store",
-    "id": 15087
   }
 ]
