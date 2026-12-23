@@ -1,5 +1,295 @@
 [
   {
+    "source_name": "9to5Mac",
+    "title": "Apple says Epic’s document review fails to prove it withheld key records",
+    "link": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/",
+    "content": "Apple has filed its response to Epic’s claims that a court-ordered review uncovered hundreds of improperly withheld documents. Here are the details.\nmore…",
+    "pub_date": "2026-12-23T20:19:41.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 15442
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
+    "link": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/",
+    "content": "iOS 27.4 is coming soon as the next major iPhone update, here’s when to expect the new software’s public release.\nmore…",
+    "pub_date": "2026-12-23T19:45:07.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "iOS",
+    "id": 15443
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Apple TV Show 'Severance' Now Has Playing Cards",
+    "link": "https://www.macrumors.com/2026/12/23/severance-playing-cards/",
+    "content": "Theory11 this week released a standard deck of 52 playing cards inspired by the hit Apple TV sci-fi series Severance. The cards have custom artwork featuring characters Mark, Helly, Irving, and Dylan, along with references to the fictional workplace Lumon Industries. In the U.S., pricing starts at $12.95.\nTag: Apple TV Shows\nThis article, \"Apple TV Show 'Severance' Now Has Playing Cards\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T19:30:31.000Z",
+    "creator": "Joe Rossignol",
+    "tags": "General",
+    "id": 15434
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+    "link": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
+    "content": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3.\nmore…",
+    "pub_date": "2026-12-23T19:05:42.000Z",
+    "creator": "Zac Hall",
+    "tags": "Mac",
+    "id": 15444
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+    "link": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/",
+    "content": "iOS 27 gave AirPods Pro a variety of new features, but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio.\nmore…",
+    "pub_date": "2026-12-23T18:58:42.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "iOS",
+    "id": 15445
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+    "link": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+    "content": "AI wearable devices haven't been popular with consumers so far, and two early options, the Rabbit R1 and the Humane Ai Pin, have been discontinued. A third early entrant into the AI wearable market is hoping to survive with a major price increase.\r\n\r\n\r\nFriend started selling an AI wearable necklace in 2025, advertising it as a personal companion offering support, encouragement, and friendship to the wearer. The device was priced at $129 when it launched ($99 for pre-orders), then the price increased to $249 with a relaunch earlier this year, and now the price is going up to almost $12,000 per year. The redesigned Friend pendant will be priced at $999 per month, so just one year of ownership is 48 times the previous $249 price.\r\n\r\nsaid earlier this week that a new version of the Friend pendant will be available for order by Christmas with revamped software, longer battery life, new accessories, and free replacements and upgrades.\r\nWe have significantly upgraded the wearable experience, now offering 40 hours of battery life, much improved speaker recognition, & just overall a nicer experience and onboarding. Wearing the pendant allows Friend to hear your day and text you about it, with far more depth than anything purely digital would allow.\n\r\nSchiffmann also said existing pendants will work with the new app, and those who want access to the Friend chatbot can subscribe for $199 per month. He described Friend as offering a \"much more premium experience\" with agentic AI capabilities. Users get 50 free messages per month, but need to pay beyond that. Existing customers will get a free three-month subscription before needing to pay.\r\nThey will text you first throughout the day, can browse the internet & make purchases for you, and overall has much greater intelligence & emotion than before. However, we can only offer 50 messages for free. Our new service is now $199/month, which barely covers our inference costs, but certainly allows us to ship you a 10x improvement over any other friend you've tried.\n\r\nVery little additional information is available on the Friend website, but the AI pendant requires an iPhone, and a new app is coming. Schiffmann said the $199 price would barely cover inference costs. For the AI pendant to be a \"worthwhile experience,\" the inference cost is \"genuinely 500–900 a month for an active user,\" according to Schiffmann.\r\n\r\nThis article, \"Friend's Updated AI Necklace Will Cost You $12,000 a Year\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T18:46:02.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS,App Store,Services",
+    "id": 15435
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
+    "link": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
+    "content": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning.\nmore…",
+    "pub_date": "2026-12-23T18:09:26.000Z",
+    "creator": "9to5Google",
+    "tags": "General",
+    "id": 15446
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Apple Home has two new products launching next year, here’s what’s coming",
+    "link": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
+    "content": "Apple has 22+ products rumored to launch next year, including two new Apple Home devices. Here’s what’s coming.\nmore…",
+    "pub_date": "2026-12-23T18:02:27.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "General",
+    "id": 15447
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "AirPods with cameras might be Apple's Siri AI gateway drug",
+    "link": "https://appleinsider.com/articles/26/12/23/airpods-with-cameras-might-be-apples-siri-ai-gateway-drug?utm_source=rss",
+    "content": "Apple's AirPods with cameras will probably be Apple's big AI play. Success will depend not just on privacy, but also if Apple can make Siri AI less terrible and actually useful.\n\n\nAirPods Pro in a charging case\nThe long-rumored AirPods with cameras are a concept that takes the smart glasses cameras and puts them onto earbuds. Add in that they feed data into your iPhone's version of Siri AI and Visual Intelligence, and you have a pair of smart glasses, like Apple Glass, without the glasses element.\nApple is forecast to bring the new personal audio option sometime in 2027, which has led to discussions about where they fit in Apple's AI landscape. In Wednesday's \"Power On\" podcast for Bloomberg, Mark Gurman, Vlad Savov, and Chris Welch discussed a number of upcoming launches, including the camera-equipped AirPods.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-23T17:49:04.000Z",
+    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
+    "tags": "iOS,Rumors",
+    "id": 15454
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
+    "link": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
+    "content": "Apple's TikTok account seems to have been breached, with the @apple username on TikTok stolen.\r\n\r\n\r\nThe Apple TikTok account has been renamed to insta.q._2, and the @apple name has been assigned to a different account that has no followers or posts.\r\n\r\nIf Apple's account was taken over, the person or people responsible are likely aiming to sell the username since nothing has been posted. Stealing and selling desirable usernames is a common practice, but Apple will likely be able to get the account back soon if it was indeed taken over. \r\n\r\nWe've contacted Apple for clarification on what might be going on.  \r\n\r\nUpdate: Whatever was going on with Apple's account has now been reversed, and @apple has been returned to Apple's TikTok page. \nTag: TikTok\nThis article, \"Apple's TikTok Account Apparently Hacked [Update: Fixed]\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T17:09:03.000Z",
+    "creator": "Juli Clover",
+    "tags": "General",
+    "id": 15436
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Design revisions have not been kind to iPhone 18, will still be a huge seller",
+    "link": "https://appleinsider.com/articles/26/12/23/design-revisions-have-not-been-kind-to-iphone-18-will-still-be-a-huge-seller?utm_source=rss",
+    "content": "A leaker claims that Apple is going to be lambasted for the iPhone 18 as cost-saving measures mean it will be much less of an upgrade to the iPhone 17 as originally expected.\n\n\nApple's current iPhone 17\nIt's been repeatedly reported that the forthcoming iPhone 18 and lower-cost iPhone 18e will be similar in form and manufacturing, and the presumption was that this is to save production costs. Now leaker Instant Digital argues that Apple has gone too far and the iPhone 18 will get a critical mauling.\nAt the same time, though, they say that the iPhone 18 will sell well. Specifically, Apple is said to be cutting down on upgrades that would have added significantly to the cost.\n\n Rumor Score: 🤔 Possible \n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-23T17:01:48.000Z",
+    "creator": "William Gallagher <wg@williamgallagher.com>",
+    "tags": "iOS,Rumors",
+    "id": 15455
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
+    "link": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
+    "content": "Apple has warned iPhone Duo owners that using a screen protector on the inside of the device could damage the folding display.\r\n\r\n\r\nApple's iPhone User Guide already cautions that a screen protector can affect display performance of the ‌iPhone Duo‌. In a new support document published this week, Apple explains that a protector or film adds thickness and makes the screen less flexible, which could damage it as users open and close the device.\r\n\r\nreplaceable, but Apple says users should never peel it off themselves. In the U.S., Apple charges $49 to replace the layer, or $19 with AppleCare+.\r\n\r\nBefore folding the ‌iPhone Duo‌ shut, users should check the screen for any metal objects the device's magnets may have picked up. Apple says nothing should be left on the screen, even a cleaning cloth.\r\n\r\nDespite the ‌iPhone Duo‌'s IP68 rating for dust and water resistance, sand can interfere with the hinge. Apple recommends checking the hinge for grit before unfolding the device and warns against using objects like a toothpick or SIM eject tool to dislodge debris.\r\n\r\nreported cracks along the fold in the display. Apple told MacRumors at the time that it was aware of an issue affecting a \"small number\" of devices. The new document does not address those reports.\nRelated Roundup: iPhone Duo\nTag: Apple Support\nBuyer's Guide: iPhone Duo (Buy Now)\nRelated Forum: iPhone\nThis article, \"Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T17:00:10.000Z",
+    "creator": "Hartley Charlton",
+    "tags": "iOS",
+    "id": 15437
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Pluribus season 2 gets new update as higher episode count revealed",
+    "link": "https://9to5mac.com/2026/12/23/pluribus-season-2-gets-new-update-as-higher-episode-count-revealed/",
+    "content": "Pluribus season 2 is currently in the works, and star Rhea Seehorn provided an update on a recent appearance on Jimmy Kimmel Live.\nmore…",
+    "pub_date": "2026-12-23T16:48:31.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "General",
+    "id": 15448
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Weezer's live performance on Zane Lowe's show is now on Apple Music",
+    "link": "https://appleinsider.com/articles/26/12/23/weezers-live-performance-on-zane-lowes-show-is-now-on-apple-music?utm_source=rss",
+    "content": "Weezer recorded their Live at Apple Music session on August 24, 2026, at Apple Music Studios. Until today, you had to have recorded the show to listen to the songs! It's an interesting mix, with live performances exclusive to the service.\n\nhttps://music.apple.com/us/album/live-at-apple-music-radio/6849349174\n\n\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-23T16:45:23.000Z",
+    "creator": "Mike Wuerthele <mike@appleinsider.com>",
+    "tags": "Services",
+    "id": 15456
+  },
+  {
+    "source_name": "Macworld",
+    "title": "Apple’s latest updates fix a TLS hole that’s been around for 8 years",
+    "link": "https://www.macworld.com/article/3320525/apples-latest-updates-fix-a-tls-hole-thats-been-around-for-8-years.html",
+    "content": "Macworld\n\n\n\n\n\nApple issued an important security fix for its operating systems on Monday. The update is so important that Apple issued it for older versions of its operating systems, as well as the current OS 27.3, so if you haven’t updated your devices yet, do it as soon as possible.\nAs Apple’s security notes detail, the fix includes a patch for BoringSSL, a Google fork of OpenSLL. It’s an open-source cryptography library and command-line toolkit implementing protocols for secure network communications and certificate management.\nSecurity researcher Alex Radocea provides a bit more detail in a post for Supernetworks. The flaw, recorded as CVE-2026-114015, involves Transport Layer Security (TLS), a cryptographic protocol used for web browsing, email, messaging, and other network applications. Invalid certificates were able to be accepted, a security risk. The update fixes this. “You won’t want to miss this one,” wrote Radocea.\nRadocea also notes that this isn’t the first time Apple has had issues with TLS. TLS-related patches were issued in 2010, 2011, and 2014.\nTo protect yourself, update to the latest version of macOS whenever possible. Apple releases security patches through OS updates, so it’s important to install them when they are available. Macworld has several guides to help, including a guide on whether or not you need antivirus software, a list of Mac viruses, malware, and trojans, and a comparison of Mac security software.",
+    "pub_date": "2026-12-23T16:38:00.000Z",
+    "creator": "Macworld",
+    "tags": "Mac",
+    "id": 15464
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Why Apple Scaled Back Its iPhone 20 Pro Redesign",
+    "link": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/",
+    "content": "Screws may have caused the glass on an early version of the iPhone 20 Pro to crack during assembly, Bloomberg's Mark Gurman has suggested.\r\n\r\n\r\nOn the latest episode of the \"Power On\" podcast, Gurman's colleague Chris Welch remarked that Apple appeared to have scaled back its ambitions for the iPhone's 20th anniversary. \"Who knew when putting screws into glass that sometimes the glass would crack?\" Gurman quipped in response.\r\n\r\nabandoned the design early in development.\r\n\r\nreiterated that the iPhone 20 Pro and iPhone 20 Pro Max will have barely visible bezels, with the glass curving over the top, bottom, and sides of each device.\r\n\r\nSeptember 2027, just over 20 years after the original iPhone went on sale in the U.S.\nTags: 20th-Anniversary iPhone, Bloomberg, Mark Gurman\nThis article, \"Why Apple Scaled Back Its iPhone 20 Pro Redesign\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T16:27:46.000Z",
+    "creator": "Hartley Charlton",
+    "tags": "iOS",
+    "id": 15438
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, ‘ready in 1 hour’ Doorbusters, and more",
+    "link": "https://9to5mac.com/2026/12/23/deals-airpods-max-2-airpods-pro-3-macbook-air/",
+    "content": "The Apple deals are still flying with AirPods Pro 3 at $100 off and ongoing all-time lows on AirPods Max 2 at $150 off, but Christmas delivery is getting very tight now. Fortunately, Best Buy has launched Last-Minute flash sale with deals ‘ready in 1 hour’, Christmas delivery, and new Doorbusters.\nAll of that joins Apple Watch Series 12 at up to $90 off, the most affordable M5 MacBook Air at $300 off, and some MacBook Neo models at the $629 holiday price still arriving for Christmas if your quick (and lucky). Scope it all out below.\nmore…",
+    "pub_date": "2026-12-23T16:16:09.000Z",
+    "creator": "Justin Kahn",
+    "tags": "Mac,iOS,Silicon",
+    "id": 15449
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades",
+    "link": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/",
+    "content": "Apple is likely to face criticism for several rumored downgrades to the standard iPhone 18, according to the leaker known as \"Instant Digital.\"\r\n\r\niPhone 17 and ‌iPhone 18‌ dummy model (via Vadim Yuryev on X)\n\r\nIn a post on Weibo today, Instant Digital predicted that the ‌iPhone 18‌ will \"sell like hotcakes\" despite the cuts. The leaker said Apple has kept manufacturing costs low enough to give it a \"clear pricing advantage\" over rivals.\r\n\r\nFixed Focus Digital\" said Apple was scaling back its plans for the ‌iPhone 18‌'s display and chip to avoid a price increase. The leaker also speculated that Apple could change the name of the chip to make any cuts less apparent.\r\n\r\nOLED display is still expected to match the ‌iPhone 17‌'s in both size (6.3 inches) and maximum refresh rate of 120Hz.\r\n\r\nSchrödinger Intel claimed Apple was considering using older M12+ OLED materials in place of the M14 materials reportedly used in the ‌iPhone 17‌.\r\n\r\n12GB of RAM. Analyst Ming-Chi Kuo and Fixed Focus Digital have pointed to 9GB of RAM for the ‌iPhone 18‌ and iPhone 18e, up from 8GB of RAM in their predecessors.\r\n\r\nmiss out on iOS 27's improved dictation and the ability to adjust the pace and expressiveness of Siri's voice. These features rely on an on-device AI model that currently requires at least 12GB of RAM.\r\n\r\ndrop in build quality as Apple adopts some of the same manufacturing processes for the ‌iPhone 18‌ and iPhone 18e. The leaker said some parts would be interchangeable, including the 4,430 mAh battery.\r\n\r\nflat glass back. An alleged ‌iPhone 18‌ dummy model shared last week by Vadim Yuryev retains the ‌iPhone 17‌'s vertical camera arrangement, but lacks the raised glass platform beneath the lenses.\r\n\r\nraised the ‌iPhone 17‌'s U.S. starting price from $799 to $899. Even if the ‌iPhone 18‌ matches the ‌iPhone 17‌'s current price, it would cost $100 more than its predecessor did at launch.\r\n\r\nBloomberg's Mark Gurman expects Apple to introduce both the ‌iPhone 18‌ and the lower-cost iPhone 18e by March 2027.\nRelated Roundup: iPhone 18\nTag: Instant Digital\nRelated Forum: iPhone\nThis article, \"Leaker Predicts Backlash Over iPhone 18 Downgrades\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T16:11:52.000Z",
+    "creator": "Hartley Charlton",
+    "tags": "iOS,Rumors",
+    "id": 15439
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "AirPods With Cameras Could Be Apple's 'Flagship AI Device'",
+    "link": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device/",
+    "content": "Bloomberg's Mark Gurman believes Apple is counting on AirPods with built-in cameras to become its \"flagship AI device.\"\r\n\r\n\r\nOn the latest episode of the \"Power On\" podcast, Gurman was asked which product Apple would promote most heavily in 2027. He discussed the iPhone 20 Pro and Apple's first smart glasses before turning to the AirPods.\r\n\r\nGurman described the idea of adding cameras to the earbuds as \"quintessential Apple\" and predicted the new model would be a hit given how many people already own AirPods.\r\n\r\nSiri will apparently use the cameras to identify nearby objects. Gurman said the low-resolution cameras in the AirPods won't let users take photos or record video.\r\n\r\nGurman gave the example of a shopper at Whole Foods asking ‌Siri‌ to alert them when they reach the rigatoni in the pasta aisle. ‌Siri‌ could also use landmarks to give walking directions, telling someone to turn left at a gray van.\r\n\r\nMacRumors found a demo of Visual Intelligence on AirPods in the release candidate for macOS Tahoe 26.7. The video shows how a wearer could save the name of a book by holding it up and asking ‌Siri‌ to remember it.\r\n\r\nAirPods Pro 3. Apple reportedly shelved that camera-equipped variant and now plans to bring the feature to the next generation of AirPods Pro in late 2027.\r\n\r\nfour new AI devices in quick succession next year, including the camera-equipped AirPods, smart glasses, a tabletop robot, and a home security hub.\nRelated Roundups: AirPods 5, AirPods Pro 3\nTags: Bloomberg, Mark Gurman\nBuyer's Guide: AirPods (Buy Now), AirPods Pro (Neutral)\nRelated Forum: AirPods\nThis article, \"AirPods With Cameras Could Be Apple's 'Flagship AI Device'\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T16:00:13.000Z",
+    "creator": "Hartley Charlton",
+    "tags": "Mac,iOS",
+    "id": 15440
+  },
+  {
+    "source_name": "Macworld",
+    "title": "Grab a new M6 Mac mini for $120 off",
+    "link": "https://www.macworld.com/article/3320505/grab-a-new-m6-mac-mini-for-120-off.html",
+    "content": "Macworld\n\n\n\n\n\n\t\t\nApple Mac mini M6\nView Deal\nIt’s finally time to upgrade that home office of yours because the Apple Mac mini M6 is $120 off ahead of the holidays, so you’re only paying $779 instead of $899. In fact, if you’re fast enough, you may even get to wrap it up and place it under the tree.\nThe new Mac mini uses the M6 chip, which means it’s going to help complete whatever tasks you have in mind faster, smoother, and without hiccups. This tiny computer also comes with 16GB of unified memory, a powerful combo that will make it super easy to send emails, juggle apps, and edit pics and videos. This is the base configuration, so you only get 256GB of storage space, but adding more is as easy as connecting a Thunderbolt port. Plus, since the computer comes with Thunderbolt 4, you can add an external drive and quickly move files to it at any time.\nAnd since every home office upgrade means multiple monitors, this tiny computer features three Thunderbolt 4 ports in total, plus an HDMI port. Overall, the system supports up to three external displays, which should be more than enough for most folks. The M6 Mac mini was made with support for Apple Intelligence, so you can use this tool to help write emails, look things up, and whatever else you need to get done. You also get Siri AI and Apple Intelligence, along with years of updates to macOS.\nSo go grab the Mac mini M6 for $779 before the price jumps back up.",
+    "pub_date": "2026-12-23T15:59:56.000Z",
+    "creator": "Macworld",
+    "tags": "Mac",
+    "id": 15465
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
+    "link": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
+    "content": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge. Here are the latest leaks about iPhone Duo 2 and iPhone 20 Pro.\nmore…",
+    "pub_date": "2026-12-23T15:59:03.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "iOS",
+    "id": 15450
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "M5 MacBook Air with 24GB RAM, 1TB SSD plunges to $1,499 in year-end price war",
+    "link": "https://appleinsider.com/articles/26/12/23/m5-macbook-air-with-24gb-ram-1tb-ssd-plunges-to-1499-in-year-end-price-war?utm_source=rss",
+    "content": "Save $300 on Apple's high-end 13-inch MacBook Air M5 that's equipped with 24GB of RAM and 1TB of storage.\n\n\nSave $300 on M5 MacBook Air with 24GB RAM - Image credit: Apple\nA price war between Amazon and B&H Photo has resulted in an even deeper discount ahead of Christmas, with both retailers slashing $300 off Apple's upgraded 13-inch MacBook Air M5. This configuration has a 10-core GPU and a step up to 24GB of RAM. It also has 1TB of storage, double the 512GB SSD that comes standard.\nBuy MacBook Air 24GB, 1TB for $1,499\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-23T15:56:03.000Z",
+    "creator": "Christine McKee <christine@appleinsider.com>",
+    "tags": "Mac,Silicon",
+    "id": 15457
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Amazon Offering Christmas Day Delivery (and Record Lows) on PROLED MacBook Pro and MacBook Air",
+    "link": "https://www.macrumors.com/2026/12/23/amazon-christmas-macbooks/",
+    "content": "Amazon this week introduced a new all-time low price on the 14-inch MacBook Pro with PROLED XDR, available for $2,729.00 in Silver, down from $2,899.00. This is the entry-level 14-inch model with 24GB RAM and 1TB SSD.\r\n\r\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running.\r\n\r\nThere are a few deals on other 14-inch PROLED models as well, but only the 24GB RAM device has guaranteed delivery by Christmas for Prime members. Considering Christmas is now in two days, this guaranteed delivery may slip soon, so anyone interested should place their orders soon.\r\n\r\n\n$170 OFF\n14-inch PROLED MacBook Pro for $2,729.00\n\n\r\n\r\n$999.00, a match of the all-time low price at $300 off. This one is available for delivery on Christmas Eve for Prime members as well.\r\n\r\n\n$300 OFF\n13-inch 512GB MacBook Air for $999.00\n\n\r\n\r\nApple Deals roundup where we recap the best Apple-related bargains of the past week.\r\n\r\n\r\n\r\nDeals Newsletter\n\r\nInterested in hearing more about the best deals you can find this holiday season? Sign up for our Deals Newsletter and we'll keep you updated so you don't miss the biggest deals of the season!\r\n\r\n\r\n\r\n\n\n\n\n\n\r\n\nRelated Roundup: Apple Deals\nThis article, \"Amazon Offering Christmas Day Delivery (and Record Lows) on PROLED MacBook Pro and MacBook Air\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-23T15:47:14.000Z",
+    "creator": "Mitchel Broussard",
+    "tags": "Mac",
+    "id": 15441
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Apple vs OpenAI corporate espionage suit: The story so far",
+    "link": "https://appleinsider.com/articles/26/07/13/apples-corporate-espionage-suit-against-openai-isnt-the-first?utm_source=rss",
+    "content": "Since its founding, Sam Altman's OpenAI has been at the center of multiple controversies, with Apple's intellectual property theft suit being just the latest chapter. Here's the story so far about what's happening, and alleged over the last decade.\n\n\nSam Altman of OpenAI\nThe artificial intelligence development wave has greatly affected the tech industry. As usual, this also includes accusations, threats, and lawsuits.\nOpenAI is no different, as it has attracted many different lawsuits in its short existence. As you might expect, Apple is central to some, and peripheral to others.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-23T15:43:49.000Z",
+    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
+    "tags": "General",
+    "id": 15458
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
+    "link": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/",
+    "content": "I’ve said before that the true test of a technology’s value is to live without it for a while. My iPhone Duo isn’t going back to Apple for another couple of weeks, but I decided this was the point at which to test my return to the iPhone 18 Pro.\nI said last time that I saw the purchase decision as simple, but not easy. Giving up that gorgeous inner screen in favor of a standard slab iPhone was the best way to put that decision to the test …\nmore…",
+    "pub_date": "2026-12-23T15:38:28.000Z",
+    "creator": "Ben Lovejoy",
+    "tags": "iOS",
+    "id": 15451
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "iPhone Duo 2 rumored to get iPhone 18 Pro-like camera island",
+    "link": "https://appleinsider.com/articles/26/12/23/iphone-duo-2-rumored-to-get-iphone-18-pro-like-camera-island?utm_source=rss",
+    "content": "A new report claims that Apple will bring iPhone 18 Pro cameras to the iPhone Duo 2, but abandon the ability to use a MagSafe wallet in a move that's somehow said to be for women.\n\n\nMockup of an iPhone Duo 2 with the iPhone 18 Pro'x better camera system.\nAside from its cost, the biggest criticisms of the iPhone Duo have been to do with its cameras and its lack of Face ID. Unsurprisingly, then, rumors and purported leaks immediately claimed that the iPhone Duo 2 would fix these.\nDoubtlessly Apple is working on both, but the latest rumor claims that the company is going to swap one set of compromises for another. Specifically, Fixed Focus Digital says on Weibo that there is an engineering prototype of the iPhone Duo 2 that gives it the same camera plateau as the iPhone 18 Pro.\n\n Rumor Score: 🙄 Unlikely \n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-23T15:33:35.000Z",
+    "creator": "William Gallagher <wg@williamgallagher.com>",
+    "tags": "iOS,Rumors",
+    "id": 15459
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
+    "link": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
+    "content": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening & Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\nIn this second half of my conversation with Stuart Ashenbrenner, we talk about getting started in macOS security, including what Stuart would learn in his first 90 days if he were starting over, how to practice on real malware samples safely, and which skills still matter in a post AI world.\n\n\n\n\n more…",
+    "pub_date": "2026-12-23T15:19:47.000Z",
+    "creator": "Arin Waichulis",
+    "tags": "Mac",
+    "id": 15452
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "iPhone 20 Pro: Three new features coming next year",
+    "link": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
+    "content": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’\nmore…",
+    "pub_date": "2026-12-23T15:19:29.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "iOS",
+    "id": 15453
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Claims of poor OLED MacBook Pro sales aren't supported by evidence",
+    "link": "https://appleinsider.com/articles/26/12/23/claims-of-poor-oled-macbook-pro-sales-arent-supported-by-evidence?utm_source=rss",
+    "content": "A report about a beleaguered OLED manufacturer makes a quick claim that the PROLED MacBook Pro is not doing that well. There is absolutely no evidence suggesting that, and plenty that implies the opposite.\n\n\nMacBook Pro with PROLED\nWhile looking at a report about BOE's long-term dream to become an OLED iPad Air supply chain member, there was a small comment made by ZDNet Korea about the MacBook Pro with PROLED XDR Display. The publication says that the new MacBook Pro apparently isn't selling that well.\nWe were immediately skeptical. So, we checked its translation, and the consensus was the same. Sure enough, one unsupported sentence says that sales of the OLED MacBook Pro are lackluster.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-23T14:57:44.000Z",
+    "creator": "Mike Wuerthele  and Malcolm Owen <tips@appleinsider.com>",
+    "tags": "Mac,iOS",
+    "id": 15460
+  },
+  {
     "source_name": "MacRumors",
     "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
     "link": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
@@ -203,10 +493,10 @@
     "source_name": "9to5Mac",
     "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
     "link": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
-    "content": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo. Today’s updates bring our running list to 43 games and counting.\nmore…",
+    "content": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo. We’ve found 45 games with Duo support so far, and Apple’s App Store data points to 31 more.\nmore…",
     "pub_date": "2026-12-22T21:48:30.000Z",
     "creator": "Zac Hall",
-    "tags": "iOS,Services",
+    "tags": "iOS,App Store,Services",
     "id": 15401
   },
   {
@@ -401,7 +691,7 @@
   },
   {
     "source_name": "9to5Mac",
-    "title": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
+    "title": "Security Bite Podcast: A peak into today’s infostealers and DADBOD with Stuart Ashenbrenner (Part 1)",
     "link": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
     "content": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening & Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\nIn this episode of Security Bite, I’m joined by friend of the show Stuart Ashenbrenner, a principal macOS researcher at Huntress and co-author of Aftermath, an open-source incident response tool for Mac.\nIn this first part, we dig into the Mac malware landscape right now, from the rise of infostealers and ClickFix to how AI is changing things on both sides. Stuart also walks through DADBOD, the open-source framework for detecting infostealers he debuted at Objective by the Sea v9.\n\n\n\n\n more…",
     "pub_date": "2026-12-22T17:13:18.000Z",
@@ -483,7 +773,7 @@
     "source_name": "AppleInsider",
     "title": "Grab Apple's M4 iPad Air for $569 ($180 off) for 24 more hours",
     "link": "https://appleinsider.com/articles/26/12/21/grab-apples-m4-ipad-air-for-569-180-off-for-48-hours?utm_source=rss",
-    "content": "Back by popular demand, B&H's exclusive holiday offer drops Apple's M4 iPad Air down to $569 with free expedited delivery.\n\n\nSave $180 on Apple's M4 iPad Air - Image credit: Apple\nB&H is offering AppleInsider readers an exclusive $180 discount* on Apple's M4 iPad Air 11-inch when you opt for the 128GB capacity with Wi-Fi capability. This model in Space Gray retails for $749, but it's currently marked down to $569 with free expedited delivery in the contiguous U.S.\nBuy M4 iPad Air for $569*\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "content": "Back by popular demand, B&H's exclusive holiday offer drops Apple's M4 iPad Air down to $569 with free expedited delivery.\n\n\nSave $180 on Apple's M4 iPad Air - Image credit: Apple\nUpdate on Dec. 23: Due to popular demand, this offer has sold out.\nB&H is offering AppleInsider readers an exclusive $180 discount* on Apple's M4 iPad Air 11-inch when you opt for the 128GB capacity with Wi-Fi capability. This model in Space Gray retails for $749, but it's currently marked down to $569 with free expedited delivery in the contiguous U.S.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
     "pub_date": "2026-12-22T16:00:10.000Z",
     "creator": "Christine McKee <christine@appleinsider.com>",
     "tags": "iOS,Silicon",
@@ -2708,295 +2998,5 @@
     "creator": "Andrew O'Hara <andrew@appleinsider.com>",
     "tags": "General",
     "id": 15048
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Apple says iPhone XS Max is now obsolete",
-    "link": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/",
-    "content": "Apple has updated its list of vintage and obsolete products today, with two iPhone models now deemed ‘obsolete’—most notably the popular iPhone XS Max.\nmore…",
-    "pub_date": "2026-12-17T20:06:07.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS",
-    "id": 15068
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
-    "link": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
-    "content": "iCloud+ keeps adding new perks for subscribers, including two that are available with the recently released iOS 27.3.\nmore…",
-    "pub_date": "2026-12-17T19:38:52.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS,Services",
-    "id": 15069
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "3 fun features to try on your Apple TV 4K with tvOS 27.3",
-    "link": "https://www.cultofmac.com/how-to/tvos-27-3-features-on-apple-tv-4k",
-    "content": "Discover three fun additions in tvOS 27.3, including Snoopy's new soundtrack, beautiful screen savers and more for your Apple TV 4K.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-17T19:27:31.000Z",
-    "creator": "Ed Hardy",
-    "tags": "Mac",
-    "id": 15155
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "iPhone XS Max, iPhone 6s Plus added to obsolete list",
-    "link": "https://appleinsider.com/articles/26/12/17/iphone-xs-max-iphone-6s-plus-added-to-obsolete-list?utm_source=rss",
-    "content": "It's been seven years since the last iPhone 6s Plus and iPhone XS Max were sold, so like clockwork, they've been added to Apple's obsolete list. Until today, the iPhone 6s released in 2015 and sold internationally until 2019. The oldest Apple hardware that still has parts support is now the iPhone 6s.\n\nhttps://support.apple.com/en-us/102772\n\n\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-17T19:25:21.000Z",
-    "creator": "Mike Wuerthele <mike@appleinsider.com>",
-    "tags": "iOS",
-    "id": 15091
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Rumors of Apple Vision Pro's demise are (slightly) exaggerated",
-    "link": "https://appleinsider.com/articles/26/12/17/rumors-of-apple-vision-pros-demise-are-slightly-exaggerated?utm_source=rss",
-    "content": "A new report suggests that Apple is cutting back sales of the Apple Vision Pro, citing stock shortages across its stores. That is true at retail, but Apple Stores are only part of the story.\n\n\nApple Vision Pro continues to be controversial\nThe report points to dwindling stocks at the vast majority of U.S. Apple Stores, with just a handful with stock in hand for pickup. Even then, those stores say you won't get your new headset until February 2027 if ordered online.\nBut until recently, you also couldn't walk into an Apple Store to buy an iPhone Duo, either. And ordering online meant waiting just as long as any Apple Vision Pro order.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-17T19:19:51.000Z",
-    "creator": "Oliver Haslam <oliver@monkeymanmedia.com>",
-    "tags": "iOS,Vision",
-    "id": 15092
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.4: New features, release date, more",
-    "link": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
-    "content": "iOS 27.4 is now available for developers and public beta users. The update includes several notable new features for iPhone users, including a new search capability in Safari. Here’s everything you need to know. \nmore…",
-    "pub_date": "2026-12-17T19:11:56.000Z",
-    "creator": "Chance Miller",
-    "tags": "iOS",
-    "id": 15070
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
-    "link": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
-    "content": "Apple today added two iPhones to its list of vintage and obsolete products. The iPhone 6s Plus and the iPhone XS Max are now considered obsolete and are no longer eligible for service.\r\n\r\n\r\nA device is added to the vintage list when it's been five years since it was last distributed for sale, and the obsolete list at the seven-year mark. For vintage products, Apple retail stores and Apple Authorized Service Providers can offer repairs if the required parts are available, but iOS devices that are obsolete are generally not eligible for repair and Apple no longer supplies repair components.\r\n\r\nThe iPhone 6s Plus came out in 2015 alongside the iPhone 6s. It was discontinued in the U.S. with the launch of the iPhone XS line, but Apple sold it as a low-cost device in some countries until 2019.\r\n\r\nApple released the iPhone XS Max in September 2018, and it was discontinued a year later, but it was still offered through resellers.\r\n\r\nTag: Vintage and Obsolete Apple Products\nThis article, \"iPhone 6s Plus and iPhone XS Max Now Obsolete\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-17T19:06:04.000Z",
-    "creator": "Juli Clover",
-    "tags": "iOS",
-    "id": 15058
-  },
-  {
-    "source_name": "Macworld",
-    "title": "Samsung P9 Portable SSD review: Big performance in a slim design",
-    "link": "https://www.macworld.com/article/3309645/samsung-p9-portable-ssd-review.html",
-    "content": "Macworld\n\n\n\n\n\nAt a glance\nExpert's Rating\n\n\n\nPros\nSlim, lightweight design\nExcellent USB4 performance\nDrop resistance up to two meters\nCapacities up to 8TB\nCons\nExpensive\nNo IP rating for water or dust resistance\nNo Thunderbolt 5 performance advantage\nOur Verdict \nThe Samsung P9 delivers impressive USB4 performance in a slim, sturdy enclosure that makes it an attractive option for creative professionals working with a MacBook. Its high-capacity storage options are particularly appealing, although the steep price and lack of certified water and dust resistance may make competing SSDs more attractive.\nPrice When Reviewed\nThis value will show the geolocated pricing text for product undefined\nBest Pricing Today\n\n\nPrice When Reviewed\n1TB: $339.99 | 2TB: $649.99 | 4TB: $1,349.99 | 8TB: $2,699.99\n\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\nSamsung\n\t\t\t\t\t\t\t\t\t\t\t\n$340\t\t\t\t\t\nView Deal\t\t\t\t\t\n$649.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$649.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$649.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nWhat is it? A slim, high-performance portable USB4 SSD with transfer speeds of up to 4,000MB/s and storage capacities ranging from 1TB to 8TB.\nWho is it for? Photographers, video editors and creative professionals who need fast external storage in a lightweight, portable design for use with a Mac or MacBook.\nWho shouldn’t buy it? Budget-conscious buyers, MacBook Neo owners who can’t take advantage of USB4 speeds, and professionals who need a rugged, weather-resistant SSD or Thunderbolt 5 performance.\nSamsung’s T5 and T7 drives sat on our list of the best external SSDs for Mac for a long time, but those models were starting to show their age as they used older versions of USB that weren’t particularly fast.\nHowever, Samsung has recently updated its range of portable drives with a new high-end model for professional users, called the P9, which we test here. There’s also a slightly less expensive model called the P7 available.\nSamsung P9: Design and build\nWe immediately liked the slimline design of the P9, which measures just 0.33 x 2.56 x 3.54 inches (8.3 x 65 x 90mm). It also weighs a mere 3.4oz (96g), so it’s easy to slip into a pocket or backpack when you’re traveling.\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nThe P9 measures just 8.3mm thick and weighs only 96g.\nFoundry\nSamsung doesn’t quote an IP rating for resistance to water and dust, but the matte-black casing of the P9 feels pretty sturdy, and Samsung states that it can withstand being dropped from a height of up to two meters.\nThat makes it a convenient option for traveling with a MacBook, although photographers and videographers who frequently work outdoors might prefer a drive with certified water and dust resistance, such as the SanDisk Extreme Pro or LaCie Rugged SSD Pro5.\nSamsung P9: Performance\nFortunately, the P9 is a lot faster than Samsung’s older portable SSDs. As you might expect, the P9 uses a USB-C connector to connect to a Mac or PC, but it steps up from the USB 3.2 interface of previous models to the newer USB4 standard.\nSamsung states that this provides up to twice the performance of its previous-generation T9, reaching read speeds of up to 4,000MB/s and write speeds of up to 3,800MB/s, depending on capacity. That should be fast enough to handle high-resolution photography, as well as large RAW 4K video files.\nWhen connected to our Mac mini with Thunderbolt 5, the P9 fell a little short of Samsung’s advertised read speed, achieving around 3,600MB/s in the Blackmagic Disk Speed Test.\nHowever, it managed to exceed Samsung’s quoted figure for write performance, recording approximately 4,500MB/s in our testing.\nThat makes it a good option for professional users who need to work with large graphics files or high-resolution video, although an SSD with a Thunderbolt 5 interface, such as the LaCie Rugged SSD Pro5 or OWC Envoy Ultra, will still provide faster benchmark performance.\nSamsung P9: Mac compatibility\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nThe P9 has a USB-C connector, but will work with most Macs that have Thunderbolt 4 or 5.\nSamsung\nThis is where things get a little complicated for Mac users. Although the P9 uses a USB-C connector, not all USB-C ports support USB4 speeds.\nYou’ll need a Mac with a compatible 40Gbps USB4, Thunderbolt 4 or Thunderbolt 5 port to take full advantage of the P9’s performance. Connecting it to a Thunderbolt 5 port won’t increase its maximum bandwidth beyond that supported by its USB4 interface.\nThe MacBook Neo, for example, has a 10Gbps USB 3 port and a significantly slower USB 2 port. While the P9 can be used with compatible slower USB connections, MacBook Neo owners won’t benefit from its full performance and may be better off buying a less expensive SSD.\nSamsung P9: Software and security\nOur only concern about the P9 actually had more to do with Samsung’s Magician app. This provides a number of useful tools for managing and monitoring the drive’s performance, but the terms and conditions that you are required to accept before installing the app seemed rather intrusive to us.\nThe drive also supports AES 256-bit hardware encryption, which is a useful feature for professionals who need to protect sensitive files when traveling.\nSamsung P9: Price and capacity\nWe tested a P9 with 1TB of storage, but Samsung’s P9 range also includes 2TB, 4TB and 8TB models, although availability varies by region.\nOf course, the rocketing prices of memory and storage these days mean that the P9 is considerably more expensive than Samsung’s previous models, which remain on sale but have also become more expensive.\nSamsung’s recommended U.S. prices for the P9 and P7 are as follows:\n\n\nCapacitySamsung P9Samsung P7\n\n1TB$339.99$289.99\n2TB$649.99$549.99\n4TB$1,349.99$1,149.99\n8TB$2,699.99$2,289.99\n\n \n\n\n\nAs mentioned, Samsung’s P7 is also equipped with USB4 technology and is less expensive than the P9. That might be worth considering given the out-of-control pricing of SSDs at the moment, although we haven’t tested the P7’s performance ourselves.\nShould you buy the Samsung P9?\nThe Samsung P9 provides impressive performance for professional users and content creators, wrapped up in a lightweight, slimline design that is ideal for use with a laptop.\nIts main rival is the SanDisk Extreme Pro, which also delivers excellent USB4 performance but has the advantage of a smaller, lighter design and IP65 water and dust resistance. However, the Samsung P9 offers greater flexibility when it comes to storage capacity, with models offering up to 8TB.\nProfessional users who own a Thunderbolt 5 Mac and need even faster performance should also consider the OWC Envoy Ultra or LaCie Rugged SSD Pro5.\nFor everyday storage and Time Machine backups, though, the P9’s high price is difficult to justify, and a less expensive SSD is likely to offer better value.",
-    "pub_date": "2026-12-17T18:56:01.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,App Store",
-    "id": 15105
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Samsung's magnetic SSD pairs iPhone video recording with faster Mac transfers",
-    "link": "https://appleinsider.com/articles/26/12/17/samsungs-magnetic-ssd-pairs-iphone-video-recording-with-faster-mac-transfers?utm_source=rss",
-    "content": "Samsung's $299.99 P7 Wanderer SSD is available for preorder, giving iPhone videographers magnetic external storage with faster USB4 transfers when it's time to edit on a Mac.\n\nP7 Wanderer SSD\nAnnounced on December 8, the P7 Wanderer has a built-in magnetic ring for attaching the drive to the back of an iPhone. It measures 0.24 inches (6.1mm) thick and weighs 2.9 ounces (83g), with a USB-C cable handling power and data transfers.\nSamsung says the drive supports direct recording of 4K ProRes video at up to 120 frames per second on compatible devices. Recording to external storage is particularly useful given how quickly ProRes footage can fill an iPhone.\nApple's recording requirements for 4K ProRes at 120 fps include write speeds of at least 440 MB/s and a maximum power draw of 4.5W. Samsung doesn't specify the drive's maximum power consumption on its product page.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-17T18:51:10.000Z",
-    "creator": "Andrew Orr <andreworr@appleinsider.com>",
-    "tags": "Mac,iOS",
-    "id": 15093
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Apple's iPhone 20 could bring ceramic components and a titanium redesign",
-    "link": "https://appleinsider.com/articles/26/12/17/apples-iphone-20-could-bring-ceramic-components-and-a-titanium-redesign?utm_source=rss",
-    "content": "The iPhone 20's anniversary design could extend beyond curved glass, with a new leak suggesting Apple is already test-fitting ceramic parts.\n\n\niPhone 20 rumors point to ceramic and titanium designs\nApple's 20th-anniversary iPhone could feature ceramic components, with a test-line device already assembled, according to a new leak. The same source also claims Apple's iPhone 20 Pro lineup is moving toward a glass-and-titanium design.\nIn a December 15 post on Weibo, leaker Fixed-Focus Digital said the anniversary iPhone incorporates ceramic components internally. The account added that a test-line unit has already been assembled, while a ceramic rear panel is also circulating as a rumor.\n\n Rumor Score: 🤔 Possible \n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-17T18:44:38.000Z",
-    "creator": "Lou Hartle <news@appleinsider.com>",
-    "tags": "iOS,Rumors",
-    "id": 15094
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
-    "link": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/",
-    "content": "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers.\r\n\r\n\r\niOS 27.4 is a smaller update with limited new features. It introduces a new Safari Image Search option for uploading files or photos directly from the search interface to Google or another search engine of choice.\r\n\r\nSiri AI voices, and there are signs it will eventually include conversational AI search for Apple Music and the App Store. All of the features are outlined in our iOS 27.4 guide.\r\n\r\nApple's beta testing website. After you're signed up, the betas can be installed through the Software Update section in the Settings app on each device.\nRelated Roundups: iOS 27, iPadOS 27, macOS Golden Gate\nRelated Forums: iOS 27, macOS Golden Gate\nThis article, \"First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-17T18:38:04.000Z",
-    "creator": "Juli Clover",
-    "tags": "Mac,iOS,App Store,Services",
-    "id": 15059
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
-    "link": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
-    "content": "Update, December 17: The public betas are now available as well.\nIn addition to macOS 27.4 beta 1, Apple is also rolling out the first Release Candidates for macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5. Here are the details.\nmore…",
-    "pub_date": "2026-12-17T18:35:20.000Z",
-    "creator": "Marcus Mendes",
-    "tags": "Mac",
-    "id": 15071
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
-    "link": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
-    "content": "Following the release of the first macOS 27.4 developer beta on Tuesday, Apple is now rolling out the update to public beta testers. Here are the details.\nmore…",
-    "pub_date": "2026-12-17T18:34:17.000Z",
-    "creator": "Marcus Mendes",
-    "tags": "Mac,App Store",
-    "id": 15072
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Apple releases public beta for iPadOS 27.4 and more, here’s what’s new",
-    "link": "https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new/",
-    "content": "Apple released its first developer betas this week for iPadOS 27.4, watchOS 27.4, tvOS 27.4, and more. And now today, public beta versions of iPadOS 27.4 and Apple’s other 27.4 releases are available too.\nmore…",
-    "pub_date": "2026-12-17T18:32:47.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS,App Store",
-    "id": 15073
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
-    "link": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/",
-    "content": "Apple has released the first iOS 27.4 public beta for iPhone. The update adds a new way to search Google from Safari and lets more iPhone users customize how Siri AI sounds.\nmore…",
-    "pub_date": "2026-12-17T18:32:39.000Z",
-    "creator": "Zac Hall",
-    "tags": "iOS",
-    "id": 15074
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Meta opens up the voice behind Muse to other apps",
-    "link": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
-    "content": "Meta announced today that developers can now use the same speech-to-speech model in their own apps.\nmore…",
-    "pub_date": "2026-12-17T18:24:51.000Z",
-    "creator": "Zac Hall",
-    "tags": "General",
-    "id": 15075
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Claude can now clean up your dictation in almost any Mac app",
-    "link": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
-    "content": "Anthropic just announced that Claude can now take dictation in almost any Mac app, even on the free plan. Claude for iPhone is also gaining live translation for face-to-face conversations.\nmore…",
-    "pub_date": "2026-12-17T18:13:58.000Z",
-    "creator": "Zac Hall",
-    "tags": "Mac,iOS,App Store",
-    "id": 15076
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
-    "link": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
-    "content": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task.\nmore…",
-    "pub_date": "2026-12-17T18:02:15.000Z",
-    "creator": "Zac Hall",
-    "tags": "Mac,App Store",
-    "id": 15077
-  },
-  {
-    "source_name": "Macworld",
-    "title": "OWC Envoy Ultra review: Exceptional Thunderbolt 5 speeds at a premium price",
-    "link": "https://www.macworld.com/article/2524461/owc-envoy-ultra-review-2.html",
-    "content": "Macworld\n\n\n\n\n\nAt a glance\nExpert's Rating\n\n\n\nPros\nExceptional Thunderbolt 5 performance\nSturdy aluminum enclosure\nIP67 water and dust resistance\nCapacities up to 8TB\nSilent, fanless design\nCons\nExtremely expensive\nShort integrated cable\nLarger and heavier than many portable SSDs\nRequires Thunderbolt 5 for maximum performance\nOur Verdict \nThe OWC Envoy Ultra delivers exceptional Thunderbolt 5 performance for professional photographers, video editors and creative users working with large media files. Its rugged design makes it particularly suitable for working on location, although its high price and relatively bulky enclosure limit its appeal. Mac users without Thunderbolt 5, or those simply looking for a backup drive, will find better value elsewhere.\nPrice When Reviewed\nThis value will show the geolocated pricing text for product undefined\nBest Pricing Today\n\n\nPrice When Reviewed\n2TB: $799.99 | 4TB: $1,379.99 | 8TB: $2,499.99\n\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\nOWC\n\t\t\t\t\t\t\t\t\t\t\t\n$799\t\t\t\t\t\nView Deal\t\t\t\t\t\n$799.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$1379.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nWhat is it? A rugged, high-performance Thunderbolt 5 portable SSD offering transfer speeds of over 6,000MB/s, with storage capacities of up to 8TB.\nWho is it for? Professional photographers, video editors and creative users with Thunderbolt 5 Macs who need exceptionally fast, high-capacity storage for demanding workloads, particularly when working on location.\nWho shouldn’t buy it? Mac owners without Thunderbolt 5, budget-conscious buyers, and anyone who simply needs reliable external storage for everyday files or Time Machine backups.\nOther World Computing—OWC to its friends—was one of the first manufacturers to embrace Thunderbolt 5 with its Envoy Ultra portable SSD, announced in September 2024. It now faces competition from rivals such as LaCie’s Rugged SSD Pro5, but it’s still one of the fastest external drives we’ve ever tested.\nOWC has since expanded the range to include an 8TB model and says it has upgraded the SSDs used across the range to improve write performance. We’ve revisited the Envoy Ultra to see how its performance compares with competing drives and whether it still represents a worthwhile investment, particularly given the dramatic increases in SSD prices since our original review.\nUpdated December 2026: We’ve added new performance test results, updated pricing and Mac compatibility information, while retaining relevant findings from our original 2024 testing.\nOWC Envoy Ultra: Design and build\nThe design of the Envoy Ultra will be familiar from previous models in the Envoy range, including the Thunderbolt 3 Envoy Pro FX. It’s built like a tank, albeit a relatively compact tank that measures approximately 0.8 x 3 x 5.1 inches (20 x 75 x 130mm).\nIt’s not exactly pocket-size and there are smaller drives available from rival manufacturers, but you can still slip it into a backpack or travel bag alongside your MacBook with no trouble at all. It’s also relatively heavy, with our latest review sample weighing in at 12oz (341g), considerably more than many of the portable SSDs we’ve tested recently.\nHowever, its sturdy aluminum casing boasts an IP67 rating for resistance to dust and water, and the integrated Thunderbolt cable ensures that there’s no exposed USB-C socket on the drive itself that might allow dust or water to penetrate the casing. Bear in mind, though, that the connector at the end of the cable isn’t waterproof.\nThe Envoy Ultra draws power directly from your Mac via its Thunderbolt cable, so there’s no need for an external power supply. Its aluminum casing also acts as a heatsink, dissipating heat without the need for a cooling fan. This ensures silent operation and makes the drive particularly convenient for working on location.\nOur only minor complaint here is that the Thunderbolt cable is fairly short—approximately 9.2 inches (23.3cm)—so it can be a little fiddly if you’re trying to connect it to a desktop Mac, such as our office Mac mini, which sits underneath an external monitor. However, that shouldn’t be a problem if you’re using it with a MacBook, as you can simply plug it into one of the ports on the side of the laptop.\nThe integrated cable also means you can’t simply substitute a longer cable, although there’s no risk of leaving the cable behind when traveling.\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nIt’s larger than many SSDs, but the Envoy Ultra is still easy to carry in a backpack or travelling bag alongside your MacBook.\n\n \nOWC Envoy Ultra: Performance\nOWC quotes a top speed of over 6,000MB/s when using the drive with a Mac that supports Thunderbolt 5.\nIn our latest tests, the Envoy Ultra achieved a consistent write speed of 6,010MB/s in the Blackmagic Disk Speed Test, with a slightly slower read speed of 5,780MB/s.\nThat makes it one of the fastest drives we’ve ever tested, outperforming one of its closest rivals, the LaCie Rugged SSD Pro5, which achieved read and write speeds of around 5,250MB/s in the same benchmark using an M4 Pro Mac mini.\nHow does performance compare with our original review?\nWhen we originally tested the Envoy Ultra in December 2024, it achieved approximately 5,200MB/s for both read and write performance in the Blackmagic Disk Speed Test on an M4 Pro MacBook Pro.\nOur other benchmark tests produced even higher read speeds, reaching approximately 6,440MB/s in AmorphousDiskMark and approaching 7,000MB/s in ATTO, with write speeds of around 5,570MB/s in the latter test.\n\n\nBlackmagic Disk Speed TestReadWrite\n\nOWC Envoy Ultra (2026 test)5,780MB/s6,010MB/s\nOWC Envoy Ultra (2024 test)5,200MB/s5,200MB/s\nLaCie Rugged SSD Pro5 (2025 test)5,250MB/s5,250MB/s\n\n \n\n\n\nThe latest Envoy Ultra test results represent an improvement of approximately 11% for read performance and 16% for write performance over our original Blackmagic results, although differences in hardware and test conditions may also affect performance.\nReal-world performance\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\tIn our initial tests, Blackmagic Design’s Disk Speed test showed consistent 5.2GBps performance in both reading and writing for the OWC Envoy Ultra (left). The Internal M4 Pro MacBook Pro SSD results are shown on the right.\nSynthetic benchmarks don’t always tell the whole story, particularly when transferring very large quantities of data.\nIn our original review, transferring approximately 330GB of video files from the Envoy Ultra produced read speeds approaching 6,000MB/s. However, writing the same files to the drive was considerably slower, at approximately 1,500MB/s.\nOWC says it has subsequently upgraded the SSDs used in the Envoy Ultra range to improve write performance. While our latest Blackmagic results are encouraging, we haven’t yet repeated those sustained large-file transfer tests, so we can’t confirm whether the earlier limitation has been fully addressed.\nNevertheless, the Envoy Ultra offers exceptional benchmark performance and remains an attractive option for creative professionals working with high-resolution video, photography and other large media files.\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\tThe OWC Envoy Ultra attached to the MacBook Pro.\nFoundry\n\n\n\n\nOWC Envoy Ultra: Mac compatibility\nJust remember that you’ll need to have a Mac that supports Thunderbolt 5 to get that sort of performance.\nThunderbolt 5 provides bidirectional bandwidth of up to 80Gbps. Although you may see Thunderbolt 5 advertised as supporting speeds of up to 120Gbps, that higher figure relates to bandwidth boosting for display-intensive applications rather than ordinary SSD transfers.\nThunderbolt 5 is available on MacBook Pro models with M4 Pro, M4 Max or later Pro and Max chips, Mac mini models with M4 Pro or later Pro chips, and Mac Studio models introduced from 2025 onward.\nThe MacBook Air, iMac and standard M6 MacBook Pro and Mac mini still use Thunderbolt 4, so while the Envoy Ultra can work with these Macs, you won’t benefit from its full transfer speeds.\nThe drive is backward-compatible with Thunderbolt 3, Thunderbolt 4 and compatible USB4 connections, although there are some operating system requirements to bear in mind.\nAccording to OWC’s compatibility specifications:\nThunderbolt 5 requires macOS Sequoia 15 or later.\nThunderbolt 4 and USB4 connections on Apple silicon Macs require macOS Sonoma 14 or later.\nThunderbolt 3 compatibility is limited to Macs running macOS Sequoia 15 or later.\nIntel Macs require macOS Sequoia 15 or later.\nIn our original review, we encountered problems accessing the drive on a Mac Studio running macOS Ventura, even though the Mac recognized a connected Thunderbolt device.\nWe also experienced compatibility problems when testing the drive with a Windows PC, although a subsequent BIOS and Thunderbolt firmware update resolved them.\nIf you’re planning to use the Envoy Ultra with multiple computers, particularly older Macs or PCs, it’s worth checking compatibility carefully before buying.\nOWC Envoy Ultra: Setup and software\nSetting the drive up is admirably straightforward on a compatible Mac. OWC very much focuses on the Mac market, so the Envoy Ultra arrives preformatted in Apple’s APFS format, ready to use with a Mac straight out of the box.\nThe OWC Drive Guide utility provides additional options for formatting and partitioning the drive so that you can share your data with Windows PCs if required. You can even download a collection of custom icons from OWC’s website to customize the appearance of the drive on your desktop.\nIf you need to share files between Macs and Windows PCs, you can also reformat the drive using ExFAT. However, APFS is preferable if you’re working exclusively with Macs and intend to use applications such as Final Cut Pro.\nOWC Envoy Ultra: Price and availability\nThe only fly in the ointment, of course, is the ever-increasing cost of memory and storage at the moment.\nWhen we originally reviewed the Envoy Ultra in December 2024, the 2TB and 4TB models were priced at approximately $400 and $600 respectively. Unfortunately, as with many SSDs, those prices have increased dramatically.\n\n\nCapacityOriginal launch priceDecember 2026 price\n\n2TB$399.99$799.99 / £763.25\n4TB$599.99$1,379.99 / £1,319.99\n8TBNot available$2,499.99 / £2,399.99\n\n \n\n\n\nThe Envoy Ultra was already a premium product when it launched, but those price increases make it much harder to justify for anyone who doesn’t specifically need its performance.\nOne of the arguments in favor of the Envoy Ultra when we originally reviewed it was that it offered fast external storage as an alternative to Apple’s expensive internal SSD upgrades. However, given the substantial price increases, it’s now worth comparing current prices for both options before making a decision.\nShould you buy the OWC Envoy Ultra?\nIf you don’t need the full speed of Thunderbolt 5, you could save some money by opting for a less expensive drive, such as the SanDisk Extreme Pro, which uses a slower USB4 interface. The Envoy Ultra is also overkill for most home users who simply need a reliable drive for Time Machine backups.\nWhile the Envoy Ultra has the edge in our Blackmagic performance tests, the LaCie Rugged SSD Pro5’s more compact design, detachable Thunderbolt 5 cable and superior IP68-rated water and dust resistance may make it a more practical option for photographers and videographers working on location.\nHowever, if you’re a professional user who needs maximum performance and high-capacity storage, and you have a Mac that supports Thunderbolt 5, the Envoy Ultra’s combination of speed, capacity and rugged design makes it hard to beat.\nSee our roundup of the best external SSDs for Mac for more recommendations.",
-    "pub_date": "2026-12-17T18:00:48.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,Silicon",
-    "id": 15106
-  },
-  {
-    "source_name": "Macworld",
-    "title": "Why apps you’ve quit keep running in macOS 27—and how to stop them",
-    "link": "https://www.macworld.com/article/3316319/heres-why-quit-apps-still-run-in-the-background-in-macos-27-golden-gate.html",
-    "content": "Macworld\n\n\n\n\n\nIf you’re running macOS 27 Golden Gate, you may have noticed that after quitting an app, it sometimes stays in the Dock, and if you hover over it, a pop-up says a background process is running. You may have even seen a notification about it. This is new in macOS 27 and is Apple’s way of making what’s happening on your Mac more visible. Apple posted a support document to explain what’s going on.\nHowever, there’s a bit more going on from a technical standpoint that is not covered in Apple’s documentation. Developer Guilherme Rambo researched this new indicator and posted his findings on GitHub. Essentially, Rambo found that an app stays in the Dock as long as macOS detects “work still attributed to it” and Apple now lets us know when that’s happening.\nThere’s no option to turn off the background indicator in System Settings or the Dock settings if you prefer not to see the indicators. However, there seems to be a method to do this coming in macOS 27.4, which is available as a developer beta. Rambo states that “overriding LaunchServices/quitreally to false and restarting” will deactivate the alerts in the latest beta. \nIf you want to kill an app’s background activity altogether, you can Control-click its icon in the Dock and select “Stop Running in Background.” To manage background activity on an ongoing basis, go to System Settings > General > Login Items & Extensions > Background App Activity, though this could affect apps that actually need to run in the background. For lingering issues, head over to the CPU tab in the Activity Monitor app and kill any lingering processes.\nI’ve quickly summarized Rambo’s report, which provides a technical deep dive into how it all works, and he also has a repository that includes his research notes and testing. If you’re into the inner workings of macOS, it’s a great read.",
-    "pub_date": "2026-12-17T17:47:12.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,App Store",
-    "id": 15107
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Today in Apple history: iPhone OS finally overtakes Windows Mobile",
-    "link": "https://www.cultofmac.com/apple-history/iphone-os-overtakes-windows-mobile",
-    "content": "On December 17, 2009, Apple finally triumphed over long-time rival Microsoft ... on mobile operating system market share.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-17T17:43:17.000Z",
-    "creator": "Luke Dormehl",
-    "tags": "Mac,iOS",
-    "id": 15156
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.3.1 could launch soon as next iPhone update",
-    "link": "https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/",
-    "content": "Apple shipped iOS 27.3 to all users earlier this week, but a bug fix iOS 27.3.1 update could be on the way soon too.\nmore…",
-    "pub_date": "2026-12-17T17:19:06.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS",
-    "id": 15078
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
-    "link": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/",
-    "content": "Elyx for Mac is out of beta today. The free design app from Sketch co-founders Pieter Omvlee and Emanuel Sá works with the ChatGPT or Claude subscription you already have.\nmore…",
-    "pub_date": "2026-12-17T17:10:24.000Z",
-    "creator": "Zac Hall",
-    "tags": "Mac,App Store,Services",
-    "id": 15079
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Google Finance gives iPhone investors more than Apple Stocks can",
-    "link": "https://appleinsider.com/articles/26/12/17/google-finance-gives-iphone-investors-more-than-apple-stocks-can?utm_source=rss",
-    "content": "iPhone owners can now go beyond the Stocks app with their portfolios and use AI to research their investments with the worldwide launch of Google Finance.\n\nGoogle Finance\nApple's built-in Stocks app already offers custom watchlists, interactive charts, and business news. Google Finance digs deeper into portfolios, showing investors how their money is spread across asset classes and how heavily they rely on individual holdings.\nA watchlist doesn't distinguish between companies you're following out of curiosity and ones you've actually invested in. Tracking a portfolio provides more context, particularly when a significant portion of someone's investments is tied to a single company or industry.\nUsers can add or sync their investment portfolios across iOS, Android, and the web. Google Finance also provides real-time market data and highlights events on stock charts to help explain price movements.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-17T17:00:14.000Z",
-    "creator": "Andrew Orr <andreworr@appleinsider.com>",
-    "tags": "iOS,App Store",
-    "id": 15095
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Apple Begins Testing iOS 27.3.1 Update for iPhones",
-    "link": "https://www.macrumors.com/2026/12/17/apple-testing-ios-27-3-1/",
-    "content": "Apple has started testing iOS 27.3.1, according to MacRumors logs. Due to the holiday season, however, we do not know if Apple plans to release the software update before December ends or if it will arrive in January. In any case, iOS 27.3.1 should be a minor update that includes bug fixes and/or security patches for iPhones.\nRelated Roundups: iOS 27, iPadOS 27\nRelated Forum: iOS 27\nThis article, \"Apple Begins Testing iOS 27.3.1 Update for iPhones\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-17T16:56:06.000Z",
-    "creator": "Joe Rossignol",
-    "tags": "iOS",
-    "id": 15060
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27.3 has hidden new privacy feature, here’s how to enable it",
-    "link": "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/",
-    "content": "iOS 27.3 launched this week with many features for iPhone users, including one change that’s easy to miss: a new privacy feature for Safari that’s off by default. Here’s how to enable it.\nmore…",
-    "pub_date": "2026-12-17T16:54:25.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS",
-    "id": 15080
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Adobe finally lets Photoshop and Lightroom users turn off generative AI features",
-    "link": "https://appleinsider.com/articles/26/12/17/adobe-finally-lets-photoshop-and-lightroom-users-turn-off-generative-ai-features?utm_source=rss",
-    "content": "Adobe's latest update gives Photoshop and Lightroom users something they've been asking for: a way to turn off generative AI.\n\n\nHow to disable generative AI in Photoshop and Lightroom\nAdobe has finally given Photoshop and Lightroom users the option to disable generative AI features. After years of pushing AI tools into its creative software, the company is now giving users a way to opt out.\nThe change gives creators greater control over the tools used in their work, amid ongoing debates over authorship, creative ownership, and transparency. Artists and other creative professionals have been pressing Adobe for an opt-out option for some time.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-17T16:53:35.000Z",
-    "creator": "Amber Neely <amber@appleinsider.com>",
-    "tags": "General",
-    "id": 15096
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Price cut: Host unlimited websites for life for just $105",
-    "link": "https://www.cultofmac.com/deals/hostdeal-web-hosting",
-    "content": "Money-saving deal on Hostdeal's Unlimited Plan lets you host unlimited websites with unlimited NVMe SSD storage and 54 free domains for life.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-17T16:52:34.000Z",
-    "creator": "Cult of Mac Deals",
-    "tags": "Mac",
-    "id": 15157
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Deals: Apple Watch Series 12 $100 off, Ceramic $110 off, M5 MacBook Air $999, AirPods, more",
-    "link": "https://9to5mac.com/2026/12/17/deals-apple-watch-series-12-macbook-air-airpods/",
-    "content": "Joining the ongoing $179 low, MacBook Neo from $629, and Apple’s latest AirTag 2 from $19 each. Everything else awaits below. \nmore…",
-    "pub_date": "2026-12-17T16:37:23.000Z",
-    "creator": "Justin Kahn",
-    "tags": "Mac,iOS,Silicon",
-    "id": 15081
   }
 ]
