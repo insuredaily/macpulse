@@ -1,5 +1,55 @@
 [
   {
+    "source_name": "9to5Mac",
+    "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+    "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+    "content": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box.\nmore…",
+    "pub_date": "2026-12-27T04:47:59.000Z",
+    "creator": "Zac Hall",
+    "tags": "General",
+    "id": 15581
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+    "link": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+    "content": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering, which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that are cold to the touch.\nmore…",
+    "pub_date": "2026-12-27T02:12:34.000Z",
+    "creator": "Michael Burkhardt",
+    "tags": "iOS",
+    "id": 15582
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+    "link": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+    "content": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer.\nReadiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas night, you could wake up to your first score on New Year’s Day. Here’s what I’d set up today.\nmore…",
+    "pub_date": "2026-12-26T21:45:50.000Z",
+    "creator": "Zac Hall",
+    "tags": "iOS",
+    "id": 15583
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "One song can ruin your entire Apple Music algorithm & there needs to be a fix",
+    "link": "https://appleinsider.com/articles/26/12/26/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix?utm_source=rss",
+    "content": "Users shouldn't be afraid of exploring music or letting their kids choose a song, but since Apple Music lacks manual algorithm controls, one wrong song can upend your recommendations for weeks.\n\n\nApple Music is great except when you accidentally poison your algorithm\nApple Music is debatably the best option for music streaming, especially for those committed to the Apple ecosystem. However, as great as the app and human curation aspects can be, there is a fatal flaw that requires users to either actively fight it or give up entirely.\nIt seems like it should be obvious to Apple's development team, but year after year, we have gone without the ability to fine-tune our algorithm. If you dare to listen to a single Christmas song, video game soundtrack, or sleep-focused playlist without first turning off the algorithm altogether, your recommendations will be ruined for an indefinite amount of time.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-26T21:02:12.000Z",
+    "creator": "Wesley Hilliard <wes@appleinsider.com>",
+    "tags": "App Store,Services",
+    "id": 15585
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+    "link": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+    "content": "Welcome to Indie App Spotlight. This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact.\nIf you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple Developer account costs $99/year when most browser extensions are free, so many developers simply don’t bother. Viaduct is an app that helps you bring Chrome extensions into Safari, and it works fairly well.\nmore…",
+    "pub_date": "2026-12-26T20:30:00.000Z",
+    "creator": "Michael Burkhardt",
+    "tags": "App Store",
+    "id": 15584
+  },
+  {
     "source_name": "AppleInsider",
     "title": "Live Activities for App Store downloads could arrive in iOS 27.4",
     "link": "https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss",
@@ -2948,55 +2998,5 @@
     "creator": "Malcolm Owen <malcolm@appleinsider.com>",
     "tags": "General",
     "id": 15250
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Grok Build uses AI to compile iOS apps in a cloud virtual Mac, with caveats",
-    "link": "https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats?utm_source=rss",
-    "content": "Grok Build's AI agents use a virtual machine running macOS to make iPhone apps in the cloud, but it's certainly not a replacement for a local Mac for development.\n\n\nRunning commands in Grok that affects a macOS VM - Image credit: Grok\nVibe coding has been growing in popularity, but for developers wanting to make iPhone apps, they still needed a Mac to actually create the app. A recent feature change to Grok Build seems to remove that final hardware hurdle for would-be developers.\nA feature launched in beta, Grok Build's cloud agents are now able to access a virtual machine running on macOS. According to checks by Kai Wang on X, that means access to a cloud-based Mac that's equipped with the equivalent of an M4 Pro chip, but with an unusual 20GB of memory.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-20T19:19:44.000Z",
-    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
-    "tags": "Mac,iOS,Silicon,App Store",
-    "id": 15262
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
-    "link": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
-    "content": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission.\nmore…",
-    "pub_date": "2026-12-20T17:44:44.000Z",
-    "creator": "Zac Hall",
-    "tags": "iOS",
-    "id": 15248
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
-    "link": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
-    "content": "iPhone Duo has been a wonderful phone to use, but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the software side of things, though, there’s a handful of things I’d like to see Apple improve on.\nmore…",
-    "pub_date": "2026-12-20T17:17:42.000Z",
-    "creator": "Michael Burkhardt",
-    "tags": "iOS",
-    "id": 15249
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Today in Apple history: NeXT buyout brings Steve Jobs back to Cupertino",
-    "link": "https://www.cultofmac.com/apple-history/apple-buys-next",
-    "content": "On December 20, 1996, Apple Computer officially bought NeXT, the computer company Steve Jobs founded after leaving Apple a decade earlier.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-20T16:23:58.000Z",
-    "creator": "Luke Dormehl",
-    "tags": "Mac",
-    "id": 15354
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Muse will harvest your interests to fuel Meta's ad machine",
-    "link": "https://appleinsider.com/articles/26/12/20/muse-will-harvest-your-interests-to-fuel-metas-ad-machine?utm_source=rss",
-    "content": "Surprising nobody, Meta's Muse Ai agent is getting a new Interests Connector set to harvest and monetize your hobbies and shopping habits.\n\n\nMeta's Muse mascot -  Image credit: Meta/Alexandr Wang\nBack in September 2014, then-Apple CEO Tim Cook wrote the phrase \"When an online service is free, you're not the customer. You're the product.\" Over a decade later, Meta's AI agent is set to continue proving that point.\nIn Meta's Muse blog, the social media giant explains it is adding an Interests Connector to Muse. The connector is described as a way for Muse to share a user's interests with Meta's other apps and services, like Facebook and Instagram.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-20T15:48:55.000Z",
-    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
-    "tags": "General",
-    "id": 15251
   }
 ]
