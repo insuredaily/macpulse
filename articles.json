@@ -1,6 +1,176 @@
 [
   {
     "source_name": "9to5Mac",
+    "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+    "link": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+    "content": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.\nmore…",
+    "pub_date": "2026-12-29T23:11:35.000Z",
+    "creator": "Chance Miller",
+    "tags": "iOS",
+    "id": 15685
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+    "link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+    "content": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details.\nmore…",
+    "pub_date": "2026-12-29T23:05:08.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "iOS,App Store",
+    "id": 15686
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+    "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
+    "content": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details.\nmore…",
+    "pub_date": "2026-12-29T21:16:50.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "iOS",
+    "id": 15687
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Google Gemini models stolen in major AI code breach",
+    "link": "https://appleinsider.com/articles/26/12/29/google-gemini-models-stolen-in-major-ai-code-breach?utm_source=rss",
+    "content": "Google has confirmed a data breach, with a hacker successfully stealing code for the Gemini 4 Hydrogen and Gemini 4 Carbon models.\n\n\nGoogle Gemini\nRecent stories about AI security have revolved around their use to attack others by finding vulnerabilities. On December 24 and December 25, Google's AI models were the targets of an attack.\nIn a company blog post published on December 29, Google discloses that it was the victim of an intrusion. Attackers has managed use use an employee credential to gain access to a standalone cloud testing environment that hosted Gemini models.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-29T20:45:32.000Z",
+    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
+    "tags": "General",
+    "id": 15696
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Apple is testing a visual cue for finding album images in your Photos library",
+    "link": "https://appleinsider.com/articles/26/12/29/apple-is-testing-a-visual-cue-for-finding-album-images-in-your-photos-library?utm_source=rss",
+    "content": "A new leak shows Apple is working on a change to keep users oriented when jumping between Photos albums and the main library.\n\n\nImage credit: pdfu on X\nApple is reportedly testing a new Photos transition for the \"Show in Library\" feature in iOS 27.3 and later. The animation moves a photo to its spot in the main library and highlights it.\nThe transition activates when a user views a photo inside an album or collection and selects the option. Apple has tested eight distinct highlight styles to identify the photo once it arrives, as discovered by X user pdfu.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-29T20:32:04.000Z",
+    "creator": "Amber Neely <amber@appleinsider.com>",
+    "tags": "iOS,Rumors",
+    "id": 15695
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "HomeView is getting a new wall mount option with one key advantage",
+    "link": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+    "content": "If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the details.\nmore…",
+    "pub_date": "2026-12-29T20:13:56.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 15688
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "watchOS 27 has three new updates for Apple Watch faces",
+    "link": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
+    "content": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new.\nmore…",
+    "pub_date": "2026-12-29T20:11:12.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "iOS",
+    "id": 15689
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
+    "link": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
+    "content": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1.\nmore…",
+    "pub_date": "2026-12-29T20:00:35.000Z",
+    "creator": "Zac Hall",
+    "tags": "iOS",
+    "id": 15690
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Samsung OLED screen destined for iPhone 20 gets Apple approval",
+    "link": "https://appleinsider.com/articles/26/12/29/samsung-displays-m17-oled-material-set-clears-initial-apple-approval-for-iphone-20?utm_source=rss",
+    "content": "A generational jump from the iPhone 18 Pro's M16 material set puts Samsung Display's M17 OLED chemistry on track for the iPhone 20, pending final production sign-off.\n\n\nThe iPhone 20 could use Samsung Display's M17 OLED materials, the iPhone 18 Pro Max pictured here uses M16 \nApple has reportedly approved Samsung Display's M17 OLED material set for the iPhone 20, targeting a wider green color gamut. Mass-production approval for the panels is expected in May or June 2027.\nOLED panels require material and panel qualification before manufacturing starts. Completed panels typically receive customer sign-off one to two months before mass production.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-29T19:59:46.000Z",
+    "creator": "Lou Hartle <news@appleinsider.com>",
+    "tags": "iOS",
+    "id": 15700
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Five apps Amber keeps coming back to on iPhone, iPad, and Mac",
+    "link": "https://appleinsider.com/articles/26/12/29/five-apps-amber-keeps-coming-back-to-on-iphone-ipad-and-mac?utm_source=rss",
+    "content": "From digital art and photo editing to roguelikes and a whole lot of Solitaire, these are five apps that have earned a permanent place in my rotation.\n\n\nAmber's top 5 apps: games, art, photography\nMike asked me to write up a piece for five apps I use every day. This is a tall order, because I don't actually use many apps every single day.\nBut I thought about it for a while and realized I use a lot of apps at least once or twice a week, sometimes for four or five hours at a time. I figure those would be interesting to talk about, and certainly more interesting than talking about how I use iA Writer or Photoshop for my job.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-29T19:30:31.000Z",
+    "creator": "Amber Neely <amber@appleinsider.com>",
+    "tags": "Mac,iOS",
+    "id": 15697
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+    "link": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+    "content": "Anthropic included an undisclosed fraud detection test in its Claude desktop app that was collecting extensive amounts of device data from users. The code has been removed after customer backlash, but some Claude users described it as spyware and have lost trust in the company.\r\n\r\n\r\nFrom December 15 to December 27, Anthropic's desktop app ran data-collection software called Umber Finch. It gave Anthropic information including computer IDs, hardware serial numbers, CPU and GPU details, and disk encryption status. The code could also check the number of keyboard actions within five seconds, computer uptime, whether the screen was locked, and more.\r\n\r\nshared by researcher WildVariable01 on December 26. Anthropic said it wasn't collecting sensitive information like the content of conversations, but the extent of the data collection paired with Anthropic's enterprise focus outraged users.\r\n\r\nwas a test to help catch people who resell access to Claude. Anthropic followed up, confirming the test had ended, removing the code from Claude, and explaining why it had been added.\r\n\r\nAccording to Anthropic, the fraud prevention test was run across fewer than 10 percent of Free, Pro, Max, and Ultra accounts. It wasn't run on Team or Enterprise accounts, and it did not read chats, documents, or anything typed. The company is deleting information collected as part of the test.\r\n\r\nAnthropic said there has been an uptick in account abuse in recent months, with people creating fake accounts in bulk to sell them in regions where Claude is unavailable. The company acknowledged the confusion it caused with the test, and said the code was too broad. It plans to \"find ways to be more transparent\" during future tests.\r\nPreventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.\n\r\nAnthropic detailed the data collected, and said there was similar code in its iOS and Android apps that has also now been disabled, with code to be removed in a future update. It did not give users a way to tell whether their accounts were part of the data collection effort, but data is being removed. Anthropic already turned off the test, but said users should update to the latest version of Claude to remove the inactive code.\r\n\r\nshared an apology on behalf of Anthropic. Anthropic CEO Dario Amodei has not commented on the situation. From Osmani:\r\nI want to say that we're sorry. This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.\r\n\r\nPeople have every right to be upset based on the code they found, and the lack of communication from us. You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data. I don't think that's right and you deserve a better developer experience.\r\n\r\nMany of you have asked how this happened. Humans here decide what we ship and this change shouldn't have gone out the way it did. We're strengthening how we review changes before they ship. We'll still need to test ways to prevent fraud and we'll find ways to be more transparent when we do.\r\n\r\nThe tests are off for everyone.\r\n\r\n\r\nOn the Claude subreddit and other social media networks, Claude users are declaring plans to cancel, discussing refunds, and considering lawsuits.\r\n\r\nusing hidden code to identify Chinese users who might be linked to Chinese AI labs, and at the time, an employee identified it as an \"experiment\" to \"prevent account abuse from unauthorized resellers and protect against distillation.\" After the tracker was discovered, Anthropic removed it.\nTag: Anthropic\nThis article, \"Anthropic Pulls Claude 'Spyware' That Scanned User Devices\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-29T19:23:53.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS,Silicon,App Store",
+    "id": 15682
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Second under-display camera expected for 2028 iPhones",
+    "link": "https://appleinsider.com/articles/26/12/29/second-under-display-camera-expected-for-2028-iphones?utm_source=rss",
+    "content": "Apple wants to do an under-display camera better than the one it used in the iPhone Duo. It could arrive on an iPhone as soon as 2028.\n\n\nThe iPhone Duo is Apple's first with an under-display camera. \nThe iPhone Duo has an under-display FaceTime camera that hides below the surface of the inner folding screen. However, while it impressively keeps the display nice and clean of extra elements, it's not perfect.\nIn a post to Naver, leaker Yeux1122 claims that a second-generation under-display camera system is currently under development. It will fix a number of fundamental issues with the first-gen version, making the new version much better to use.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-29T18:47:57.000Z",
+    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
+    "tags": "iOS",
+    "id": 15698
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Apple TV’s latest canceled shows make sense, except for one",
+    "link": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
+    "content": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception.\nmore…",
+    "pub_date": "2026-12-29T18:39:50.000Z",
+    "creator": "Ryan Christoffel",
+    "tags": "General",
+    "id": 15691
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
+    "link": "https://www.macrumors.com/2026/12/29/new-year-apple-watch-series-12/",
+    "content": "If you're looking to purchase an Apple Watch for any New Year's resolutions, Amazon has you covered today with all-time low prices on the Apple Watch Series 12. Prices start at $299.00 for the 42mm GPS device, down from $399.00, a match of the record low price on this model.\r\n\r\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running.\r\n\r\n$349.00, down from $449.00. Colors on sale at these prices include Black Aluminum, Dark Bronze Aluminum, Light Gold Aluminum, and Space Gray Aluminum.\r\n\r\n\n$100 OFF\nApple Watch Series 12 (42mm GPS) for $299.00\n\n\r\n\n$100 OFF\nApple Watch Series 12 (46mm GPS) for $349.00\n\n\r\n\r\nApple Deals roundup where we recap the best Apple-related bargains of the past week.\r\n\r\n\r\n\r\nDeals Newsletter\n\r\nInterested in hearing more about the best deals you can find this holiday season? Sign up for our Deals Newsletter and we'll keep you updated so you don't miss the biggest deals of the season!\r\n\r\n\r\n\r\n\n\n\n\n\n\r\n\nRelated Roundup: Apple Deals\nThis article, \"Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-29T17:20:00.000Z",
+    "creator": "Mitchel Broussard",
+    "tags": "iOS",
+    "id": 15683
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Apple Working on Better Under-Display Camera for iPhone",
+    "link": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/",
+    "content": "Apple is targeting 2028 or 2029 for its second-generation under-display camera for the iPhone, according to the Korean leaker known as \"yeux1122.\"\r\n\r\n\r\nIn a new post on Naver citing sources in Apple's supply chain, the leaker said Apple is developing new components to allow more light to reach the camera sensor while keeping the area of the screen directly above it as bright as the rest of the display.\r\n\r\nApple is said to be testing ways to integrate the camera's optics with parts of the display and shrink the individual components. The company also aims to improve manufacturing yields and lower production costs. Several South Korean companies are reportedly involved in testing.\r\n\r\niPhone Duo is the first Apple device with an under-display camera. While the FaceTime camera is barely visible beneath the inner display, reviewers criticized the lack of detail in selfies taken with it. The camera is believed to have a resolution of just 4 megapixels, compared to 12 megapixels for the Center Stage camera on the outer display.\r\n\r\n20th-anniversary iPhone would retain a smaller version of the iPhone 18 Pro's Dynamic Island, citing the cost and difficulty of manufacturing displays with an integrated camera.\r\n\r\nthird-generation iPhone Duo, which is expected to deliver a substantial upgrade. According to Bloomberg's Mark Gurman, Apple aims to introduce Face ID, an Action button, a telephoto camera, and a thinner and lighter design by the device's third generation. Apple has already tested under-display Face ID on the outer screen of ‌iPhone Duo‌ 2 prototypes, Gurman said.\r\n\r\nall-screen iPhone with no cutouts for the front-facing camera or ‌Face ID‌ sensors.\r\n\r\nmoved Face ID's infrared camera beneath the display, allowing it to reduce the size of the ‌Dynamic Island‌. Moving the front-facing camera and remaining ‌Face ID‌ components beneath the display would enable Apple to eliminate the cutout entirely.\nRelated Roundup: iPhone Duo\nTag: Naver\nBuyer's Guide: iPhone Duo (Buy Now)\nRelated Forum: iPhone\nThis article, \"Apple Working on Better Under-Display Camera for iPhone\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-29T17:11:15.000Z",
+    "creator": "Hartley Charlton",
+    "tags": "iOS",
+    "id": 15684
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
+    "link": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
+    "content": "I am someone who constantly installs new iOS beta updates, stress-tests my iPhone by charging it at the fastest possible rate, and, admittedly, does not follow the best battery-health practices. Because of this, I notice my iPhone gets warm to the touch from time to time (especially during those Beta updates). This is why I have been gravitating towards chargers with built-in active cooling. The cooling helps protect battery health and provides the best possible environment for sustained fast charging. And now, Kuxiu’s new CL2 takes that idea a step further with 25W MagSafe charging, variable active cooling, a built-in kickstand, and a real-time diagnostic display, all in one package. Here is everything you need to know.\nmore…",
+    "pub_date": "2026-12-29T17:03:22.000Z",
+    "creator": "Fernando Silva",
+    "tags": "iOS",
+    "id": 15692
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
+    "link": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
+    "content": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer.\nmore…",
+    "pub_date": "2026-12-29T16:50:00.000Z",
+    "creator": "Zac Hall",
+    "tags": "Mac,iOS",
+    "id": 15693
+  },
+  {
+    "source_name": "9to5Mac",
     "title": "New Home Screen changes in the works for iPhone, per leak",
     "link": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
     "content": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works.\nmore…",
@@ -173,7 +343,7 @@
     "source_name": "MacRumors",
     "title": "iPhone 18e Rumored to Feature Camera Control",
     "link": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
-    "content": "The iPhone 18e could be the first of Apple's entry-level models to feature the Camera Control button, according to the Chinese leaker known as \"Digital Chat Station.\"\r\n\r\n\r\nIn a new post on Weibo, the leaker said that the iPhone 18e will have a redesigned enclosure and appears to have gained a dedicated camera button. Apple introduced Camera Control with the iPhone 16 lineup in 2024, but omitted it from both the iPhone 16e and iPhone 17e.\r\n\r\niPhone 18 and iPhone 18e dummy models. Viewed from the right, the two devices look identical, each with a second button below the side button. On the back, the iPhone 18e still has a single camera, while the ‌iPhone 18‌ has two.\r\n\r\nDynamic Island will replace the notch.\r\n\r\niPhone 17 last year, allowing its display to reach 120Hz. The ‌iPhone 17e‌'s display tops out at 60Hz.\r\n\r\niPhone Air will gain a second rear camera in the form of a 48-megapixel Ultra Wide camera, along with a 2nm chip and a larger battery.\r\n\r\nspring of 2027.\nTag: Digital Chat Station\nThis article, \"iPhone 18e Rumored to Feature Camera Control\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "content": "The iPhone 18e could be the first of Apple's entry-level models to feature the Camera Control button, according to the Chinese leaker known as \"Digital Chat Station.\"\r\n\r\n\r\nIn a new post on Weibo, the leaker said that the iPhone 18e will have a redesigned enclosure and appears to have gained a dedicated camera button. Apple introduced Camera Control with the iPhone 16 lineup in 2024, but omitted it from both the iPhone 16e and iPhone 17e.\r\n\r\niPhone 18 and iPhone 18e dummy models. Viewed from the right, the two devices look identical, each with a second button below the side button. On the back, the iPhone 18e still has a single camera, while the ‌iPhone 18‌ has two.\r\n\r\nDynamic Island will replace the notch.\r\n\r\niPhone 17 last year, allowing its display to reach 120Hz. The ‌iPhone 17e‌'s display tops out at 60Hz.\r\n\r\niPhone Air will gain a second rear camera in the form of a 48-megapixel Ultra Wide camera, along with a 2nm chip and a larger battery.\r\n\r\nspring of 2027.\nRelated Roundup: iPhone 17e\nTag: Digital Chat Station\nThis article, \"iPhone 18e Rumored to Feature Camera Control\" first appeared on MacRumors.com\nDiscuss this article in our forums",
     "pub_date": "2026-12-29T11:10:53.000Z",
     "creator": "Hartley Charlton",
     "tags": "iOS",
@@ -220,6 +390,16 @@
     "id": 15681
   },
   {
+    "source_name": "Cult of Mac",
+    "title": "ChatGPT now lets you build iPhone apps right from your iPhone",
+    "link": "https://www.cultofmac.com/news/chatgpt-build-iphone-apps-right-from-iphone",
+    "content": "OpenAI’s latest Codex Cloud update lets you build and preview iPhone and iPad apps without ever touching a Mac.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-29T07:04:30.000Z",
+    "creator": "Rajesh Pandey",
+    "tags": "Mac,iOS",
+    "id": 15708
+  },
+  {
     "source_name": "AppleInsider",
     "title": "Save $700 on Apple's Mac Studio, now $1,799 today only",
     "link": "https://appleinsider.com/articles/26/12/29/save-700-on-apples-mac-studio-now-1799-today-only?utm_source=rss",
@@ -243,7 +423,7 @@
     "source_name": "MacRumors",
     "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
     "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
-    "content": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.\r\n\r\n\r\nApple's firmware catalog has a malformed entry for the AirPods Pro 3, causing iPhones to think a new firmware update is continually available. When the ‌AirPods Pro 3‌ are connected to an iPhone, the iPhone checks for firmware updates. Apple's firmware checker is telling the iPhone yes, new firmware is available, so the iPhone downloads the firmware and unpacks it. Once it's unpacked, the file inside is the already-installed 9B47 firmware, so the AirPods reject it. Later, when the iPhone asks again, the process repeats.\r\n\r\nApple Developer Forums:\r\nI erased the iPhone again and restored it to the latest public release, iOS 27.3.1 (24C101), without restoring a backup. The problem came back right away. 23 minutes after the restore finished, the phone downloaded the A3064 catalog, and three seconds later uarpd logged the first \"Asset DENIED due to firmware version\". Within 45 minutes iOS generated a uarpd disk-writes report (1,073 MB in 2,659 seconds). Three hours later there were already 42 copies in uarpd/assets.\r\n\r\n\r\nSome users have seen the firmware problem cause System Data to climb to over 130GB. A user on Reddit said the AirPods used 3.44GB in 11 minutes in one test, and 2.79GB in an hour in another test. Storage space used seems to vary, and for some, the firmware takes up much less space. Some ‌AirPods Pro 3‌ users aren't affected at all.\r\n\r\nWe tested on the iOS 27.4 beta and were able to see the repeated firmware installation attempts and a 300MB decrease in storage space after one reconnect.\r\n\r\n Bluetooth, which will stop the problem from getting worse and could free up storage space. Reconnecting the ‌AirPods Pro 3‌ will cause affected iPhones to start unpacking firmware copies again.\r\n\r\n General > iPhone Storage > System Data.\nRelated Roundup: AirPods Pro 3\nTag: AirPods Pro 3\nBuyer's Guide: AirPods Pro (Caution)\nRelated Forum: AirPods\nThis article, \"Your AirPods Pro 3 Might Be Eating Your iPhone's Storage\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "content": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.\r\n\r\n\r\nApple's firmware catalog has a malformed entry for the AirPods Pro 3, causing iPhones to think a new firmware update is continually available. When the ‌AirPods Pro 3‌ are connected to an iPhone, the iPhone checks for firmware updates. Apple's firmware checker is telling the iPhone yes, new firmware is available, so the iPhone downloads the firmware and unpacks it. Once it's unpacked, the file inside is the already-installed 9B47 firmware, so the AirPods reject it. Later, when the iPhone asks again, the process repeats.\r\n\r\nApple Developer Forums:\r\nI erased the iPhone again and restored it to the latest public release, iOS 27.3.1 (24C101), without restoring a backup. The problem came back right away. 23 minutes after the restore finished, the phone downloaded the A3064 catalog, and three seconds later uarpd logged the first \"Asset DENIED due to firmware version\". Within 45 minutes iOS generated a uarpd disk-writes report (1,073 MB in 2,659 seconds). Three hours later there were already 42 copies in uarpd/assets.\r\n\r\n\r\nSome users have seen the firmware problem cause System Data to climb to over 130GB. A user on Reddit said the AirPods used 3.44GB in 11 minutes in one test, and 2.79GB in an hour in another test. Storage space used seems to vary, and for some, the firmware takes up much less space. Some ‌AirPods Pro 3‌ users aren't affected at all.\r\n\r\nWe tested on the iOS 27.4 beta and were able to see the repeated firmware installation attempts and a 300MB decrease in storage space after one reconnect.\r\n\r\n Bluetooth, which will stop the problem from getting worse and could free up storage space. Reconnecting the ‌AirPods Pro 3‌ will cause affected iPhones to start unpacking firmware copies again.\r\n\r\n General > iPhone Storage > System Data.\nRelated Roundup: AirPods Pro 3\nTag: AirPods Pro 3\nBuyer's Guide: AirPods Pro (Neutral)\nRelated Forum: AirPods\nThis article, \"Your AirPods Pro 3 Might Be Eating Your iPhone's Storage\" first appeared on MacRumors.com\nDiscuss this article in our forums",
     "pub_date": "2026-12-28T21:43:44.000Z",
     "creator": "Juli Clover",
     "tags": "iOS,App Store",
@@ -253,8 +433,8 @@
     "source_name": "MacRumors",
     "title": "How to Return an Apple Christmas Gift Without a Receipt",
     "link": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
-    "content": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back.\r\n\r\n In the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the gift came from Amazon, Best Buy, or another retailer, you'll need to return it there.\r\n\r\nReturns & Refunds page and follow the link under \"Gift Returns.\" Enter the product's serial number or, if you have the order number, enter it along with the UPC from the packaging.\r\n\r\nserial number for AirPods and AirPods Pro on the underside of the charging case lid. On an iPhone or iPad, open Settings, tap General, then tap About.\r\n\r\nApple Gift Card for the refund amount after it receives the item. \r\n\r\nextended holiday return policy, most items ordered from its U.S. online store and received between November 6 and December 25 can be returned through January 8, 2027. The standard 14-day window still applies to iPhones financed through T-Mobile or Verizon and iPads financed through Verizon.\r\n\r\nThis article, \"How to Return an Apple Christmas Gift Without a Receipt\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-28T21:00:12.000Z",
+    "content": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back.\r\n\r\n\r\nIn the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the gift came from Amazon, Best Buy, or another retailer, you'll need to return it there.\r\n\r\nReturns & Refunds page and follow the link under \"Gift Returns.\" Enter the product's serial number or, if you have the order number, enter it along with the UPC from the packaging.\r\n\r\nserial number for AirPods and AirPods Pro on the underside of the charging case lid. On an iPhone or iPad, open Settings, tap General, then tap About.\r\n\r\nApple Gift Card for the refund amount after it receives the item. \r\n\r\nextended holiday return policy, most items ordered from its U.S. online store and received between November 6 and December 25 can be returned through January 8, 2027. The standard 14-day window still applies to iPhones financed through T-Mobile or Verizon and iPads financed through Verizon.\r\n\r\nThis article, \"How to Return an Apple Christmas Gift Without a Receipt\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-28T21:00:00.000Z",
     "creator": "Hartley Charlton",
     "tags": "iOS",
     "id": 15634
@@ -370,6 +550,16 @@
     "id": 15635
   },
   {
+    "source_name": "Cult of Mac",
+    "title": "Keep those Apple boxes. You’ll thank yourself later.",
+    "link": "https://www.cultofmac.com/news/apple-boxes-keep-storage-why",
+    "content": "Don't toss those Apple boxes just yet. The original packaging can come in handy long after you've unboxed your new iPhone or Mac.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-28T18:08:44.000Z",
+    "creator": "Ed Hardy",
+    "tags": "Mac,iOS",
+    "id": 15709
+  },
+  {
     "source_name": "9to5Mac",
     "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
     "link": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
@@ -418,6 +608,26 @@
     "creator": "Marcus Mendes",
     "tags": "App Store",
     "id": 15646
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "Today in Apple history: Stock ‘backdating’ scandal hits Steve Jobs",
+    "link": "https://www.cultofmac.com/apple-history/apple-stock-option-backdating-scandal",
+    "content": "On December 28, 2006, Apple became embroiled in a stock option \"backdating\" scandal, prompting some to suggest Steve Jobs could lose his job.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-28T16:25:53.000Z",
+    "creator": "Luke Dormehl",
+    "tags": "Mac",
+    "id": 15710
+  },
+  {
+    "source_name": "Cult of Mac",
+    "title": "Price cut: Get Microsoft Visual Studio Pro, just $19.97 for life (regularly $499.99)",
+    "link": "https://www.cultofmac.com/deals/microsoft-visual-studio-pro-2026-deal",
+    "content": "Get a full coding environment for building, testing, debugging and collaborating on projects with this Microsoft Visual Studio Pro 2026 deal.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "pub_date": "2026-12-28T15:53:51.000Z",
+    "creator": "Cult of Mac Deals",
+    "tags": "Mac",
+    "id": 15711
   },
   {
     "source_name": "AppleInsider",
@@ -663,7 +873,7 @@
     "source_name": "Cult of Mac",
     "title": "Price cut: Get 20TB of encrypted cloud storage for life",
     "link": "https://www.cultofmac.com/deals/scramble-cloud-20tb-encrypted-cloud-storage-deal",
-    "content": "With end-to-end encryption and zero-knowledge architecture, Scramble Cloud offers a 20TB lifetime cloud storage subscription for $349.95.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "content": "With end-to-end encryption and zero-knowledge architecture, Scramble Cloud offers a 20TB lifetime cloud storage subscription for $315.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
     "pub_date": "2026-12-27T16:53:44.000Z",
     "creator": "Cult of Mac Deals",
     "tags": "Mac,Services",
@@ -2788,215 +2998,5 @@
     "creator": "William Gallagher <wg@williamgallagher.com>",
     "tags": "Services",
     "id": 15392
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Hackers extorting Apple, threaten mass leaks if they aren't paid",
-    "link": "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid?utm_source=rss",
-    "content": "A ransomware gang is claiming to have hacked and stolen Apple's confidential data, including files related to new and unreleased products. They want Apple to pay dearly.\n\n\nServers in a datacenter\nApple is well known for its work to keep users and its systems as secure as possible from bad actors online. However, a ransomware gang claims to have breached its security and stolen some of its internal data.\nSafePay is a prolific ransomware organization that has previously been linked to attacks of Ingram Micro and Deutsche Telekom subsidiary T-Systems. In December, it wants to add Apple to that list.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-22T12:59:16.000Z",
-    "creator": "Malcolm Owen <malcolm@appleinsider.com>",
-    "tags": "Services",
-    "id": 15393
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less",
-    "link": "https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less/",
-    "content": "This was the year when the RAMpocalypse was truly felt by the Apple customer base, with multiple price rises across iPhone, Mac, iPad and even the Apple TV and HomePod lineup saw major price hikes.\nHowever, the launch of AirPods 5 bucked the trend and are one of 2026’s biggest Apple surprises … and holiday sales are making that even more true, AirPods 5 are just $89 on Amazon right now.\nmore…",
-    "pub_date": "2026-12-22T12:59:00.000Z",
-    "creator": "Benjamin Mayo",
-    "tags": "Mac,iOS",
-    "id": 15380
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "iPhone 18 could sport a cheaper look to cut costs",
-    "link": "https://www.cultofmac.com/news/iphone-18-could-sport-cheaper-look-to-cut-costs",
-    "content": "Apple could ditch the iPhone’s signature raised glass camera bump on the iPhone 18 to cut manufacturing costs.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-22T12:55:38.000Z",
-    "creator": "Rajesh Pandey",
-    "tags": "Mac,iOS",
-    "id": 15490
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Apple Pay Adds Installment Plans in the UAE",
-    "link": "https://www.macrumors.com/2026/12/22/apple-pay-adds-installment-plans-in-the-uae/",
-    "content": "Apple today announced that Wio Bank is the first card issuer in the United Arab Emirates to offer installment plans via Apple Pay. Eligible Wio Personal credit cardholders can select \"Pay Later\" at checkout to split a purchase into monthly payments. The option is available online, in apps, and in stores. Wio says it will charge no interest or fees on three- and six-month plans that start by December 31.\nRelated Roundup: Apple Pay\nTags: Apple Pay, UAE\nRelated Forum: Apple Music, Apple Pay/Card, iCloud, Fitness+\nThis article, \"Apple Pay Adds Installment Plans in the UAE\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-22T12:51:38.000Z",
-    "creator": "Hartley Charlton",
-    "tags": "Services",
-    "id": 15365
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
-    "link": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
-    "content": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone.\nTo be clear, this isn’t an emulator, it’s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations … \nmore…",
-    "pub_date": "2026-12-22T12:44:16.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "iOS",
-    "id": 15381
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Terramaster D4-320U review: Space-efficient storage for racks",
-    "link": "https://appleinsider.com/articles/26/12/22/terramaster-d4-320u-review-space-efficient-storage-for-racks?utm_source=rss",
-    "content": "The TerraMaster D4-320U is a cost-effective 1U rackmount drive enclosure. At $299.99, it is very good at its job, but it's not for those used to a typical desktop experience.\n\n\nTerraMaster D4-320U\nGaining more storage for a Mac can take many forms. Sometimes, it can be by using a network-attached storage (NAS) device and accessing it all over a network.\nThen there are external drives that are attached to your Mac directly, be it as a standalone unit or part of a dock. For more extreme storage with multiple drives, you can use a DAS (Direct-attached storage), which gives you the capacity of a NAS but locally to your Mac.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-22T12:40:51.000Z",
-    "creator": "Mike Wuerthele <mike@appleinsider.com>",
-    "tags": "Mac",
-    "id": 15340
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Latest Apple OS patches fixes flaw actively being exploited by hackers",
-    "link": "https://appleinsider.com/articles/26/12/22/latest-apple-os-patches-fixes-flaw-actively-being-exploited-by-hackers?utm_source=rss",
-    "content": "Update your iPhones, iPads, and Macs to the latest OS 27.3.1 now, because they contain fixes for bugs including one that Apple says may have been exploited in an \"extremely sophisticated\" attack.\n\n\nUpdate to the latest iOS 27.3.1 to get important security fixes.\nApple released its updates including iOS 27.3.1 on December 21, 2026. At the same time, the company updated older OSes to patch the same issues.\nAs Apple's updates note state, one of three security patches addresses bug CVE-2026-145459. \"Processing a meticulously crafted SQLite database may lead to arbitrary code execution,\" says the update.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-22T12:21:38.000Z",
-    "creator": "William Gallagher <wg@williamgallagher.com>",
-    "tags": "iOS",
-    "id": 15394
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Apple Tests Reversing the Order of Photos in Your Library",
-    "link": "https://www.macrumors.com/2026/12/22/apple-tests-reversing-photos-order/",
-    "content": "Apple is testing a change to the Photos app that would move your most recent photos and videos from the bottom of your photo library to the top.\r\n\r\n\r\nIn a video posted to X, code researcher \"pdfu\" demonstrated the redesigned Library tab. The layout is apparently controlled by an internal setting in iOS 27.3 called \"enableReversedLibraryTab,\" which is disabled by default.\r\n\r\nThe ‌Photos‌ app already lets you sort individual albums from newest to oldest. In the Library tab, you can sort photos by the date they were taken or the date they were added. Either way, you scroll up to see older photos. With the new layout, you scroll down.\r\n\r\nVideo by @itspdfu on X, December 20, 2026\n\n\r\n\r\nA new row of buttons above the grid lets users switch between \"All Items,\" \"Favorites,\" and \"Edited\" without opening the Sort and Filter menu. Users can swipe across the row to see more filters.\r\n\r\nsecond video shows the redesigned Library in Dark Mode on the iPhone Duo. On the wider inner display, you can also see \"Captured by Me,\" \"Not in an Album,\" and \"Rating\" without having to scroll.\r\n\r\nintroduced in iOS 26 remain in place. Apple previously combined the two in a single scrollable view as part of its controversial redesign of the ‌Photos‌ app in iOS 18.\nTags: pdfu, Photos\nThis article, \"Apple Tests Reversing the Order of Photos in Your Library\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-22T12:18:04.000Z",
-    "creator": "Hartley Charlton",
-    "tags": "iOS,App Store",
-    "id": 15366
-  },
-  {
-    "source_name": "Macworld",
-    "title": "I’m running iOS on my Android phone with a little help from AI",
-    "link": "https://www.macworld.com/article/3319125/im-running-ios-on-my-android-phone-thanks-to-ai-and-now-i-question-everything.html",
-    "content": "Macworld\n\n\n\n\n\nThe concept of running iOS on an Android phone might sound impossible, but AI is changing the way developers port software from one platform to another. That’s the idea behind iDroid, an app that essentially lets you run iOS on Android. I wanted to try it out for myself, so I installed it on my Galaxy S26 Ultra. Surprisingly, it doesn’t require messing with complicated settings. You just open an app, and there it is.\nThat doesn’t mean my Galaxy has turned into a full-fledged iPhone. Android is still running behind it, and iDroid definitely feels like an experiment — there are many limitations, some of which I’ll mention here. Still, seeing iOS running on Android shows that the era of software being limited to a single proprietary hardware platform may be coming to an end.\niDroid runs inside Android, not as a standalone system\nFirst of all, iDroid doesn’t replace Android — it runs just like any other app on your phone. That makes it a lot less intimidating than having to install a custom ROM or root your phone. Want to go back to Android? It’s as simple as closing the app. It’s also not an emulator — instead, it actually translates iOS code to run natively on Android, thanks to AI. This makes performance much better, with the promise of rendering at up to 120 frames per second.\nThe app does require Developer Mode to be enabled so you can bypass some of Android’s limitations related to memory and apps running in the background. Without this, your Android phone might shut down iDroid unexpectedly because it’s using more RAM than it should — after all, we’re talking about a whole operating system running on top of another. Most of the setup is also easy and straightforward; all you need to do is download the iOS 27 firmware for the iPhone 14. The app takes care of the rest.\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nYes, that’s Safari on a Galaxy S26.\n\nFilipe Esposito/Foundry\n\n\n\n\nAfter setting it up, the app takes you straight to the same iOS Home Screen that you’d see on any iPhone running the latest software. It’s actually kind of strange to see this interface on a Galaxy phone. I was able to navigate the interface and open the built-in Apple apps, such as Safari and Notes. Even the Camera app works and lets you switch between lenses on your Android phone. Most of the basic features work just fine, such as bringing up the Lock Screen or changing the wallpaper.\nThere are major limitations, however. You can’t use the App Store or other Apple online services including iCloud and Apple Music, though the iDroid developers say they’re working on compatibility. So, while you can explore the interface and get a sense of iOS, you can’t really use iDroid for everyday use. At least for now.\nA proof of concept with bigger implications\nFor now, iDroid is basically an impressive demo. It shows that AI can break down barriers and bring software from one platform to another, and I have no doubt that, in the near future, we’ll see iOS running on Android with apps from the App Store. It’s certainly a striking result, even if it doesn’t yet give Android users a practical way to switch to iOS just yet.\nI’ve been experimenting with another intriguing software project — getting a newer version of iOS running on my very old iPhone 6 Plus. Apple left this phone stuck on iOS 12, but thanks to AI, I was able to install iOS 15 on it. It works quite differently from iDroid, and while it requires much more effort and know-how, the overall idea here is the same: to push devices beyond the limits imposed by their original software.\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nThanks to AI, we may one day be able to swap handsets and OSes with ease.\n\nFilipe Esposito/Foundry\n\n\n\n\nAI has made experiments like this more feasible, since people can quickly analyze entire operating systems and port them to other hardware. It’s not like these things were impossible before, but they required a lot of manual effort, knowledge, and time. \nFor now, iDroid isn’t a reason to buy an Android phone if you want to switch from an iPhone without giving up iOS. But maybe one day, using iOS on Android won’t mean running an experimental app with limited access to features.",
-    "pub_date": "2026-12-22T12:15:23.000Z",
-    "creator": "Macworld",
-    "tags": "iOS,Rumors,App Store,Services",
-    "id": 15396
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "iPhone 18 camera changes intended to cut costs, says leaker",
-    "link": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
-    "content": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case. We now have a plausible explanation for this …\nmore…",
-    "pub_date": "2026-12-22T12:15:11.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "iOS",
-    "id": 15382
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
-    "link": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
-    "content": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers. That data included not only customer phone numbers, but also records of who contacted whom.\nThat security and privacy failure is set to cost the carrier a total of $371 million, including a $177M settlement for compensation to customers …\nmore…",
-    "pub_date": "2026-12-22T11:57:17.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "General",
-    "id": 15383
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support",
-    "link": "https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support/",
-    "content": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\nIn this episode of Apple @ Work, Rob Calvert from Second Son Consulting joins the show to talk about 23 years of managing Macs for businesses. We talk about how COVID turned a two-hour LA client radius into a national remote workforce overnight, and why an MSP needs multi-tenant device management. \n\n\n\n\n more…",
-    "pub_date": "2026-12-22T11:00:00.000Z",
-    "creator": "Bradley C",
-    "tags": "Mac",
-    "id": 15337
-  },
-  {
-    "source_name": "Macworld",
-    "title": "If Apple is watching us, why should we look the other way?",
-    "link": "https://www.macworld.com/article/3319224/dont-make-watchholes-out-of-us-apple.html",
-    "content": "Macworld\n\n\n\n\n\nWatchOS 27.3 was released last week, and if your Series 12 Apple Watch felt a little lighter than you expected it to after updating, that could be because it was missing a notable feature:\nApple sidelines Siri Recap and Live Rewind from latest watchOS update\nThis comes on the heels of a report by 404 Media that Siri Recap captured the results of random personal conversations in a coffee shop. And on the heels of the office of the New Hampshire state attorney general stating it was looking into the feature for possibly violating privacy laws. And on the heels of a lot of people online reading about Siri Recap and having a squish-faced reaction to it, as if devouring a lemon whole.\nHey, if Apple does ship the feature next year, we can all look forward to seeing our “Siri Rewind Rewind” a year from now, in which the company details our top 10 overheard private conversations. That’ll be fun.\nNot shipping this feature as it was is a smart move by Apple. Of course, a smarter move would have been to make sure you didn’t make a feature that prompted such a backlash in the first place. But if you’ve already made it, announced it, and were just about to ship it, this is the smartest move you have left.\nThe Macalope’s initial reaction to Siri Rewind was very much of the lemon-eating variety. He’s not a big fan of ubiquitous listening in on conversations. There is a very real accessibility benefit to such a feature, and the Macalope does not want to discount that. But the line between providing that benefit and protecting the privacy of others is, apparently, pretty fine.\nIf the rumors are to be believed, if they are to be taken into our hearts and truly accepted as canon, then this probably won’t be the last time Apple faces concern over AI features, since Apple has four new AI products planned.\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nIf you’d like to receive regular news and updates to your inbox, sign up for our newsletters, including The Macalope and Apple Breakfast, David Price’s weekly, bite-sized roundup of all the latest Apple news and rumors.\n\nFoundry\n\n\n\n\nWhat are these Four Horsemen of the Apple AI apocalypse? Two are fairly benign home devices, the HomeView with the screen on a moveable arm and a home security hub. It seems clear that if you’ve put these devices in your house, you can comfortably make your own decisions about what they record and report back on. The other two are more concerning.\nFirst, remember Google Glass? Sure you do. They were so beloved that we came up with a special name for people who wore them! We were adorable. Well, while Glass sucked and no one liked it, surely smart glasses from Apple will be a hit, right?\nAwkward monkey dot gif\nWhile they will undoubtedly be different from Glass, they’re still going to feature both microphones and cameras, which was the main problem. While rumors indicate the other upcoming product, AirPods with cameras, won’t be able to store video and pictures (much like Siri Rewind doesn’t keep transcripts), it will still face some serious scrutiny as well.\nSome may be inclined to say that a constant state of being recorded is just going to be the norm soon and we should all get used to it.\nHard pass.\nThe thing is, we simply don’t have to. First of all, as the New Hampshire attorney general can tell you, there are already laws on the books in many states that make recording people without their consent illegal. (Apple at first believed it was skirting these laws by buffering conversations to the secure enclave; now it doesn’t seem so sure.) Second of all, you can just ban things! Chlorofluorocarbons used to be depleting the ozone layer. Now they’re not. People used to smoke everywhere. Now they don’t.\nYou can stop people from doing bad things. It can be hard to believe sometimes these days, but it’s true.\nApple, famous for being one of the few tech companies that truly seems to care about privacy (whether it’s just a good marketing feature or really a value the company holds), might want to be careful about muddying its message by drawing a line for privacy solely around its customers. Because, guess what, its customers go to coffee shops where its other customers are. “Privacy for me but not for thee” is a concept that breaks down pretty quickly upon application.",
-    "pub_date": "2026-12-22T10:30:25.000Z",
-    "creator": "Macworld",
-    "tags": "iOS,Rumors",
-    "id": 15343
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Arc Browser for Mac and Windows Shuts Down Today",
-    "link": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
-    "content": "The Browser Company is shutting down its Arc web browser for Mac and Windows today to focus on its AI-powered successor, Dia. The company says it will deactivate all Arc accounts today and delete the associated personal data within 30 days. Arc Search for iPhone will continue to work, although it lost tab syncing and AI features last month.\nThis article, \"Arc Browser for Mac and Windows Shuts Down Today\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-22T09:00:08.000Z",
-    "creator": "Hartley Charlton",
-    "tags": "Mac,iOS",
-    "id": 15335
-  },
-  {
-    "source_name": "Macworld",
-    "title": "See how ChatGPT, Claude, and Gemini answer the same prompt for a one-time $54.97",
-    "link": "https://www.macworld.com/article/3314318/see-how-chatgpt-claude-and-gemini-answer-the-same-prompt-for-a-one-time-54-97.html",
-    "content": "Macworld\n\n\n\n\n\nTL;DR: Compare answers from ChatGPT, Claude, Gemini, and more with a ChatPlayground AI Unlimited Plan lifetime subscription for $54.97 (reg. $619).\nAsk two AI chatbots the same question, and you’ll often get two different answers. Figuring out which one is right means pasting your prompt into each tab, one after another. A simpler option is ChatPlayground AI, a browser app that sends one prompt to more than 20 models at once. Its Unlimited Plan is $54.97 (reg. $619) for a lifetime subscription.\nType a prompt once, and each model’s reply shows up side by side in the same window. Models include ChatGPT, Claude, Gemini, DeepSeek, Grok, and Perplexity. After a few days, you’ll know which one you trust with code and which one you’d rather use for writing.\nYou can also upload PDFs and images and ask questions about what’s in them. Other tools let you generate AI images, sharpen a rough request with prompt engineering features, and return to saved chats for longer projects.\nWith the Unlimited Plan, you get unlimited messages each month under a fair use policy, plus priority access to new features and models. ChatPlayground works in the latest Chrome, Edge, or Firefox, so any Mac with one of those browsers can use it. Internet search isn’t included, and the lineup of models changes over time.\nStop asking the same question in five different tabs.\nA lifetime ChatPlayground AI Unlimited Plan costs $54.97 (reg. $619).\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nChatPlayground AI: Lifetime Subscription (Unlimited Plan)See Deal\nStackSocial prices subject to change.",
-    "pub_date": "2026-12-22T08:00:57.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,App Store,Services",
-    "id": 15344
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "How to hide the Mac menu bar icon Apple won't let you turn off",
-    "link": "https://appleinsider.com/articles/26/12/22/how-to-hide-the-mac-menu-bar-icon-apple-wont-let-you-turn-off?utm_source=rss",
-    "content": "You can hide the persistent privacy indicator in macOS 27.3 for apps you trust and keep it for unfamiliar ones. Here's how to get it done without sacrificing a useful security warning.\n\nDisbar app\nApple added the privacy indicator in macOS 27.3 to let people know when an app uses System & App Protection Override. Depending on the permissions you grant, an app can control other apps, read your data and record every keystroke.\nYou might recognize the permission by its former name, Accessibility. Apple still uses that name for apps that provide assistive technologies, while utilities such as window managers fall under the new setting.\nIf you use a keyboard shortcut to arrange windows on your Mac, you probably have a pretty good idea why your window manager needs to control other apps. Seeing the indicator every time you look at the clock doesn't tell you much you didn't already know.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-22T03:53:51.000Z",
-    "creator": "Andrew Orr <andreworr@appleinsider.com>",
-    "tags": "Mac,App Store",
-    "id": 15339
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "New concept video offers fresh look at next-gen AirPods Pro",
-    "link": "https://www.cultofmac.com/news/airpods-pro-4-concept-video",
-    "content": "The latest video from Jon Prosser shows how Apple's next-generation AirPods Pro earbuds with cameras might work.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-22T01:26:07.000Z",
-    "creator": "Lewis Wallace",
-    "tags": "Mac,Rumors",
-    "id": 15345
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
-    "link": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
-    "content": "Meta today launched the Muse Network, which allows your Muse AI assistant to talk to the Muse AI assistant of another person, taking over back-and-forth planning tasks like finding out when two people are free for dinner.\r\n\r\n\r\nWhen you connect with someone, your Muse can work with their Muse to handle the back-and-forth logistics that used to fall to you. Want dinner with Dalia next week? Your Muse asks Dalia's which evenings are free, checks your calendar, and comes back to both of you with options. Dalia's Muse never needs to see your calendar. \"Thursday works\" is all it needs to lock in a plan.\n\r\nTo cut down on security risks, Muses talk to each other over an encrypted channel from one person's virtual machine to another (every Muse has its own virtual machine, which is how it's able to do things like browse the web). Meta says its system vouches for who is on each end and can refuse a connection, but it isn't transporting a message or holding a key that could let it read one.\r\n\r\nprivacy and security explainer, probably because letting an AI agent with access to your personal data interface with another person's agent has inherent risks.\r\n\r\nTwo people have to agree to have their Muses work together, but then they can collaborate on what either person asks based on sharing rules. Sharing rules are established for each connection, but by default, Muses can coordinate shared plans. They will ask for permission before sharing other private information. Both participants can follow the conversations between agents in real time.\r\n\r\nInvitations to connect with another person's Muse have to come from a Facebook friend or a mutual Instagram follow, preventing strangers from asking to access a user's Muse.\r\n\r\nTag: Meta\nThis article, \"Your Meta Muse Can Now Make Plans With Your Friend's Muse\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-22T00:43:15.000Z",
-    "creator": "Juli Clover",
-    "tags": "General",
-    "id": 15336
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
-    "link": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
-    "content": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details.\nmore…",
-    "pub_date": "2026-12-21T23:27:55.000Z",
-    "creator": "Marcus Mendes",
-    "tags": "General",
-    "id": 15338
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "This hidden Safari setting is a must for anyone who uses profiles",
-    "link": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles/",
-    "content": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works.\nmore…",
-    "pub_date": "2026-12-21T22:08:13.000Z",
-    "creator": "Marcus Mendes",
-    "tags": "General",
-    "id": 15297
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Nvidia CEO Jensen Huang apologizes again & promises oversight, again",
-    "link": "https://appleinsider.com/articles/26/12/21/nvidia-ceo-jensen-huang-apologizes-again-promises-oversight-again?utm_source=rss",
-    "content": "After a disastrous appearance in front of Congress and one of the biggest stock slides in history, Nvidia's CEO promises to follow through on more executive oversight even as more affairs come to light.\n\n\nNvidia CEO Jensen Huang\nIt has been a rollercoaster month for tech markets thanks to multiple affairs, alleged chip smuggling, and spies that have come to light around Nvidia CEO Jensen Huang. He stepped down in shame only to be reinstated after direct intervention from US President Trump.\nAccording to a report from The New York Times, Huang has sent out a memo apologizing and restating his goals for more oversight. Nvidia has been under incredible scrutiny as the trustworthiness of the CEO continues to be eradicated with each new revelation.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-21T21:57:45.000Z",
-    "creator": "Wesley Hilliard <wes@appleinsider.com>",
-    "tags": "General",
-    "id": 15316
   }
 ]
