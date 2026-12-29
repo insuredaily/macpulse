@@ -1,5 +1,195 @@
 [
   {
+    "source_name": "9to5Mac",
+    "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+    "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+    "content": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply.\nmore…",
+    "pub_date": "2026-12-28T22:15:19.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 15636
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+    "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+    "content": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.\r\n\r\n\r\nApple's firmware catalog has a malformed entry for the AirPods Pro 3, causing iPhones to think a new firmware update is continually available. When the ‌AirPods Pro 3‌ are connected to an iPhone, the iPhone checks for firmware updates. Apple's firmware checker is telling the iPhone yes, new firmware is available, so the iPhone downloads the firmware and unpacks it. Once it's unpacked, the file inside is the already-installed 9B47 firmware, so the AirPods reject it. Later, when the iPhone asks again, the process repeats.\r\n\r\nApple Developer Forums:\r\nI erased the iPhone again and restored it to the latest public release, iOS 27.3.1 (24C101), without restoring a backup. The problem came back right away. 23 minutes after the restore finished, the phone downloaded the A3064 catalog, and three seconds later uarpd logged the first \"Asset DENIED due to firmware version\". Within 45 minutes iOS generated a uarpd disk-writes report (1,073 MB in 2,659 seconds). Three hours later there were already 42 copies in uarpd/assets.\r\n\r\n\r\nSome users have seen the firmware problem cause System Data to climb to over 130GB. A user on Reddit said the AirPods used 3.44GB in 11 minutes in one test, and 2.79GB in an hour in another test. Storage space used seems to vary, and for some, the firmware takes up much less space. Some ‌AirPods Pro 3‌ users aren't affected at all.\r\n\r\nWe tested on the iOS 27.4 beta and were able to see the repeated firmware installation attempts and a 300MB decrease in storage space after one reconnect.\r\n\r\n Bluetooth, which will stop the problem from getting worse and could free up storage space. Reconnecting the ‌AirPods Pro 3‌ will cause affected iPhones to start unpacking firmware copies again.\r\n\r\n General > iPhone Storage > System Data.\nRelated Roundup: AirPods Pro 3\nTag: AirPods Pro 3\nBuyer's Guide: AirPods Pro (Caution)\nRelated Forum: AirPods\nThis article, \"Your AirPods Pro 3 Might Be Eating Your iPhone's Storage\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-28T21:43:44.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS,App Store",
+    "id": 15633
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "How to Return an Apple Christmas Gift Without a Receipt",
+    "link": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
+    "content": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back.\r\n\r\n In the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the gift came from Amazon, Best Buy, or another retailer, you'll need to return it there.\r\n\r\nReturns & Refunds page and follow the link under \"Gift Returns.\" Enter the product's serial number or, if you have the order number, enter it along with the UPC from the packaging.\r\n\r\nserial number for AirPods and AirPods Pro on the underside of the charging case lid. On an iPhone or iPad, open Settings, tap General, then tap About.\r\n\r\nApple Gift Card for the refund amount after it receives the item. \r\n\r\nextended holiday return policy, most items ordered from its U.S. online store and received between November 6 and December 25 can be returned through January 8, 2027. The standard 14-day window still applies to iPhones financed through T-Mobile or Verizon and iPads financed through Verizon.\r\n\r\nThis article, \"How to Return an Apple Christmas Gift Without a Receipt\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-28T21:00:12.000Z",
+    "creator": "Hartley Charlton",
+    "tags": "iOS",
+    "id": 15634
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+    "link": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
+    "content": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up.\nmore…",
+    "pub_date": "2026-12-28T20:50:38.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "Mac",
+    "id": 15637
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Potential Apple RAM supplier in China removed from US ban list",
+    "link": "https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list?utm_source=rss",
+    "content": "The US government has pulled CXMT from its ban list of Chinese military-involved companies, but its status remains murky and Apple likely won't risk sales to the US government.\n\n\nProducts will only get more expensive as the RAM shortage continues\nCXMT is a RAM producer in China that could help Apple in its pursuit for cheaper consumer-focused memory chips. The problem is it was on a government ban list and also rejected Apple's bid for a discount.\nAn update to the Federal Register posted Monday shows that the US Department of Defense has removed CXMT from the list of designated Chinese military companies. You'd think that this might be good news for Apple, but it's much more complicated than that.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-28T19:39:24.000Z",
+    "creator": "Wesley Hilliard <wes@appleinsider.com>",
+    "tags": "General",
+    "id": 15647
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Five apps William Gallagher uses every day",
+    "link": "https://appleinsider.com/articles/26/12/28/five-apps-william-gallagher-uses-every-day?utm_source=rss",
+    "content": "Right now, my Mac Studio has 312 apps on it and my iPhone has 97 but that's not why it's been hard to pick five. What's been hard is that these are the apps I use so often that I practically forget they're apps.\n\n\nFantastical is even more a daily app since it was updated for the iPhone Duo.\nI just automatically turn to them when I need to do certain things. So it took some thinking to determine what apps I actually use every day, and it turned out to be not very many more than five.\nAnd then it turned out to be quite easy to specify the top ones. Even if some of my choices might vary slightly day to day.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-28T19:36:46.000Z",
+    "creator": "William Gallagher <wg@williamgallagher.com>",
+    "tags": "Mac,iOS,App Store",
+    "id": 15648
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Apple wins document order against OpenAI, but must narrow its searches",
+    "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+    "content": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsuit, but has also ordered Apple to narrow its proposed search terms. Here are the details.\nmore…",
+    "pub_date": "2026-12-28T19:29:00.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "General",
+    "id": 15638
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
+    "link": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
+    "content": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the boxes I want with up to 8 bills of cash and up to 9 cards.\nmore…",
+    "pub_date": "2026-12-28T19:13:00.000Z",
+    "creator": "Bradley C",
+    "tags": "General",
+    "id": 15639
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Using my Mac to research family history",
+    "link": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
+    "content": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just a name and a hometown. Try it with ChatGPT, Claude, or whichever AI tool you prefer.\nI’d only gotten as far back as my great-grandparents in MacFamilyTree when I asked Codex to pick up where I’d left off.\nmore…",
+    "pub_date": "2026-12-28T18:55:51.000Z",
+    "creator": "Zac Hall",
+    "tags": "Mac",
+    "id": 15640
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+    "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+    "content": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac.\nmore…",
+    "pub_date": "2026-12-28T18:52:22.000Z",
+    "creator": "Zac Hall",
+    "tags": "Mac,iOS,App Store",
+    "id": 15641
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "Viral video shows police officer striking and tasing man inside Apple Store",
+    "link": "https://appleinsider.com/articles/26/12/28/viral-video-shows-police-officer-striking-and-tasing-man-inside-apple-store?utm_source=rss",
+    "content": "A video showing a violent altercation between a police officer and a man inside an Atlanta Apple Store has spread rapidly online, illustrating how footage of a confrontation can reach millions before its full context is known.\n\n\nApple Lenox Square | image credit: Apple\nA video circulating online appears to show an encounter between an Atlanta police officer and a man inside Apple's Lenox Square store. The footage has spread widely, but it does not establish what happened before the recording began.\nThe video was posted to Instagram by account @civ.ej on December 26. The video was allegedly recorded by Instagram account @zay.p_, who said they posted it to their stories and gave @civ.ej permission to share it\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-28T18:43:50.000Z",
+    "creator": "Lou Hartle <news@appleinsider.com>",
+    "tags": "General",
+    "id": 15649
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+    "link": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+    "content": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details.\nmore…",
+    "pub_date": "2026-12-28T18:29:12.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "iOS",
+    "id": 15642
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "iPhone Home Screen editing could get a revamp in iOS 27",
+    "link": "https://appleinsider.com/articles/26/12/28/iphone-home-screen-editing-could-get-a-revamp-in-ios-27?utm_source=rss",
+    "content": "Unreleased features discovered in iOS 27 code show that Apple has been working on an improved Home Screen editing experience that includes a new floating menu and undo button.\n\n\nApple could introduce new Home Screen editing tools in a future release of iOS 27\nCode sleuth pdfu continues to share unreleased and unfinished features that Apple is testing for iOS 27. Previously, they've shared App Store Live Activities, changes to Apple Photos organization, and a new Apple Fitness feature for sharing.\nThe latest discovery from pdfu includes 10 changes to iPhone Home Screen editing. It's not a complete rethinking of the feature, but a refinement that surfaces more controls to the user.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-28T18:28:01.000Z",
+    "creator": "Wesley Hilliard <wes@appleinsider.com>",
+    "tags": "iOS,App Store",
+    "id": 15650
+  },
+  {
+    "source_name": "MacRumors",
+    "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+    "link": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/",
+    "content": "Apple tested multiple changes for the Home Screen prior to launching iOS 27, but never released them, according to leaker pdfu. Signs of the features are tucked away in iOS 27 and were added in the first ‌iOS 27‌ beta.\r\n\r\n\r\nSome of the biggest changes included a floating toolbar when rearranging the ‌Home Screen‌ and a toggle to keep apps from moving around when repositioning app icons. Pdfu has a list of the features, along with a demo video.\r\n\r\n\niOS 27 is hiding massive upgrades to Home Screen editing.\r\n\r\nHere are 10 changes Apple tested in early betas but never released:\r\n1. A floating toolbar in Edit mode. It can collapse to a side edge.\r\n\r\n2. A Reflow toggle in the toolbar. When off, Home Screen items don't move to fill the space left by an app you drag away.\r\n\r\n3. An Undo option in the toolbar.\r\n\r\n4. Nearby icons lean out of the way before they move.\r\n\r\n5. You can select multiple apps in two ways:\r\n•  Today, you can start tapping more apps after dragging an app. In the new design, pulsing white outlines show which apps you can add.\r\n•  New: Use the Select option in the floating toolbar.\r\n\r\n6. The Home Screen can rearrange to show where multiple apps will land on the grid as you drag them.\r\n\r\n7. When you move an app, you see a hint of the app's new position on the Home Screen grid. Apple tested two designs:\r\n•  Placeholder icon outlines.\r\n•  Real app icons at 30% opacity.\r\n\r\n8. A plus button in an empty grid spot opens an app picker. You can select one or more apps to add. Adding apps already on the Home Screen moves them from the other page instead.\r\n\r\n9. Tapping and holding an app in Edit mode shows new options: Replace App, Insert App Before or After, Add to Folder and Move to Page.\r\n\r\n— pdfu (@itspdfu) December 28, 2026\n\r\n\n\r\n \t\nToolbar - A floating toolbar in Edit mode could be moved anywhere on the iPhone's display to get it out of the way. It included options for creating folders and pages, along with an undo button to reverse changes. The iPad has undo and redo buttons, but the feature didn't make it to the iPhone.\n\r\n \t\nIcons - The floating toolbar also had a toggle for Reflow, the feature that causes app icons to move around when you want to relocate an icon. With Reflow off, moving an app kept other icons in place, leaving an empty space.\n\r\n \t\nSelecting and moving apps - For moving multiple app icons into a folder or another page, a dedicated select button let apps be picked with a tap. Currently, selecting apps is a less obvious gesture where you drag an app icon while tapping on others. Apple also had different interfaces for showing where multiple app icons would land when moved, and an option to long press on an app icon to add apps before or after, or to replace an app on the ‌Home Screen‌ with another.\n\r\n \t\nAdding apps to Home Screen - A plus button in an empty grid spot allowed for adding apps to the ‌Home Screen‌ from a list.\n\r\n \t\nEdit menu - There were new options in the ‌Home Screen‌ edit menu, including Add App, Add Folder, and Add Page. The current version is limited to Add Widget, Customize, Edit Wallpaper, and Edit Pages.\n\r\n\r\nRelated Roundups: iOS 27, iPadOS 27\nTag: Home Screen\nRelated Forum: iOS 27\nThis article, \"The iOS 27 Home Screen Upgrades You Didn't Get\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-28T18:26:01.000Z",
+    "creator": "Juli Clover",
+    "tags": "iOS,App Store",
+    "id": 15635
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+    "link": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
+    "content": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites.\nmore…",
+    "pub_date": "2026-12-28T18:02:00.000Z",
+    "creator": "Chance Miller",
+    "tags": "iOS",
+    "id": 15643
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Got a new Mac? Here are five apps I can’t live without",
+    "link": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
+    "content": "Whether you just got your first Mac or upgraded to a brand-new machine, it’s always helpful to get started on the right set of tools. Here are the very first apps I usually install as soon as I get a new Mac.\nmore…",
+    "pub_date": "2026-12-28T17:30:10.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "Mac",
+    "id": 15644
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "HomeView is still hard to find, but you might not have to wait until February",
+    "link": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/",
+    "content": "More than six weeks after HomeView went on sale, Apple is still quoting February delivery for all four colors of its $299 smart display. You may have better luck with Amazon for now.\nmore…",
+    "pub_date": "2026-12-28T16:55:14.000Z",
+    "creator": "Zac Hall",
+    "tags": "General",
+    "id": 15645
+  },
+  {
+    "source_name": "AppleInsider",
+    "title": "New Ikea controller, Hue skylight is coming, and best devices of 2026 on Smart Home Insider",
+    "link": "https://appleinsider.com/articles/26/12/28/new-ikea-controller-hue-skylight-is-coming-and-best-devices-of-2026-on-smart-home-insider?utm_source=rss",
+    "content": "On the last episode of the Smart Home Insider podcast of 2026, we hit a few last-minute news items before rounding up the best devices of the year.\n\n\nSmart Home Insider Podcast\nWith CES just around the corner, there wasn't much in the way of news, but we had a couple items to touch on.\nIn June of 2026, the Philips Skylight launched, which was a wired ceiling light that simulated the sky. Unfortunately, it wasn't a smart light and didn't work with the Philips Hue system.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
+    "pub_date": "2026-12-28T16:51:24.000Z",
+    "creator": "Andrew O'Hara <andrew@appleinsider.com>",
+    "tags": "General",
+    "id": 15651
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+    "link": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+    "content": "Judge Thomas Hixson has decided to review 50 documents that Epic says Apple improperly withheld as part of the ongoing proceedings over its proposed App Store commissions. Here are the details.\nmore…",
+    "pub_date": "2026-12-28T16:39:26.000Z",
+    "creator": "Marcus Mendes",
+    "tags": "App Store",
+    "id": 15646
+  },
+  {
     "source_name": "AppleInsider",
     "title": "Everything rumored about the 20th anniversary iPhone 20",
     "link": "https://appleinsider.com/articles/26/12/28/everything-rumored-about-the-20th-anniversary-iphone-20?utm_source=rss",
@@ -23,7 +213,7 @@
     "source_name": "9to5Mac",
     "title": "My favorite tips and tricks for new AirPods users",
     "link": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5/",
-    "content": "AirPods Pro 2 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the last couple of weeks.\nHere are a few of my top tips and tricks for new AirPods Pro and AirPods 5 users.\nmore…",
+    "content": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the last couple of weeks.\nHere are a few of my top tips and tricks for new AirPods Pro and AirPods 5 users.\nmore…",
     "pub_date": "2026-12-28T15:08:03.000Z",
     "creator": "Chance Miller",
     "tags": "General",
@@ -2808,195 +2998,5 @@
     "creator": "Juli Clover",
     "tags": "iOS,Services",
     "id": 15294
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Save $180 on Apple's 11-inch M4 iPad Air with an exclusive $569 deal",
-    "link": "https://appleinsider.com/articles/26/12/17/save-180-on-apples-11-inch-m4-ipad-air-with-an-exclusive-569-deal?utm_source=rss",
-    "content": "B&H just knocked the 11-inch M4 iPad Air down to $569, undercutting Amazon by $30.\n\nM4 iPad Air\nUpdate: The offer has been extended to Dec. 23.\nThe exclusive $180 discount applies to the 128GB Wi-Fi model in Space Gray, which Apple sells for $749. It's also $30 cheaper than the lowest price Amazon currently offers on the same configuration in Blue or Purple.\nBuy M4 iPad Air for $569\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-21T18:35:04.000Z",
-    "creator": "Appleinsider Staff <news@appleinsider.com>",
-    "tags": "iOS,Silicon",
-    "id": 15128
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Proton built a translator around privacy, but Apple still has one big advantage",
-    "link": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
-    "content": "Proton just launched Proton Translate, a free, privacy-focused alternative to Apple’s Translate app with support for 75 languages. That’s nearly four times as many as Apple’s app supports.\nWhen it comes to privacy, however, Apple has an advantage.\nmore…",
-    "pub_date": "2026-12-21T18:03:05.000Z",
-    "creator": "Zac Hall",
-    "tags": "App Store",
-    "id": 15309
-  },
-  {
-    "source_name": "Macworld",
-    "title": "This 100W Anker charger can fast-charge your MacBook and iPhone for less than $50",
-    "link": "https://www.macworld.com/article/3318986/this-100w-anker-charger-can-fast-charge-your-macbook-and-iphone-for-less-than-50.html",
-    "content": "Macworld\n\n\n\n\n\n\t\t\nAnker 100W Charger\nView Deal\nHaving a charger that can handle your MacBook, iPhone, and whatever other device requires a quick charge is going to help cut down on clutter. Usually available for $70, this triple-port Anker charger is only $46 right now, an impressive 34 percent discount, matching the best prices we’ve ever seen.\nThis 100W charger is more than powerful enough to charge your MacBook and your smartphone in one go. The USB-C ports can each deliver 100W on their own, while the USB-A caps at 33W. When all ports are in use, the top USB-C can deliver 80W, the second one caps at 12W, and the USB-A port drops down to 7.5W. Either way, everything is getting charged. Oh, and you can see exactly how much power is poured into every port by checking the smart display. Cool, right?\nThis Anker charger is compact enough to toss in a bag. At 2.72 x 2.17 x 1.34 inches with a foldable plug, it easily fits into a backpack or coat pocket. What’s really cool is that it also comes with a 5-foot USB-C to USB-C cable, so you don’t even have to dig around for one unless you’re charging multiple devices simultaneously.\nSo whether you’re getting one for yourself or a gift for someone else, this 100W Anker USB-C charger for $46 is a great buy. And if you order soon enough, it’ll arrive before Christmas.",
-    "pub_date": "2026-12-21T17:34:06.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,iOS",
-    "id": 15332
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Apple's MLX and RDMA explained: Cluster Macs for large AI models",
-    "link": "https://appleinsider.com/articles/26/12/21/apples-mlx-and-rdma-explained-cluster-macs-for-large-ai-models?utm_source=rss",
-    "content": "Clustered Macs are a great way to run large language models locally. Here's what you need to know about Apple's RDMA and MLX to use multiple Macs in parallel for AI tasking.\n\n\nYou can connect multiple Macs together for a powerful local AI cluster. \nApple users will be familiar with its attempts to bring AI processing as local to the user as possible. Rather than relying too much on cloud-based AI services, things like the Neural Engine and Neural Accelerators in Apple's GPU cores makes its iPhones and Macs really good for AI.\nThat said, a single Mac is probably not going to do as well as an online provider like OpenAI or Anthropic when it comes to using massive models. AI firms have the vast infrastructure available to easily handle models that can be hundreds of gigabytes in size in memory, without too much trouble.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-21T17:19:24.000Z",
-    "creator": "Mike Wuerthele  and Malcolm Owen <tips@appleinsider.com>",
-    "tags": "Mac,Silicon",
-    "id": 15322
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Apple is rethinking how the Photos app organizes your pictures",
-    "link": "https://appleinsider.com/articles/26/12/21/apple-is-rethinking-how-the-photos-app-organizes-your-pictures?utm_source=rss",
-    "content": "Apple's Photos app could be getting a major Library navigation overhaul, with a new approach to sorting and filtering pictures.\n\n\nImage credit: pdfu via X\nThe details come from pdfu on X, who shared screenshots of the redesigned interface alongside a reference to an associated iOS setting. The setting is called enableReversedLibraryTab and is disabled in iOS 27.3.\n\n\nApple is testing a Photos Library redesign.\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-21T16:57:37.000Z",
-    "creator": "Amber Neely <amber@appleinsider.com>",
-    "tags": "iOS,App Store",
-    "id": 15323
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Google releases Antigravity app on Android and iPhone",
-    "link": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
-    "content": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS.\nmore…",
-    "pub_date": "2026-12-21T16:53:06.000Z",
-    "creator": "9to5Google",
-    "tags": "iOS,App Store",
-    "id": 15310
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Today in Apple history: Marathon is Mac’s answer to Doom",
-    "link": "https://www.cultofmac.com/apple-history/marathon-game-on-mac",
-    "content": "On December 21, 1994, Mac gamers got their hands on \"Marathon,\" an innovative sci-fi game that quickly became a fan favorite.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-21T16:42:32.000Z",
-    "creator": "Luke Dormehl",
-    "tags": "Mac",
-    "id": 15348
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Price cut: Tired of monthly bills? This 1TB lifetime cloud storage deal ends them.",
-    "link": "https://www.cultofmac.com/deals/koofr-cloud-storage-1tb-lifetime",
-    "content": "Koofr lifetime cloud storage plan gives you 1TB of space, accessible from any device. Pay just $129.99 for the cheapest cloud storage around.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-21T16:42:28.000Z",
-    "creator": "Cult of Mac Deals",
-    "tags": "Mac,Services",
-    "id": 15349
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Shrinking season 4 is coming: Here’s everything we know so far",
-    "link": "https://9to5mac.com/2026/12/21/shrinking-season-4-is-coming-heres-everything-we-know-so-far/",
-    "content": "Apple TV’s hit comedy Shrinking is coming back soon for season 4. Here’s everything we know so far about Shrinking’s return.\nmore…",
-    "pub_date": "2026-12-21T16:41:59.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "General",
-    "id": 15311
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "One week with the Apple Home Collection on Smart Home Insider",
-    "link": "https://appleinsider.com/articles/26/12/21/one-week-with-the-apple-home-collection-on-smart-home-insider?utm_source=rss",
-    "content": "On this week's episode of the Smart Home Insider podcast, Jen Tuohy joins to discuss the launch of the Apple Home Collection of accessories.\n\n\nThe current available lineup of the Apple Home Collection from Apple and LG\nIn our second-to-last episode of 2026, Jen Tuohy from The Verge joins once again. Before getting into the new Apple accessories, there were a few news items to break down.\nKicking things off, Matic has pushed another update to its robotic vacuums. They have a new Tiptoe mode that slows down the bot to make it quieter, better for overnight cleaning.\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-21T16:29:39.000Z",
-    "creator": "Andrew O'Hara <andrew@appleinsider.com>",
-    "tags": "General",
-    "id": 15324
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Anti-BBC Christmas song reinstated on Apple Music",
-    "link": "https://appleinsider.com/articles/26/12/21/anti-bbc-christmas-song-reinstated-on-apple-music?utm_source=rss",
-    "content": "A song protesting against how the BBC is funded by a licence fee was briefly removed from Apple Music but has now been reinstated.\n\n\nThe anti-BBC song is back on Apple Music - image credit: Apple.\nThe way that the BBC is paid for is regularly a controversial subject in the UK, but especially now that the government is proposing a radical overhaul. At the same time, \"Touched by the BBC,\" a song decrying the whole idea was seeing some chart success before Apple seemingly banned it.\n\n\nIn the early hours of this morning, Apple removed \"Touched by the BBC\" from the iTunes Store and wiped it from the iTunes chart, right in the middle of Christmas chart week. There was no warning and no explanation.\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-21T16:28:46.000Z",
-    "creator": "William Gallagher <wg@williamgallagher.com>",
-    "tags": "Services",
-    "id": 15325
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Deals: M5 Pro MacBook Pro $500 off, MacBook Air $999, MacBook Neo $629, more",
-    "link": "https://9to5mac.com/2026/12/21/deals-m5-pro-macbook-pro-air-neo-airpods/",
-    "content": "While you can still land AirPods Pro 3 at the brilliant $100 off and there are even some AirPods Max 2 models at $150 off, today we are focused on some deep Apple deals still shipping in time for Christmas Day. Amazon has the most affordable M5 MacBook Air at $300 off (matching Black Friday and some additional colors are live again), as well as the lowest price ever for any PROLED XDR MacBook Pro. Those deals join MacBook Neo back at the $629 holiday price and this 2TB M5 Pro MacBook Pro at $500 off. You’ll also find some charger deals and more waiting below. \nmore…",
-    "pub_date": "2026-12-21T16:27:42.000Z",
-    "creator": "Justin Kahn",
-    "tags": "Mac,Silicon",
-    "id": 15312
-  },
-  {
-    "source_name": "Cult of Mac",
-    "title": "Don’t miss the deadline for your share of the $250 million Siri AI settlement [Missed it!]",
-    "link": "https://www.cultofmac.com/news/apple-siri-ai-settlement-deadline",
-    "content": "Today is the last day for eligible iPhone owners to claim a share of Apple's $250 million Siri settlement.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
-    "pub_date": "2026-12-21T16:25:57.000Z",
-    "creator": "Ed Hardy",
-    "tags": "Mac,iOS",
-    "id": 15350
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "iPhone 18 rumored to get cheaper glass back to cut costs",
-    "link": "https://appleinsider.com/articles/26/12/21/iphone-18-rumored-to-get-cheaper-glass-back-to-cut-costs?utm_source=rss",
-    "content": "Continuing the leaks about the iPhone 18 and iPhone 18e using substantially the same manufacturing processes, a new report says Apple is removing one more difference between the two.\n\n\nThe current iPhone 17 and iPhone 17e\nFollowing the purported leaks of dummy units of the iPhone 18 and iPhone 18e, a new leak on Chinese social media site Weibo has offered one more detail. Fixed Focus Digital says that the iPhone 18 will lose the sculpted glass back panel that was present on the iPhone 17.\nInstead, it will be replaced by a thin glass panel shaped by cold carving. The difference is that sculpted glass is shaped when hot, while cold carving grinds and drills the glass into shape.\n\n Rumor Score: 🤯 Likely \n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-21T16:14:48.000Z",
-    "creator": "William Gallagher <wg@williamgallagher.com>",
-    "tags": "iOS,Rumors",
-    "id": 15326
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Darkroom adds live before-and-after views and one-tap saving for photo edits",
-    "link": "https://9to5mac.com/2026/12/21/darkroom-7-8-split-compare-quick-save/",
-    "content": "Darkroom 7.8 is out today with a new way to see the difference your edits make to a photo on iPhone, iPad, and Mac. You can also save your edits with a single tap and share your favorite presets privately.\nmore…",
-    "pub_date": "2026-12-21T16:14:24.000Z",
-    "creator": "Zac Hall",
-    "tags": "Mac,iOS",
-    "id": 15313
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "Anti-BBC Protest Song Returns to Apple Music After Two-Day Absence",
-    "link": "https://www.macrumors.com/2026/12/21/anti-bbc-protest-song-returns-to-apple-music/",
-    "content": "An AI-generated song protesting the BBC's TV license fee is once again available on Apple Music and the iTunes Store in the UK, four days before the country's Christmas No. 1 single is announced.\r\n\r\n\r\nCrewkerne Gazette's \"Touched by the BBC\" reentered the UK iTunes chart at No. 9 today. The track is also available to stream on ‌Apple Music‌.\r\n\r\nsaid on Saturday that Apple had removed it from the iTunes Store earlier that morning with \"no warning and no explanation.\" While listeners could still buy the song on Amazon and stream it on Spotify, Bonehill-Paine said losing iTunes sales had effectively ruled out a Christmas No. 1.\r\n\r\nchart rules, a single purchase on the iTunes Store carries the same weight as 100 streams on a paid subscription service such as ‌Apple Music‌ or 600 streams on an ad-supported service for newly released songs.\r\n\r\nwrote on X today. Apple has not explained why the song was unavailable.\r\n\r\nThe song satirizes controversial proposals to expand the UK's TV license fee, which currently costs £180 ($230) per year and is required to watch live television or use BBC iPlayer. The fee is the BBC's primary source of funding. Last week, Prime Minister Andy Burnham announced plans to replace it with a £150 ($192) annual charge that would apply to all households, regardless of whether they use BBC services, essentially turning it into a poll tax.\r\n\r\nThe song's title alludes to repeated sexual abuse scandals at the BBC and the broadcaster's handling of them. Its AI-generated music video depicts several disgraced television personalities and musicians performing the song, including Jimmy Savile, Gary Glitter, Huw Edwards, and Russell Brand.\r\n\r\ntold Deadline that the campaign gave \"no thought\" to how its references to sexual abuse might affect victims or young listeners. Critics have also pointed to Bonehill-Paine's spent convictions for assault and racially aggravated harassment over a decade ago.\r\n\r\ntold The Telegraph that Radio 1 should have played the song, saying the station already airs more explicit material. Former cabinet minister Sir Jacob Rees-Mogg supported the single as a way to pressure the UK government to drop the proposed fee extension. He later said he had canceled his ‌Apple Music‌ subscription over the song's disappearance from the platform, citing free speech concerns.\r\n\r\nintroduced disclosure requirements for music created using generative AI. \r\n\r\nsingles downloads chart for two consecutive weeks. On the main singles chart, which also factors in streams, it fell from No. 20 to No. 33 on Friday.\r\n\r\nranked the song fifth after the first two days of the Christmas chart race. Sales and streams count until 11:59 p.m. UK time on Christmas Eve. BBC Radio 1 will announce the winner on Christmas Day.\nTags: Apple Music, iTunes Store, United Kingdom\nThis article, \"Anti-BBC Protest Song Returns to Apple Music After Two-Day Absence\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-21T15:58:11.000Z",
-    "creator": "Hartley Charlton",
-    "tags": "Services",
-    "id": 15295
-  },
-  {
-    "source_name": "Macworld",
-    "title": "Best iPhone chargers: Which USB-C charger should you buy for your iPhone?",
-    "link": "https://www.macworld.com/article/234733/best-usb-c-power-adapters-iphone-fast-charging.html",
-    "content": "Macworld\n\n\n\n\n\nIf you’ve ordered a new iPhone recently, you’ll notice that the box is a whole lot slimmer than in previous years. That’s because the bulkiest accessory is gone: the power charger. Apple has removed the power adapter from all iPhones it sells, so you need to bring your own. You might have one or two lying around but older chargers are unlikely to be ideal for newer devices that support higher wattages and require compatible power technologies for the most efficient charging.\nIt’s a perfect time to upgrade, with pocketable wall chargers so tiny you’ll hardly notice them. Apple supplies a cable in all iPhone boxes to allow for fast charging, so all you need is the right charger. \nYou can buy one of Apple’s power adapters but they are chunky, underpowered, and overpriced compared to third-party chargers from brands that we trust to be safe, durable, and the best value for money.\nWe’ve tested hundreds of iPhone chargers to find the best one for you to invest in. Some are almost impossibly compact, others boast multiple charging ports and/or built-in cables, some offer convenient wireless charging, others can charge more than one device at a time. For more powerful options, look for the best MacBook chargers.\nFirst you should consider a few things: power in watts (W); the right cable (USB-C or Lightning); whether to charge wired or wirelessly; do you want a standard wall charger or a portable power bank; do you want to charge more than one device at the same time so need more than one port; and some other important decisions we have explained in more detail below this chart. We recommend you read the advice so that you make the best choice.\nBest iPhone chargers 2027\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nMade by Apple\nFast enough\n\t\t\t\t\t\t\t\t\t\t\nCons\nLarger than rivals\n20W: One port and non-folding plug\n40W: One port\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$14.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$14.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$17.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$19\t\t\t\t\t\nView Deal\t\t\t\t\t\n\t\t\t\t\n$19\t\t\t\t\t\nView Deal\t\t\t\t\t\n$22.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n\t\t\t\t\nWhile Apple no longer puts one of its power adapters in the iPhone box, it does still sell its own-branded wall chargers. They are fine but larger and less powerful than other chargers reviewed here. The entry-level Apple 20W Power Adapter ($19) is 40% larger than the more powerful 30W Anker Nano and doesn’t have foldable plug prongs. It’s not a great choice. The Apple 40W Dynamic Power Adapter with 60W Max ($39) is better as it’s more powerful and has the 60W burst speed when you first start charging, but it’s large for a single-port wall charger. The Apple 35W Dual USB-C Port Compact Power Adapter ($59) has two ports but again is larger than what you’ll find in our reviews below and the 35W has to be shared between the two ports if used to its full charging two devices at the same time.\nWhy choose it? These white chargers have the Apple logo on them.\nWhy skip it? You’ll find smaller, more powerful, and smarter chargers reviewed below.\nMacBook too? 20W is enough to keep a MacBook Neo charged but you can do better.\n\nTotal power output: 20W; 40W; 35W\nNumber of ports: 1 (20W and 40/60W); 2 (35W)\nDimensions: 20W: 1.67 x 1.63 x 1.06 inches (42 x 41 x 27mm)\nDimensions: 40W: 1.8 x 1.8 x 1.1 inches (46 x 46 x 28mm)\nDimensions: 35W: 1.86 x 1.86 x 1.13 inches (47 x 47 x 29mm)\nWeight: 59g (20W); 81g (40W); 105g (35W)\nFoldable prongs? No (20W); Yes (40W and 35W)\nCable included? No\nColors: White\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nTiny\nCan fast-charge iPhone at 30W\nColor choices\n\t\t\t\t\t\t\t\t\t\t\nCons\nOne port only\nOther chargers more powerful\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$15.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$15.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$15.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nAnker\n\t\t\t\t\t\t\t\t\t\t\t\n$16.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nMeasuring just 1.12 x 1.12 x 1.39 inches, the 30W Anker Nano Charger ($16.99) is the smallest iPhone charger we tested, and 40% smaller than the weaker yet more expensive  Apple 20W USB-C Power Adapter. At 30 watts (30W) it’s powerful enough to fast-charge an iPhone but you could still get faster for newer iPhones with a charger offering a higher wattage. It has just one port but offers folding plug prongs to make it even smaller when not in use, and it’s available in a selection of pastel colors.\nWhy choose it? It’s tiny and can fast-charge an iPhone.\nWhy skip it? It’s not as powerful as others tested here and has just the one port. \nMacBook too? 30W is enough to keep a MacBook Neo charged.\n\nTotal power output: 30W\nNumber of ports: 1\nDimensions: 1.12 x 1.12 x 1.39 inches (28 x 28 x 35mm)\nWeight: 40g\nFoldable prongs? Yes\nCable included? No\nColors: Black, White, Misty Blue, Lilac Purple, Natural Green\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nSmall\nCan fast-charge iPhone at 45W\n90° and 180° foldable prongs\nSmart display\nCare mode\nColor choices\n\t\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$29.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$29.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$34.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nAnker\n\t\t\t\t\t\t\t\t\t\t\t\n$34.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nA slightly larger but smarter option at 45W is the Anker Nano Charger with Display ($35) that automatically recognizes supported iPhones (15-18 series), and has a display that you tap once to view real-time charging status and double-tap to switch to a battery-saving Care mode. Pressing it for two seconds rotates the screen for different positioned sockets, which is useful for the charger’s neatest feature: prongs that fold at both 90° and 180° for easier use in tight spaces.\nWhy choose it? It’s small and can fast-charge an iPhone, has more flexible positioning than most chargers, a smart display, and Care mode.\nWhy skip it? It’s not as powerful as others tested here and has just the one port. \nMacBook too? 45W is enough to keep a MacBook Neo or Air powered up, although not at the fastest rate.\n\nTotal power output: 45W\nNumber of ports: 1\nDimensions: 1.34 × 1.4 × 1.57 in (34 × 35.5 × 40mm)\nWeight: 75g\nFoldable prongs? Yes (90° and 180°)\nCable included? No\nColors: White, Black, Misty Blue, Burgundy, or Orange\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nTiny\nCan fast-charge iPhone at 45W or 65W\n\t\t\t\t\t\t\t\t\t\t\nCons\nOne port only\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$17.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$24.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nUgreen\n\t\t\t\t\t\t\t\t\t\t\t\n$24.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nThe 45W version ($25) of the Ugreen Nexode Air wall charger is not much bigger than the 30W Anker Nano (but 41% smaller than the Anker Nano with Display), measuring a mere 1.21 x 1.21 x 1.42 inches—but it’s more powerful at 45W so should charge your iPhone faster and even handle a MacBook Air, although not at the same time as it has just one port. The 65W version ($39) is still mightily compact (1.22 x 1.3 x 1.59 inches, making it smaller than even the Rolling Square Supertiny) and is the wiser choice for the latest iPhones that support greater power input and is available in six colors. There’s even a 100W version ($49) that slightly larger again, but not much bigger than Apple’s 40W Power Adapter.\nWhy choose it? It’s tiny and can fast-charge an iPhone, and even tackle a smaller MacBook.\nWhy skip it? It has just the one port. \nMacBook too? You could use the 45W to keep a MacBook Neo charged, but need the 65W or 100W for a MacBook Air or Pro when in use.\n\nTotal power output: 45W, 65W, or 100W\nNumber of ports: 1\nDimensions 45W: 1.21 x 1.21 x 1.42 inches (31 x 31 x 36mm)\nDimensions 65W: 1.22 x 1.3 x 1.59 inches (31 x 33 x 40mm)\nDimensions 100W: 1.4 x 1.36 x 1.97 inches (36 x 35 x 50mm)\nWeight: 49g (45W); 73g (65W); 209g (100W)\nFoldable prongs? Yes \nCable included? Yes (65W and 100W only)\nColors 45W: Gray, White\nColors 65W: Gray, White, Blue, Burgundy, Glacier, Orange\nColors 100W: Gray\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nCompact\nCan fast-charge iPhone at up to 60W\nRetractable USB-C cable\nSpare USB-C port\nColor choices\n\t\t\t\t\t\t\t\t\t\t\nCons\nNorth America only\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n\n\t\t\t\t\t\nCheck\t\t\t\t\t\nThe ESR Xtend Charger ($49) boasts a long (3.1ft) retractable USB-C cable and spare USB-C charging port. Both cable and port are capable of outputting 45W with a special 60W burst rate at the start of the charging cycle. You can use both charging connections at the same time (requiring another cable, of course), with a combined output of 45W. It comes in three colors, including a rich iPhone 18 Pro-matching Burgundy.\nWhy choose it? It’s small, can fast-charge an iPhone, and comes with long retractable cable plus spare USB-C port. You can also use it with a small MacBook.\nWhy skip it? If you want more ports or power.\nMacBook too? 45W is enough to keep a MacBook powered up, although not at the fastest rate.\n\nTotal power output: 45W (65W Burst)\nNumber of ports: 2\nDimensions: 2.5 x 2.1 x 1.16 inches (64 x 53 x 29mm)\nWeight: 148g\nFoldable prongs? Yes\nCable included? Built-in\nColors: Black, White, Deep Burgundy\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nCan fast-charge iPhone at 65W\nRetractable USB-C cable\nSpare USB-C and USB-A ports\n\t\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$49.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nUgreen\n\t\t\t\t\t\t\t\t\t\t\t\n$49.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nBoasting one more port than the ESR Xtend and a higher single and shared power output, the cuboid Ugreen Nexode Charger ($49) has a 2.3ft retractable USB-C cable plus two ports: one USB-C and one USB-A for legacy devices. The cable has a max 60W charge and the USB-C port 65W, both of which are decent if you want to power up your MacBook. The USB-A port can manage 22.5W. Total shared output is 60W when using all three connections at the same time. U.K. users will be happy that there’s a version for their region, too.\nWhy choose it? It’s powerful and comes with long retractable cable plus two spare USB ports. \nWhy skip it? If you want even more ports or power.\nMacBook too? 65W is enough to keep any MacBook powered up, although not at the fastest rate.\n\nTotal power output: 65W\nNumber of ports: 3\nDimensions: 2.1 x 2 x 1.98 inches (53 x 51 x 50mm)\nWeight: 195g\nFoldable prongs? Yes\nCable included? Built-in\nColors: Gray\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nCompact\nCan fast-charge iPhone at 65W\n3x spare USB-C ports\n1x USB-A port\n\t\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\n \n\t\t\t\t\t\t\t\t\t\t\nPrice\n\t\t\t\t\t\n\t\t\t\t\t\nCheck on Amazon\t\t\t\t\t\nYou have to trade up a bit in size to get more ports but the 4-port Ugreen Nexode ($39) is still remarkably compact. Two of the three USB-C ports are capable of 65W and the other 30W, with 22.5W for the USB-A port. Maximum shared output is still 65W but using all four might still allows for fast-charging two iPhones with 15W left over for your AirPods or Watch.\nWhy choose it? It’s powerful with four ports, yet still compact.\nWhy skip it? If a couple of ports is all you need.\nMacBook too? 65W is enough to keep any MacBook powered up, although not at the fastest rate.\n\nTotal power output: 65W\nNumber of ports: 4\nDimensions: 2.64 x 1.65 x 1.5 inches (67 x 42 x 38mm)\nWeight: 275g\nFoldable prongs? Yes\nCable included? No\nColors: Gray\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nCompact and cute\nCan fast-charge iPhone at 45W\nSmart display\nColor choices\n\t\t\t\t\t\t\t\t\t\t\nCons\nOne port only\nNorth America only\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$49.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nTorras\n\t\t\t\t\t\t\t\t\t\t\t\n$69.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nIf chargers can be compact, they can be darn cute, too. The Anker 45W Nano With Display is nice but not as loveable as the $69 Torras FlashEye Dot—the one aimed at iPhone 18 Pro users is even called Sassy Plum. The quirky shape makes it stand out but the display adds the Angry Birds-like interactive expressions and dynamic animations that show charging power, battery level, and supported device information. Like the Anker charger it features intelligent power matching and temperature control to newer models of iPhone.\nTorras also makes a 2-in-1 FlashEye that swaps the smart display for a magnetic wireless charger for you Apple Watch.\nWhy choose it? It’s small, cute, and can fast-charge an iPhone.\nWhy skip it? If you want more ports or power.\nMacBook too? 45W is enough to keep a MacBook powered up, although not at the fastest rate.\n\nTotal power output: 45W\nNumber of ports: 1\nDimensions: 1.65 x 1.64 x 1.97 inches (42 x 41 x 50mm)\nWeight: 80g\nFoldable prongs? Yes\nCable included? Optional\nColors: Black, White, Yellow, Sassy Plum, Breezy Blue\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nUgreen\n\n\nThe Ugreen Uno (pictured above) is also a cute critter of a charger and in more powerful models, available in 30W (1 port), 65W and 100W (both 3 ports).\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nSuper slim\nCan fast-charge iPhone at 67W\nSpare USB-C port\n\t\t\t\t\t\t\t\t\t\t\nCons\nNorth America only\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$41.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$59.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$59.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nSatechi\n\t\t\t\t\t\t\t\t\t\t\t\n$59.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nA low-profile body helps solve the physical headaches of bulky chargers, letting you plug into tight spots behind furniture without crushing the plug or yanking it half out of the socket and keep crowded neighbouring sockets clear. The Satechi OntheGo Slim ($59) might not be as dinky as the earlier wall chargers reviewed here but it’s slim enough (just 0.7 inches) to slip into laptop sleeves or jacket pockets, or pouches without eating a corner of a bag. There are two bottom-mounted USB-C ports, each capable of a powerful 67W or shared in a 45W + 20W combination.\nWhy choose it? It’s powerful and slim with a spare USB-C port.\nWhy skip it? If you want even more ports or power.\nMacBook too? 67W is enough to keep any MacBook powered up, although not at the fastest rate.\n\nTotal power output: 67W\nNumber of ports: 2\nDimensions: 3.15 x 2 x 0.7 inches (80 x 52 x 17mm)\nWeight: 94g\nFoldable prongs? Yes\nCable included? No\nColors: Black, Sand, Desert Rose\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\nUgreen\n\n\nA similar option, and marginally slimmer at 0.6 inches, is the $49 Ugreen Nexode Air Slim Charger that boasts three ports, including one USB-C at 65W, another at 30W, and a legacy USB-A at 22.5W. As with the Satechi you can use two ports at the same time at 45W + 20W, or 45W plus the other two ports sharing 15W. It’s also available with a U.K. plug (£45) for people in that country, unlike the Satechi. There’s also a 100W model ($75) if you need more power.\nTotal power output: 65W\nNumber of ports: 3\nDimensions: 3.6 x 1.9 x 0.6 inches (91 x 49 x 15mm)\nWeight: 158g\nFoldable prongs? Yes \nCable included? No\nColors: Gray\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nInternational plugs and sockets\nCan fast-charge iPhone at up to 100W\nThree USB-C ports\nRetractable 100W USB-C cable\n\t\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$49.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$69.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nMomax\n\t\t\t\t\t\t\t\t\t\t\t\n$84.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nIf you’re a frequent international traveller you’ll know that different plug types are even more annoying than choosing between USB types. The Momax Universal Travel Adapter ($69) has pull-out plug prongs for U.S., U.K., E.U. and Australia/N.Z, plus two AD sockets (one global and another for North America/Japan), three USB ports (two USB-C: one 100W and one 18W; plus a 18W USB-A) and a retractable 100W USB-C cable so you can charge your devices even without a spare cable to hand. Total shared power output is 100W.\nMomax has similar version, including a cheaper 1-World 70W ($39) with retractable cable if you don’t need the full 100W for a MacBook.\nWhy choose it? All you need on international travel\nWhy skip it? You’re not a traveler.\nMacBook too? 100W is enough for any MacBook, all but the 16-inch Pro at the fastest rate.\n\nTotal power output: 100W\nNumber of ports: 4 plus 2x AC sockets\nDimensions: 3.75 x 2.3 x 2.14 inches (95 x 59 x 54mm)\nWeight: 322g\nFoldable prongs? Yes\nCable included? Built-in\nColors: Black, Titanium\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nFast 25W for iPhone\n2m cable\nBuilt-in stand\n\t\t\t\t\t\t\t\t\t\t\nCons\nStill requires a wall charger\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$29.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nBelkin\n\t\t\t\t\t\t\t\t\t\t\t\n$29.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nCharging using a cable (wired) is always faster than wireless as long as the wall charger in the socket offers 30W or more. Wireless can be more convenient, and at the basic end the Belkin UltraCharge Magnetic Charger Pad ($29) offers the fastest 25W wireless charging for iPhones 16 and later (15W for older iPhones). It’s as fast as Apple’s simple MagSafe Charger, much cheaper with a 2m cable, and includes a pull-out stand.\nWhy choose it? You want a simple wireless charger that’s more able than Apple’s.\nWhy skip it? You want faster wired charging speeds.\nMacBook too? No.\n\nTotal power output: 25W\nNumber of ports: 1x magnetic wireless pad\nDimensions: 2m cable\nWeight: 93g\nFoldable prongs? Wireless\nCable included? Yes\nColors: Black, White\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\niPhone, Apple Watch, AirPods, MacBook\n60W retractable USB-C cable\nFast 25W for iPhone\nAdjustable viewing angles\nIncludes 100W charger\n\t\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$179.95\t\t\t\t\t\nView Deal\t\t\t\t\t\nThere’s a cheaper 3-in-1 version ($149) of this stable wireless charging stand but we prefer the 4-in-1 Mophie Wireless Charging Stand ($179) for its extra retractable 60W USB-C cable—great for a MacBook, iPad, or second iPhone. Mophie’s clever StealthCharge technology keeps the 25W wireless iPhone charging consistent for iPhones 15 and later; older iPhones wirelessly charge at 15W.\nThere are many different wireless iPhone options available—check out our roundup of the best magnetic wireless chargers.\nWhy choose it? You want to charge all your Apple devices at the same time.\nWhy skip it? You don’t own an Apple Watch or AirPods.\nMacBook too? The retractable USB-C cable is rated at a healthy 60W.\n\nTotal power output: 100W\nNumber of ports: 4\nDimensions: 5.6 x 4 x 3.1 inches (143 x 105 x 80mm)\nWeight: 408g\nFoldable prongs? n/a\nCable included? Yes\nColors: Black, White, Gold\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nFast 25W for iPhone\nAdjustable\nIncludes 48W charger\n\t\t\t\t\t\t\t\t\t\t\nCons\nIncompatible with Tesla or Mercedes\n\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\n$67.49\t\t\t\t\t\nView Deal\t\t\t\t\t\n$69.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n$89.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nAnker\n\t\t\t\t\t\t\t\t\t\t\t\n$89.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n\t\t\t\t\n$89.99\t\t\t\t\t\nView Deal\t\t\t\t\t\n\t\t\t\t\nIf in-car charging speed is of vital importance to you, the 25W Anker Prime ($89) is the fastest wireless car charger for iPhones that you’ll find. It’s sturdy in position with neat cable holders keeping your car tidy, and a dual-port 48W USB charger is included. A ball joint holder’s tail hook clips onto an air vent—you spin the body to determine how much of the clip you need protruding—and can be angled at a 32-degree adjustable tilt. For more options read our reviews of the best in-car USB-C chargers.\nWhy choose it? You want hands-free wireless charging and viewing within sight of the river’s seat.\nWhy skip it? You want faster wired charging speeds.\nMacBook too? No.\n\nTotal power output: 25W\nNumber of ports: 1x magnetic wireless pad; spare 12W USB-A port\nDimensions: 3.66 x 2.36 x 3.46 inches (93 x 60 x 88mm)\nWeight: 149g\nFoldable prongs? Wireless\nCable included? Yes\nColors: Black\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\t\t\t\t\t\t\nPros\nLarge battery capacity\n25W wireless or 35W wired charging\nBuilt-in USB-C cable\nDigital display\nKickstand\n\t\t\t\t\t\t\t\t\t\t\nRetailer\n\t\t\t\t\t\nPrice\n\t\t\t\t\t\nKuxiu\n\t\t\t\t\t\t\t\t\t\t\t\n$62.99\t\t\t\t\t\nView Deal\t\t\t\t\t\nA wall charger is great for charging your iPhone when you’re near a power socket but when you’re out and about on a commute, long-haul travel, or just in the garden a portable battery pack known as a power bank is something you can keep in a bag or a pocket to recharge wirelessly when you need it. We’ve tested the best magnetic wireless power banks and at the top of the pile is the Kuxiu S3 ($65) that has it all: high 10000mAh battery capacity, 25W wireless charging pad, a 35W USB-C port for faster wired charging, and a bold digital display to show you remaining battery life. It’s also built using the latest semi-solid-state battery technology that’s safer and more durable than litium-ion.\nWhy choose it? You need to recharge your iPhone away from a power socket.\nWhy skip it? You always charge at home.\nMacBook too? No.\n\nTotal power output: 35W\nNumber of ports: 1x magnetic wireless pad plus 1x USB-C port\nDimensions: 4.2 x 2.8 x 0.9 inches (107 x 71 x 22mm)\nWeight: 245g\nFoldable prongs? Wireless\nCable included? Built-in\nColors: Black\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t\t\n\n\t\t\t\n\t\t\t\t\n\n\t\t\t\n\t\tMake sure you have the right type of charging cable. The chargers reviewed above have USB-C connections and any iPhone 15 or later has the same as its charging port; iPhone 14 and older use Apple’s Lightning but still need USB-C at the charger end for fast charging. USB-A is the older connection standard that doesn’t offer fast charging for Apple devices. So iPhone 15/16/17/18/Air/Duo users need a USB-C to USB-C cable, and older iPhones require USB-C to Lightning cables. \nSimon Jary\n\n\n\n\niPhone charger essentials\nPower: Recent iPhones can take in a lot more power than older ones. This means they should power up faster when connected to the right charger. Power (and therefore charging speed) is measured in Watts. Apple states that an iPhone can “fast-charge” with a minimum of 20W of power, but you’ll likely achieve faster speeds with more powerful chargers. You should be looking for a minimum of 30W, with 40W for the iPhone 17 series, and even 60W for the iPhone 18 Pro models.\nApple states that the latest iPhone can charge “up to 50% in around 15 minutes when using 60W‑capable adapter or higher with Adjustable Voltage Supply and wirelessly in 30 minutes with a 35W adapter”.\nToday’s iPhones are smart enough to regulate power themselves so you can use more powerful chargers if you have them—even 140W or higher is fine.\nWired or Wireless: Using a cable is always the fastest way to charge an iPhone but wireless can be more convenient. The latest wireless standards can reach up to 25W but even with tight magnetic positioning there’s a certain amount of energy wasted compared to plugging a cable into your phone. iPhones 16 and later can charge wirelessly at 25W; older iPhones at 15W; with the iPhone Air in the middle at 20W. 25W will get an iPhone charged from 0-50% in around 30 minutes; 15W in 45 minutes.\nUse the right cable: When we talk here about USB-C chargers, we mean the port on the charger, not on the iPhone. Starting with the iPhone 15 family, Apple switched the port on its iPhone from Lightning to USB-C. But older iPhones with the Lightning port should still hunt out a charger with a USB-C port as only these offer fast iPhone charging. Older phones will use a USB-C-to-Lightning cable, while the iPhone 15 series will need a cable with USB-C at both ends. Some chargers come with a handy retractable cable built-in.\nApple still includes a USB-C cable in the box with all new iPhones. But you can never have enough charging cables, right? Check out our recommendations of the best USB-C charging cables for our favorite cables in different lengths, colors, and levels of functionaility. Look for cables that support at least 60W; If you want to use the same cable with a MacBook Pro look for 100W or more.\nOlder iPhones (before iPhone 15) require a Lightning port on one end. If you need a spare, make sure you buy a USB-C to Lightning cable. Read our roundup of the best Lightning cables.\nWall or Portable: You can connect a wall charger to your power socket or choose a power bank that you can carry around with you. Again, a wall charger will likely be faster but portable chargers are your friend when away from that socket.\nPorts: The most basic wall chargers have just one port for you to connect the cable, but even chargers with two or three ports are pretty compact these days. The total power output must be shared by all the ports so you might get a lower charge when using more than one simultaneously.\nProngs: Some wall chargers feature foldable plug prongs to make them more compact for travel and storage.\nInternational: Our main focus here are iPhone chargers that for North American plugs, so quoted dimensions are for that region. Most have international varients but may differ in size. In particular, the U.K’s super-safe plug is much larger than the U.S. one so won’t be as tiny as them.\nFor more advice on charging your iPhone read: iPhone Clean Energy Charging: How it works and why you want to keep it on, How to charge an iPhone properly and What’s the fastest way to charge an iPhone.",
-    "pub_date": "2026-12-21T15:30:00.000Z",
-    "creator": "Macworld",
-    "tags": "Mac,iOS",
-    "id": 15333
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "The hardware and software reasons for photographers to choose iPhone over Android",
-    "link": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android/",
-    "content": "Anyone who is honest about their choice of smartphone will acknowledge that neither iPhone nor Android takes the lead in every respect. In very large part, the decision will come down to which ecosystem you prefer.\nWhen it comes to camera capabilities, there are aspects and times when Apple takes the lead and others where Android pulls ahead. But CNET has an interesting take on a couple of iPhone advantages …\nmore…",
-    "pub_date": "2026-12-21T15:25:54.000Z",
-    "creator": "Ben Lovejoy",
-    "tags": "iOS",
-    "id": 15314
-  },
-  {
-    "source_name": "9to5Mac",
-    "title": "Messages got two feature upgrades it really needed in iOS 27",
-    "link": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27/",
-    "content": "iOS 27 introduced a wide variety of new features across many Apple apps, including Messages. Here are two recent upgrades for Messages that the app really needed.\nmore…",
-    "pub_date": "2026-12-21T15:20:41.000Z",
-    "creator": "Ryan Christoffel",
-    "tags": "iOS,App Store",
-    "id": 15315
   }
 ]
