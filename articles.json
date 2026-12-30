@@ -1,5 +1,25 @@
 [
   {
+    "source_name": "MacRumors",
+    "title": "Hacker Stole Google Gemini AI Code",
+    "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+    "content": "Google today said that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemini models.\r\n\r\n\r\nCode from Gemini 4 Hydrogen and Gemini 4 Carbon was stolen before Google's security team blocked the hacker's access. Hydrogen and Carbon are two already-released models, but Google did not say if the hacker was able to access model weights, which would potentially allow for safeguards to be removed or for parts of Gemini to be replicated.\r\n\r\nReuters.\r\n\r\nGoogle says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, nor is there evidence that the attacker accessed its other models, including those that haven't been released.\r\n\r\nSiri AI and other Apple features are unlikely to be affected because Apple said it does not use the Gemini models that Google offers to customers.\r\n\r\nalso recently emailed customers about a \"security incident\" involving some customer workspaces.\nTags: Gemini, Google\nThis article, \"Hacker Stole Google Gemini AI Code\" first appeared on MacRumors.com\nDiscuss this article in our forums",
+    "pub_date": "2026-12-30T00:48:39.000Z",
+    "creator": "Juli Clover",
+    "tags": "General",
+    "id": 15712
+  },
+  {
+    "source_name": "9to5Mac",
+    "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+    "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+    "content": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today.\nmore…",
+    "pub_date": "2026-12-30T00:14:24.000Z",
+    "creator": "Chance Miller",
+    "tags": "General",
+    "id": 15713
+  },
+  {
     "source_name": "9to5Mac",
     "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
     "link": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
@@ -873,7 +893,7 @@
     "source_name": "Cult of Mac",
     "title": "Price cut: Get 20TB of encrypted cloud storage for life",
     "link": "https://www.cultofmac.com/deals/scramble-cloud-20tb-encrypted-cloud-storage-deal",
-    "content": "With end-to-end encryption and zero-knowledge architecture, Scramble Cloud offers a 20TB lifetime cloud storage subscription for $315.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+    "content": "With end-to-end encryption and zero-knowledge architecture, Scramble Cloud offers a 20TB lifetime cloud storage subscription for $349.95.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
     "pub_date": "2026-12-27T16:53:44.000Z",
     "creator": "Cult of Mac Deals",
     "tags": "Mac,Services",
@@ -2978,25 +2998,5 @@
     "creator": "Hartley Charlton",
     "tags": "iOS",
     "id": 15363
-  },
-  {
-    "source_name": "MacRumors",
-    "title": "The MacRumors Show Now Available Ad-Free With Bonus Episodes",
-    "link": "https://www.macrumors.com/2026/12/22/the-macrumors-show-subscriptions/",
-    "content": "The MacRumors Show podcast is now available ad-free on Apple Podcasts and YouTube, with special bonus episodes to follow in the new year.\r\n\r\n\r\nIn response to feedback from listeners, we're introducing several subscription options for those who would like to directly support the show we make every week.\r\n\r\nApple Podcasts for $2.99 per month or $29.99 per year, effectively giving you two months free with an annual subscription. Subscribers will receive ad-free versions of our weekly episodes, as well as exclusive bonus episodes throughout the year starting in 2027.\r\n\r\nYouTube channel memberships:\r\n\r\n\r\n$0.99 per month: Support the show and gain access to exclusive loyalty badges and custom emoji.\n\r\n$2.99 per month: All of the above, plus ad-free videos, members-only Shorts, and bonus episodes.\n\r\n\r\n\r\nOur regular weekly episodes will continue to be available for free on YouTube and all major podcast platforms.\r\n\r\npast five years. We're looking forward to bringing you more in 2027!\nTags: Apple Podcasts Subscriptions, The MacRumors Show\nThis article, \"The MacRumors Show Now Available Ad-Free With Bonus Episodes\" first appeared on MacRumors.com\nDiscuss this article in our forums",
-    "pub_date": "2026-12-22T13:12:07.000Z",
-    "creator": "Hartley Charlton",
-    "tags": "Services",
-    "id": 15364
-  },
-  {
-    "source_name": "AppleInsider",
-    "title": "Jay-Z's 'The Distance' is Apple's best Super Bowl Halftime Show teaser yet",
-    "link": "https://appleinsider.com/articles/26/12/22/jay-zs-the-distance-is-apples-best-super-bowl-halftime-show-teaser-yet?utm_source=rss",
-    "content": "Rap star Jay-Z's Super Bowl Halftime Show will recount his famous rags to riches story and Apple Music has begun the tale with a gorgeously-shot teaser.\n\n\nJay-Z in an earlier Apple Music promotion for the Super Bowl - image credit: Apple.\nAs previously announced, Jay-Z is the next artist to headline an Apple Music Halftime Show at the Super Bowl. He's previously been involved with the production of the show but now he's going to star in it for Super Bowl LXI on February 14, 2027.\n\nSubscribe to AppleInsider on YouTube\n\n Continue Reading on AppleInsider | Discuss on our Forums",
-    "pub_date": "2026-12-22T13:07:44.000Z",
-    "creator": "William Gallagher <wg@williamgallagher.com>",
-    "tags": "Services",
-    "id": 15392
   }
 ]
